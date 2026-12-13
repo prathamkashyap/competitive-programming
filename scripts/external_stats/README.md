@@ -99,6 +99,7 @@ scripts/
 └── external_stats/
     ├── __init__.py            # Package initialization
     ├── models.py              # Data models (PlatformStats, RetrievalStatus)
+    ├── profile_svg.py         # Deterministic LeetCode/HackerRank SVG dashboard
     ├── discovery.py           # Profile URL discovery from READMEs
     ├── external_stats.py      # Orchestration and generation
     ├── codeforces.py          # Codeforces provider (official API)

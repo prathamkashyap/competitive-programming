@@ -13,6 +13,7 @@ This directory contains documentation, generated statistics, and the interactive
   - `problem-index.json` - Machine-readable problem data
   - `external-stats.md` - Per-platform statistics with status, source and last-retrieved time
   - `external-stats.json` - Machine-readable platform data
+  - `coding-profile.svg` - LeetCode and HackerRank SVG dashboard generated from the platform data
   - `badges/` - Auto-generated SVG badges (rendered once, in the README hero)
 - **[STATS_METHODOLOGY.md](STATS_METHODOLOGY.md)** - Detailed explanation of how external platform statistics are fetched
 - **[INCREMENTAL_VALIDATION.md](INCREMENTAL_VALIDATION.md)** - Multi-language validation ledger, migration, change detection, and profile invalidation

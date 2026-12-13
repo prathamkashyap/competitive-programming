@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="cp-title cp-desc">
+<title id="cp-title">Pratham Kashyap - coding profile dashboard</title>
+<desc id="cp-desc">LeetCode and HackerRank statistics with per-platform retrieval status, source type and last retrieved timestamp. Counts are never combined across platforms.</desc>
+<defs>
+  <linearGradient id="cp-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#061426"/>
+    <stop offset="1" stop-color="#0a2440"/>
+  </linearGradient>
+  <radialGradient id="cp-glow-a" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#2ee6c8" stop-opacity="0.30"/>
+    <stop offset="1" stop-color="#061426" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="cp-glow-b" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#3da9fc" stop-opacity="0.24"/>
+    <stop offset="1" stop-color="#0a2440" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="cp-accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2ee6c8"/>
+    <stop offset="1" stop-color="#3da9fc"/>
+  </linearGradient>
+  <pattern id="cp-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1" fill="#1466a8" opacity="0.35"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="680" fill="url(#cp-bg)" rx="24"/>
+<rect x="0" y="0" width="1200" height="680" fill="url(#cp-dots)" rx="24" opacity="0.45"/>
+<circle cx="170" cy="80" r="230" fill="url(#cp-glow-a)"/>
+<circle cx="1040" cy="610" r="270" fill="url(#cp-glow-b)"/>
+<text x="32" y="40" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10" fill="#2ee6c8" font-weight="700" letter-spacing="2">COMPETITIVE PROGRAMMING · PROFILE DASHBOARD</text>
+<text x="32" y="72" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="28" fill="#e8f4fb" font-weight="700">Pratham Kashyap</text>
+<text x="1168" y="40" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#557b96" text-anchor="end">prathamkashyap/competitive-programming</text>
+<text x="1168" y="58" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#557b96" text-anchor="end">generated from external-stats.json</text>
+<line x1="32" y1="84" x2="1168" y2="84" stroke="#1b4c70" stroke-width="1" opacity="0.6"/>
+<rect x="32" y="96" width="552" height="520" fill="#0c2745" rx="18" stroke="#1b4c70" stroke-width="1"/>
+<text x="56" y="132" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e8f4fb" font-weight="700">LeetCode</text>
+<text x="56" y="153" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8fb4cc"><a href="https://leetcode.com/u/prathamkashyap">@prathamkashyap · leetcode.com/u/prathamkashyap</a></text>
+<rect x="498" y="114" width="62" height="20" fill="#0d3b36" rx="10" stroke="#2ee6c8" stroke-width="1"/>
+<text x="529" y="127.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#2ee6c8" font-weight="700" text-anchor="middle" letter-spacing="0.8">SUCCESS</text>
+<rect x="428" y="114" width="62" height="20" fill="#0d3b36" rx="10" stroke="#2ee6c8" stroke-width="1"/>
+<text x="459" y="127.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#2ee6c8" font-weight="700" text-anchor="middle" letter-spacing="0.8">LIVE</text>
+<text x="56" y="174" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#557b96">Last retrieved 2026-12-13 11:04 UTC</text>
+<line x1="56" y1="188" x2="560" y2="188" stroke="#1b4c70" stroke-width="1" opacity="0.8"/>
+<text x="56" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" fill="#e8f4fb" font-weight="700">598</text>
+<text x="56" y="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#8fb4cc" letter-spacing="1.4">PROBLEMS SOLVED</text>
+<text x="56" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#2ee6c8" font-weight="600">Easy</text>
+<text x="560" y="288" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#e8f4fb" font-weight="600" text-anchor="end">187</text>
+<rect x="120" y="280" width="388" height="6" fill="#103657" rx="3"/>
+<rect x="120" y="280" width="121.3" height="6" fill="#2ee6c8" rx="3" opacity="0.92"/>
+<text x="56" y="314" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#3da9fc" font-weight="600">Medium</text>
+<text x="560" y="314" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#e8f4fb" font-weight="600" text-anchor="end">322</text>
+<rect x="120" y="306" width="388" height="6" fill="#103657" rx="3"/>
+<rect x="120" y="306" width="208.9" height="6" fill="#3da9fc" rx="3" opacity="0.92"/>
+<text x="56" y="340" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#ff8a8a" font-weight="600">Hard</text>
+<text x="560" y="340" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#e8f4fb" font-weight="600" text-anchor="end">89</text>
+<rect x="120" y="332" width="388" height="6" fill="#103657" rx="3"/>
+<rect x="120" y="332" width="57.7" height="6" fill="#ff8a8a" rx="3" opacity="0.92"/>
+<rect x="56" y="366" width="247" height="48" fill="#0a2340" rx="9" stroke="#17466a" stroke-width="1"/>
+<text x="92" y="384" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" letter-spacing="0.8">GLOBAL RANK</text>
+<text x="92" y="402" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8f4fb" font-weight="700">#150,946</text>
+<rect x="70" y="390" width="3" height="5" fill="#3da9fc" rx="1"/>
+<rect x="75" y="387" width="3" height="8" fill="#3da9fc" rx="1"/>
+<rect x="80" y="384" width="3" height="11" fill="#3da9fc" rx="1"/>
+<rect x="313" y="366" width="247" height="48" fill="#0a2340" rx="9" stroke="#17466a" stroke-width="1"/>
+<text x="349" y="384" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" letter-spacing="0.8">ACCEPTANCE</text>
+<text x="349" y="402" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8f4fb" font-weight="700">90.7%</text>
+<circle cx="333" cy="390" r="5.5" fill="none"/>
+<circle cx="333" cy="390" r="5.5" fill="none" stroke="#2ee6c8" stroke-width="1.4"/>
+<circle cx="333" cy="390" r="2" fill="#2ee6c8"/>
+<rect x="56" y="422" width="247" height="48" fill="#0a2340" rx="9" stroke="#17466a" stroke-width="1"/>
+<text x="92" y="440" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" letter-spacing="0.8">CURRENT STREAK</text>
+<text x="92" y="458" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8f4fb" font-weight="700">168 days</text>
+<path d="M6,0 C7.5,3 10,4 10,7.5 A4,4 0 0 1 2,7.5 C2,5 3.5,4 4,1.5 C4.5,3 5,3.5 6,4 C6.5,2.5 6.5,1 6,0 Z" transform="translate(70 440)" fill="#f0b429"/>
+<rect x="313" y="422" width="247" height="48" fill="#0a2340" rx="9" stroke="#17466a" stroke-width="1"/>
+<text x="349" y="440" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" letter-spacing="0.8">ACTIVE DAYS</text>
+<text x="349" y="458" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#e8f4fb" font-weight="700">172</text>
+<rect x="327" y="442" width="12" height="10" fill="none" rx="2" stroke="#3da9fc" stroke-width="1.3"/>
+<line x1="330" y1="445.5" x2="336" y2="445.5" stroke="#3da9fc" stroke-width="1.1"/>
+<line x1="331" y1="442" x2="331" y2="440.5" stroke="#3da9fc" stroke-width="1.2"/>
+<line x1="335" y1="442" x2="335" y2="440.5" stroke="#3da9fc" stroke-width="1.2"/>
+<text x="56" y="496" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#8fb4cc" letter-spacing="1.4">LANGUAGES</text>
+<text x="56" y="518" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#e8f4fb">C++</text>
+<text x="560" y="518" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">577</text>
+<rect x="156" y="511" width="364" height="4" fill="#103657" rx="2"/>
+<rect x="156" y="511" width="364" height="4" fill="#2ee6c8" rx="2"/>
+<text x="56" y="537" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#e8f4fb">Java</text>
+<text x="560" y="537" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">123</text>
+<rect x="156" y="530" width="364" height="4" fill="#103657" rx="2"/>
+<rect x="156" y="530" width="77.6" height="4" fill="#1466a8" rx="2"/>
+<text x="56" y="556" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#e8f4fb">Python3</text>
+<text x="560" y="556" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">123</text>
+<rect x="156" y="549" width="364" height="4" fill="#103657" rx="2"/>
+<rect x="156" y="549" width="77.6" height="4" fill="#1466a8" rx="2"/>
+<text x="56" y="575" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#e8f4fb">Pandas</text>
+<text x="560" y="575" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">15</text>
+<rect x="156" y="568" width="364" height="4" fill="#103657" rx="2"/>
+<rect x="156" y="568" width="9.5" height="4" fill="#1466a8" rx="2"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(61 597) scale(0.8)" fill="#f2c14e"/>
+<text x="72" y="601" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#2ee6c8">100 Days Badge 2026</text>
+<text x="560" y="601" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" text-anchor="end" letter-spacing="0.8">ACTIVE BADGE</text>
+<rect x="616" y="96" width="552" height="520" fill="#0c2745" rx="18" stroke="#1b4c70" stroke-width="1"/>
+<text x="640" y="132" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#e8f4fb" font-weight="700">HackerRank</text>
+<text x="640" y="153" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#8fb4cc"><a href="https://www.hackerrank.com/profile/prathamkashyap">@prathamkashyap · www.hackerrank.com/profile/prathamkashyap</a></text>
+<rect x="1082" y="114" width="62" height="20" fill="#0d3b36" rx="10" stroke="#2ee6c8" stroke-width="1"/>
+<text x="1113" y="127.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#2ee6c8" font-weight="700" text-anchor="middle" letter-spacing="0.8">SUCCESS</text>
+<rect x="1012" y="114" width="62" height="20" fill="#0d3b36" rx="10" stroke="#2ee6c8" stroke-width="1"/>
+<text x="1043" y="127.5" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#2ee6c8" font-weight="700" text-anchor="middle" letter-spacing="0.8">LIVE</text>
+<text x="640" y="174" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#557b96">Last retrieved 2026-12-13 11:04 UTC</text>
+<line x1="640" y1="188" x2="1144" y2="188" stroke="#1b4c70" stroke-width="1" opacity="0.8"/>
+<text x="640" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" fill="#e8f4fb" font-weight="700">472</text>
+<text x="640" y="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#8fb4cc" letter-spacing="1.4">CHALLENGES SOLVED</text>
+<text x="1144" y="238" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" fill="#f2c14e" font-weight="700" text-anchor="end">26</text>
+<text x="1144" y="260" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#8fb4cc" text-anchor="end" letter-spacing="1.4">TOTAL STARS</text>
+<text x="640" y="290" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#8fb4cc" letter-spacing="1.4">SKILL TRACKS</text>
+<rect x="640" y="302" width="504" height="40" fill="#0a2340" rx="8" stroke="#17466a" stroke-width="1"/>
+<text x="652" y="318" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#e8f4fb" font-weight="600">Problem Solving</text>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(790 315) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(802 315) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(814 315) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(826 315) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(838 315) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(850 315) scale(0.9)" fill="#f2c14e"/>
+<text x="1132" y="318" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">347 solved</text>
+<text x="652" y="333" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">19,394 pts · rank #828</text>
+<rect x="640" y="348" width="504" height="40" fill="#0a2340" rx="8" stroke="#17466a" stroke-width="1"/>
+<text x="652" y="364" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#e8f4fb" font-weight="600">C++</text>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(790 361) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(802 361) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(814 361) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(826 361) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(838 361) scale(0.9)" fill="#f2c14e"/>
+<text x="1132" y="364" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">18 solved</text>
+<text x="652" y="379" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">425 pts · rank #66,312</text>
+<rect x="640" y="394" width="504" height="40" fill="#0a2340" rx="8" stroke="#17466a" stroke-width="1"/>
+<text x="652" y="410" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#e8f4fb" font-weight="600">Java</text>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(790 407) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(802 407) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(814 407) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(826 407) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(838 407) scale(0.9)" fill="#f2c14e"/>
+<text x="1132" y="410" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">22 solved</text>
+<text x="652" y="425" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">258 pts · rank #234,527</text>
+<rect x="640" y="440" width="504" height="40" fill="#0a2340" rx="8" stroke="#17466a" stroke-width="1"/>
+<text x="652" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#e8f4fb" font-weight="600">Python</text>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(790 453) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(802 453) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(814 453) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(826 453) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(838 453) scale(0.9)" fill="#f2c14e"/>
+<text x="1132" y="456" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">26 solved</text>
+<text x="652" y="471" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">405 pts · rank #357,081</text>
+<rect x="640" y="486" width="504" height="40" fill="#0a2340" rx="8" stroke="#17466a" stroke-width="1"/>
+<text x="652" y="502" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#e8f4fb" font-weight="600">SQL</text>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(790 499) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(802 499) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(814 499) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(826 499) scale(0.9)" fill="#f2c14e"/>
+<path d="M0,-5 L1.18,-1.62 L4.76,-1.55 L1.91,0.59 L2.94,4.05 L0,2 L-2.94,4.05 L-1.91,0.59 L-4.76,-1.55 L-1.18,-1.62 Z" transform="translate(838 499) scale(0.9)" fill="#f2c14e"/>
+<text x="1132" y="502" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#8fb4cc" text-anchor="end">58 solved</text>
+<text x="652" y="517" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">1,130 pts · rank #1</text>
+<text x="640" y="554" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="8.5" fill="#8fb4cc" letter-spacing="0.8">VERIFIED SKILLS</text>
+<text x="750" y="554" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#e8f4fb">Algorithm, Javascript(Intermediate), Data Structure +5</text>
+<text x="640" y="576" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#557b96">member since 2021-01-18 · India · level 5</text>
+<text x="32" y="650" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#557b96">prathamkashyap/competitive-programming</text>
+<text x="1168" y="650" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#557b96" text-anchor="end">Per-platform counts are never combined into a unique total.</text>
+</svg>

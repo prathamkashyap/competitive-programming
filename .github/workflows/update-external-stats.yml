@@ -48,6 +48,17 @@ jobs:
           print(validate_generated_outputs(Path("docs/generated")))
           PY
 
+      - name: Generate coding profile SVG
+        run: |
+          python3 -m scripts.external_stats.profile_svg \
+            --input docs/generated/external-stats.json \
+            --output docs/generated/coding-profile.svg
+
+      - name: Validate coding profile SVG
+        run: |
+          python3 -m scripts.external_stats.profile_svg \
+            --validate docs/generated/coding-profile.svg
+
       - name: Summarize external statistics
         if: always()
         run: |
@@ -91,6 +102,7 @@ jobs:
           git config user.name "prathamkashyap"
           git config user.email "77629675+prathamkashyap@users.noreply.github.com"
           git add \
+            docs/generated/coding-profile.svg \
             docs/generated/external-stats.json \
             docs/generated/external-stats.md \
             docs/generated/badges/ \
