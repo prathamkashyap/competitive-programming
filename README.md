@@ -47,8 +47,6 @@ Counts are generated, not hand-typed. See the
 
 ---
 
-## External Platform Statistics
-
 <!-- START_EXTERNAL_STATS -->
 ### External Platform Statistics
 
@@ -70,6 +68,67 @@ Full report: [docs/generated/external-stats.md](docs/generated/external-stats.md
 > separately from the solution files in this repository. Solved totals are
 > kept per platform and are not combined into a misleading total.
 <!-- END_EXTERNAL_STATS -->
+
+---
+
+## Competitive Programming Profiles
+
+Six independent platform figures generated from each platform's own saved statistics, plus a separate topic and skill mastery chart. Each figure is self-contained, and solved counts are never combined across platforms.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>LeetCode</strong></p>
+      <a href="https://leetcode.com/u/prathamkashyap/">
+        <img src="docs/generated/platforms/leetcode.svg" alt="LeetCode profile figure showing problems solved, difficulty split, global rank, acceptance rate, streak and language distribution" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>Codeforces</strong></p>
+      <a href="https://codeforces.com/profile/prathamkashyap">
+        <img src="docs/generated/platforms/codeforces.svg" alt="Codeforces profile figure showing current and maximum rating, rank and problems solved" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>CodeChef</strong></p>
+      <a href="https://www.codechef.com/users/prathamkashyap">
+        <img src="docs/generated/platforms/codechef.svg" alt="CodeChef profile figure showing overall rating, stars, league, DSA rating and rank, solved count and badges" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>HackerRank</strong></p>
+      <a href="https://www.hackerrank.com/profile/prathamkashyap">
+        <img src="docs/generated/platforms/hackerrank.svg" alt="HackerRank profile figure showing challenges solved, total stars and Problem Solving, C++, Java, Python and SQL skill tracks" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center"><strong>HackerEarth</strong></p>
+      <a href="https://www.hackerearth.com/@prathamkashyap/">
+        <img src="docs/generated/platforms/hackerearth.svg" alt="HackerEarth profile figure showing points, problems solved, submissions and earned badges" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center"><strong>GeeksforGeeks</strong></p>
+      <a href="https://www.geeksforgeeks.org/profile/prathamkashyap">
+        <img src="docs/generated/platforms/geeksforgeeks.svg" alt="GeeksforGeeks profile figure showing coding score, difficulty distribution, streaks and practice statistics" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+### Topic & Skill Mastery
+
+<p align="center">
+  <a href="docs/PROFILE_VISUALS.md">
+    <img src="docs/generated/topic-skill-mastery.svg" alt="Circular topic and skill mastery chart with concentric Fundamental, Intermediate and Advanced LeetCode topic rings" width="72%" />
+  </a>
+</p>
+
+The three rings group LeetCode topics into **Fundamental** (inner), **Intermediate** (middle) and **Advanced** (outer). Counts are topic associations and may overlap because one problem can belong to several topics. The chart is refreshed by the existing daily statistics workflow and reflects the last successful data retrieval, not a live query made when this page is opened. See the [detailed statistics report](docs/generated/external-stats.md) and the [profile visual documentation](docs/PROFILE_VISUALS.md).
 
 ---
 
