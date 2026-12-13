@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-17T12:55:26.453072+00:00",
-  "total_problems": 463,
+  "generated_at": "2026-12-13T11:04:19.252525+00:00",
+  "total_problems": 496,
   "problems": [
     {
       "platform": "codeforces",
@@ -3540,6 +3540,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/115A_Party.cpp",
+      "filename": "115A_Party.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "115A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/129A_Cookies.cpp",
       "filename": "129A_Cookies.cpp",
       "language": "cpp",
@@ -3549,11 +3558,29 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/1335B_ConstructtheString.cpp",
+      "filename": "1335B_ConstructtheString.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1335B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/133A_HQ9+.cpp",
       "filename": "133A_HQ9+.cpp",
       "language": "cpp",
       "rating": 900,
       "code": "133A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1343A_Candies.cpp",
+      "filename": "1343A_Candies.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1343A",
       "tags": []
     },
     {
@@ -3576,11 +3603,38 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/1380A_ThreeIndices.cpp",
+      "filename": "1380A_ThreeIndices.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1380A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1471A_StrangePartition.cpp",
+      "filename": "1471A_StrangePartition.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1471A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/1475A_OddDivisor.cpp",
       "filename": "1475A_OddDivisor.cpp",
       "language": "cpp",
       "rating": 900,
       "code": "1475A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1475B_NewYear'sNumber.cpp",
+      "filename": "1475B_NewYear'sNumber.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1475B",
       "tags": []
     },
     {
@@ -3594,11 +3648,209 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/1537B_BadBoy.cpp",
+      "filename": "1537B_BadBoy.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1537B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1543A_ExcitingBets.cpp",
+      "filename": "1543A_ExcitingBets.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1543A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1559A_MochaandMath.cpp",
+      "filename": "1559A_MochaandMath.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1559A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1593B_MakeitDivisibleby25.cpp",
+      "filename": "1593B_MakeitDivisibleby25.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1593B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1606A_ABBalance.cpp",
+      "filename": "1606A_ABBalance.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1606A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1607B_OddGrasshopper.cpp",
+      "filename": "1607B_OddGrasshopper.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1607B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1624B_MakeAP.cpp",
+      "filename": "1624B_MakeAP.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1624B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1675B_MakeItIncreasing.cpp",
+      "filename": "1675B_MakeItIncreasing.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1675B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1679A_AvtoBus.cpp",
+      "filename": "1679A_AvtoBus.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1679A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1696B_NITDestroystheUniverse.cpp",
+      "filename": "1696B_NITDestroystheUniverse.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1696B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1726A_MainakandArray.cpp",
+      "filename": "1726A_MainakandArray.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1726A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1794B_NotDividing.cpp",
+      "filename": "1794B_NotDividing.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1794B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1807D_OddQueries.cpp",
+      "filename": "1807D_OddQueries.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1807D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1828B_PermutationSwap.cpp",
+      "filename": "1828B_PermutationSwap.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1828B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1837B_ComparisonString.cpp",
+      "filename": "1837B_ComparisonString.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1837B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1850D_BalancedRound.cpp",
+      "filename": "1850D_BalancedRound.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1850D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/1855B_LongestDivisorsInterval.cpp",
       "filename": "1855B_LongestDivisorsInterval.cpp",
       "language": "cpp",
       "rating": 900,
       "code": "1855B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1869A_MakeItZeroProblemUnderstanding.cpp",
+      "filename": "1869A_MakeItZeroProblemUnderstanding.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1869A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1875A_JellyfishandUndertale.cpp",
+      "filename": "1875A_JellyfishandUndertale.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1875A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1878C_VasilijeinCacak.cpp",
+      "filename": "1878C_VasilijeinCacak.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1878C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1883B_Chemistry.cpp",
+      "filename": "1883B_Chemistry.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1883B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1904A_Forked!.cpp",
+      "filename": "1904A_Forked!.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1904A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1971C_ClockandStrings.cpp",
+      "filename": "1971C_ClockandStrings.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1971C",
       "tags": []
     },
     {
@@ -3738,11 +3990,38 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/26A_AlmostPrime.cpp",
+      "filename": "26A_AlmostPrime.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "26A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/313A_IlyaandBankAccount.cpp",
+      "filename": "313A_IlyaandBankAccount.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "313A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/318A_EvenOdds.cpp",
       "filename": "318A_EvenOdds.cpp",
       "language": "cpp",
       "rating": 900,
       "code": "318A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/320A_MagicNumbers.cpp",
+      "filename": "320A_MagicNumbers.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "320A",
       "tags": []
     },
     {
@@ -3788,6 +4067,15 @@
       "language": "cpp",
       "rating": 900,
       "code": "451A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/460A_VasyaandSocks.cpp",
+      "filename": "460A_VasyaandSocks.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "460A",
       "tags": []
     },
     {
@@ -3860,6 +4148,15 @@
       "language": "cpp",
       "rating": 900,
       "code": "96A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/977B_Two-gram.cpp",
+      "filename": "977B_Two-gram.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "977B",
       "tags": []
     },
     {

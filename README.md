@@ -54,13 +54,13 @@ Counts are generated, not hand-typed. See the
 
 | Platform | Profile | Status | Source | Freshness | Last verified | Key metrics |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:51.892699+00:00` | **573** solved (183 E / 307 M / 83 H) |
-| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:55.495305+00:00` | Rating **815** (newbie), **444** solved |
-| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:57.772508+00:00` | Rating **922** (★ 1), **700** solved |
-| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:00.216085+00:00` | **26** stars, **447** solved |
-| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:00.764113+00:00` | **6690** pts, **273** solved |
-| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:04.024245+00:00` | Score **836**, **211** solved |
-| **[AtCoder](https://atcoder.jp/users/prathamkashyap)** | `@prathamkashyap` | `failed` | `live` | `unavailable` | `2026-11-17T12:56:04.487169+00:00` | Rating **—** |
+| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:20.199673+00:00` | **598** solved (187 E / 322 M / 89 H) |
+| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:22.785315+00:00` | Rating **815** (newbie), **477** solved |
+| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:23.358713+00:00` | Rating **922** (★ 1), **724** solved |
+| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:23.894748+00:00` | **26** stars, **472** solved |
+| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:25.757432+00:00` | **7880** pts, **319** solved |
+| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:26.966240+00:00` | Score **958**, **242** solved |
+| **[AtCoder](https://atcoder.jp/users/prathamkashyap)** | `@prathamkashyap` | `failed` | `live` | `unavailable` | `2026-12-13T11:04:27.285377+00:00` | Rating **—** |
 
 `fresh` ≤ 48 h · `aging` ≤ 96 h · `stale` > 96 h. Non-live sources are always shown as `snapshot` with their last verified time.
 
