@@ -29,69 +29,114 @@ async function loadData() {
     }
 }
 
+const FRESH_HOURS = 48;
+const AGING_HOURS = 96;
+
+function parseTimestamp(value) {
+    if (!value) return null;
+    const parsed = new Date(value);
+    return Number.isNaN(parsed.getTime()) ? null : parsed;
+}
+
+function classifyFreshness(item, now = new Date()) {
+    const status = String(item.status || '').toLowerCase();
+    const metrics = item.metrics || {};
+    if (Object.keys(metrics).length === 0 || ['failed', 'unavailable', 'unconfigured'].includes(status)) {
+        return 'unavailable';
+    }
+    if ((item.source_type || 'live') !== 'live') {
+        return 'snapshot';
+    }
+    const retrieved = parseTimestamp(item.retrieved_at);
+    if (!retrieved) return 'stale';
+    const ageHours = (now.getTime() - retrieved.getTime()) / 3600000;
+    if (ageHours < 0) return 'stale';
+    if (ageHours <= FRESH_HOURS) return 'fresh';
+    if (ageHours <= AGING_HOURS) return 'aging';
+    return 'stale';
+}
+
+function metricLines(stat) {
+    const metrics = stat.metrics || {};
+    const platform = (stat.platform || '').toLowerCase();
+    const lines = [];
+
+    if (platform === 'leetcode') {
+        lines.push(`${metrics.solved || 0} solved`);
+        lines.push(`${metrics.easy || 0}E / ${metrics.medium || 0}M / ${metrics.hard || 0}H`);
+        if (metrics.streak_days) lines.push(`${metrics.streak_days} day streak`);
+    } else if (platform === 'codeforces') {
+        lines.push(`Rating: ${metrics.rating || 'N/A'} (${metrics.rank || 'N/A'})`);
+        lines.push(`${metrics.solved || 0} solved`);
+    } else if (platform === 'codechef') {
+        lines.push(`Rating: ${metrics.rating || 'N/A'} (★${metrics.stars || 0})`);
+        lines.push(`${metrics.solved || 0} solved`);
+        if (metrics.league) lines.push(String(metrics.league));
+    } else if (platform === 'hackerrank') {
+        lines.push(`${metrics.total_stars || 0} stars`);
+        lines.push(`${metrics.total_challenges_solved || 0} solved`);
+    } else if (platform === 'hackerearth') {
+        lines.push(`${metrics.points || 0} points`);
+        lines.push(`${metrics.solved || 0} solved`);
+    } else if (platform === 'geeksforgeeks') {
+        lines.push(`Score: ${metrics.coding_score || 0}`);
+        lines.push(`${metrics.solved || 0} solved`);
+    } else if (Object.keys(metrics).length > 0) {
+        lines.push(`${Object.keys(metrics).length} metrics available`);
+    } else {
+        lines.push('No metrics available');
+    }
+
+    return lines;
+}
+
+function appendText(parent, tag, className, text) {
+    const element = document.createElement(tag);
+    if (className) element.className = className;
+    element.textContent = text;
+    parent.appendChild(element);
+    return element;
+}
+
 function renderStats() {
     const container = document.getElementById('stats-container');
     document.getElementById('stats-loading').style.display = 'none';
+    container.replaceChildren();
 
     if (!externalStats || externalStats.length === 0) {
-        container.innerHTML = '<p>No statistics available</p>';
+        appendText(container, 'p', '', 'No statistics available');
         return;
     }
 
-    const html = externalStats.map(stat => {
-        const platform = stat.platform.toLowerCase();
-        const metrics = stat.metrics || {};
-        const statusClass = stat.source_type === 'live' ? 'status-live' : 'status-snapshot';
-        const statusText = stat.source_type === 'live' ? '🟢 Live' : '📸 Snapshot';
+    for (const stat of externalStats) {
+        const card = document.createElement('div');
+        card.className = 'stat-card';
 
-        let detailHtml = '';
-        if (platform === 'leetcode') {
-            detailHtml = `
-                <div class="stat-detail">${metrics.solved || 0} solved</div>
-                <div class="stat-detail">${metrics.easy || 0}E / ${metrics.medium || 0}M / ${metrics.hard || 0}H</div>
-                ${metrics.streak_days ? `<div class="stat-detail">${metrics.streak_days} day streak</div>` : ''}
-            `;
-        } else if (platform === 'codeforces') {
-            detailHtml = `
-                <div class="stat-detail">Rating: ${metrics.rating || 'N/A'} (${metrics.rank || 'N/A'})</div>
-                <div class="stat-detail">${metrics.solved || 0} solved</div>
-            `;
-        } else if (platform === 'codechef') {
-            detailHtml = `
-                <div class="stat-detail">Rating: ${metrics.rating || 'N/A'} (★${metrics.stars || 0})</div>
-                <div class="stat-detail">${metrics.solved || 0} solved</div>
-                ${metrics.league ? `<div class="stat-detail">${metrics.league}</div>` : ''}
-            `;
-        } else if (platform === 'hackerrank') {
-            detailHtml = `
-                <div class="stat-detail">${metrics.total_stars || 0} stars</div>
-                <div class="stat-detail">${metrics.total_challenges_solved || 0} solved</div>
-            `;
-        } else if (platform === 'hackerearth') {
-            detailHtml = `
-                <div class="stat-detail">${metrics.points || 0} points</div>
-                <div class="stat-detail">${metrics.solved || 0} solved</div>
-            `;
-        } else if (platform === 'geeksforgeeks') {
-            detailHtml = `
-                <div class="stat-detail">Score: ${metrics.coding_score || 0}</div>
-                <div class="stat-detail">${metrics.solved || 0} solved</div>
-            `;
-        } else {
-            detailHtml = `<div class="stat-detail">Platform data available</div>`;
+        appendText(card, 'h3', '', stat.platform || 'Unknown platform');
+
+        const badges = document.createElement('div');
+        badges.className = 'stat-badges';
+        const sourceBadge = appendText(
+            badges,
+            'span',
+            'status-badge ' + ((stat.source_type || 'live') === 'live' ? 'status-live' : 'status-snapshot'),
+            (stat.source_type || 'live') === 'live' ? 'Live retrieval' : 'Snapshot'
+        );
+        sourceBadge.title = 'Data source type';
+        const freshness = classifyFreshness(stat);
+        appendText(badges, 'span', 'freshness-badge freshness-' + freshness, freshness);
+        card.appendChild(badges);
+
+        appendText(card, 'div', 'stat-detail', `Status: ${stat.status || 'unknown'}`);
+        appendText(card, 'div', 'stat-detail', `Last verified: ${stat.retrieved_at || 'unknown'}`);
+        appendText(card, 'div', 'stat-detail', `Method: ${stat.retrieval_method || stat.source || 'unknown'}`);
+
+        for (const line of metricLines(stat)) {
+            appendText(card, 'div', 'stat-detail', line);
         }
 
-        return `
-            <div class="stat-card">
-                <h3>${stat.platform}</h3>
-                <div class="stat-value">${Object.keys(metrics).length > 0 ? 'Active' : 'N/A'}</div>
-                ${detailHtml}
-                <span class="status-badge ${statusClass}">${statusText}</span>
-            </div>
-        `;
-    }).join('');
-
-    container.innerHTML = html;
+        container.appendChild(card);
+    }
 }
 
 function renderProblems() {

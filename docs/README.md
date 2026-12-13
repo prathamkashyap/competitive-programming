@@ -6,14 +6,14 @@ This directory contains documentation, generated statistics, and the interactive
 
 ## Contents
 
-- **[dashboard/](dashboard/)** - Interactive web dashboard with live platform statistics and searchable problem browser
+- **[dashboard/](dashboard/)** - Interactive dashboard over saved platform statistics with a searchable problem browser
 - **[generated/](generated/)** - Auto-generated statistics and indexes
   - `stats.md` - Repository file counts and breakdowns
   - `problem-index.md` - Complete solution index
   - `problem-index.json` - Machine-readable problem data
-  - `external-stats.md` - Live platform statistics with methodology
+  - `external-stats.md` - Per-platform statistics with status, source, freshness and last-verified time
   - `external-stats.json` - Machine-readable platform data
-  - `badges/` - Auto-generated SVG badges for README
+  - `badges/` - Auto-generated SVG badges (rendered once, in the README hero)
 - **[STATS_METHODOLOGY.md](STATS_METHODOLOGY.md)** - Detailed explanation of how external platform statistics are fetched
 - **[INCREMENTAL_VALIDATION.md](INCREMENTAL_VALIDATION.md)** - Multi-language validation ledger, migration, change detection, and profile invalidation
 - **[SUBMISSION_IMPORT.md](SUBMISSION_IMPORT.md)** - Cloud-only submission import, platform capabilities, and Codeforces connector
@@ -25,10 +25,12 @@ This directory contains documentation, generated statistics, and the interactive
 ## Interactive Dashboard
 
 The [dashboard](dashboard/) provides:
-- Live platform statistics from external accounts
+- Saved platform statistics with source type, retrieval status, last verified time and freshness
 - Searchable and filterable problem browser
 - Random problem picker
 - Mobile-friendly responsive design
+
+It reads generated files and is not a real-time data feed.
 
 **GitHub Pages URL:** https://prathamkashyap.github.io/competitive-programming/dashboard/
 
@@ -48,8 +50,8 @@ python3 scripts/generate_stats.py
 python3 scripts/external_stats.py
 ```
 
-###  Scheduled Updates
-A GitHub Action runs daily to keep external stats fresh.
+### Scheduled Updates
+The External Statistics workflow runs daily at 00:00 UTC (and on manual dispatch). It refreshes data where providers permit it; each platform's own retrieval timestamp determines its freshness, not the workflow execution time.
 
 > [!WARNING]
 > Do not edit files in `generated/` manually - your changes will be overwritten.
@@ -61,7 +63,8 @@ A GitHub Action runs daily to keep external stats fresh.
 See [STATS_METHODOLOGY.md](STATS_METHODOLOGY.md) for:
 - How each platform's statistics are fetched
 - Rate limits and best practices
-- Live vs snapshot data philosophy
+- Live vs snapshot data philosophy and freshness thresholds
+- Why a successful workflow run does not imply fresh published data
 - Troubleshooting guide
 
 ---

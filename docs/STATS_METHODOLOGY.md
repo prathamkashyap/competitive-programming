@@ -229,12 +229,21 @@ Each platform is fetched independently:
 - Partial success is acceptable for scheduled workflows
 - Each platform's errors are logged separately
 
+### Fatal vs Per-Platform Failures
+
+Per-platform failures stay isolated. Orchestrator, serialization or output-validation failures are fatal:
+- If no platform produced usable data, the run exits non-zero and leaves the previous generated output unchanged.
+- Generated JSON/Markdown are verified before badges and the README are updated.
+- The workflow no longer marks the generator step `continue-on-error`; a fatal failure stops the run instead of letting old files be committed as if refreshed.
+- A push failure fails the workflow rather than being reported as success.
+
 ### Snapshot Fallback
 
 If live retrieval fails (UNAVAILABLE or FAILED status):
 - Attempts to load from verified snapshot data
 - Snapshot data is clearly marked with `source_type: "snapshot"`
-- Timestamps indicate when snapshot was last verified
+- The timestamp is the snapshot's capture/verification date, never the current workflow time
+- Re-loading a snapshot does not change its timestamp
 
 ## Live vs Snapshot Philosophy
 
@@ -256,6 +265,20 @@ If live retrieval fails (UNAVAILABLE or FAILED status):
 ### Principle
 
 **Never merge snapshot data into live records.** Live and snapshot data are kept strictly separate to maintain transparency about data freshness and source.
+
+### Freshness Classification
+
+Freshness is derived from each platform's own retrieval timestamp, never from the workflow execution time:
+
+| State | Meaning |
+| :--- | :--- |
+| `fresh` | Live data retrieved within 48 hours. |
+| `aging` | Live data older than 48 hours but within 96 hours. |
+| `stale` | Live data older than 96 hours, a missing timestamp, or a timestamp in the future. |
+| `snapshot` | Non-live source; shown with its last verified time regardless of age. |
+| `unavailable` | No usable metrics, or status `failed`/`unavailable`/`unconfigured`. |
+
+The thresholds are defined in `scripts/external_stats/freshness.py` and mirrored by the dashboard.
 
 ## Rate Limiting
 
@@ -299,18 +322,20 @@ Machine-readable JSON with all platform statistics:
 ### external-stats.md
 
 Human-readable Markdown with:
-- Platform summary table
+- A generated-at line describing the report time (not a platform retrieval time)
+- Platform summary table with status, source, freshness and last-verified time
 - Detailed platform profiles
 - Methodology notes
-- Status badges (live, snapshot)
 
 ### README.md Updates
 
-The "External Platform Statistics" section is automatically updated with:
-- Current statistics for each platform
-- Live/snapshot status indicators
-- Key highlights
-- Links to detailed external-stats.md
+The marked "External Platform Statistics" section is automatically updated with:
+- A compact summary for each platform
+- Retrieval status, live/snapshot source type, freshness and last-verified time
+- Key metrics
+- A link to the detailed external-stats.md
+
+The four canonical SVG badges are authored once in the README hero. The generator never inserts badges into the marked section. Missing, duplicated or malformed markers abort the update instead of overwriting unrelated content.
 
 ## Scheduled Updates
 
@@ -324,17 +349,33 @@ The "External Platform Statistics" section is automatically updated with:
 
 **Behavior**:
 - Runs `scripts/external_stats.py`
-- Continues even if some platforms fail (partial success acceptable)
+- Continues after individual platform failures (partial success acceptable)
+- Fails when no platform produced usable data or generated output validation fails
+- Writes a per-platform status/freshness table to the Actions job summary
 - Auto-commits generated files and pushes them with `GITHUB_TOKEN`
   (`permissions: contents: write`)
 - Commit message: `Update external platform statistics`
 - Skips the commit when there are no generated changes
 - Does not suppress push failures: a rejected push fails the workflow
+- Retries a rejected push with fetch/rebase up to three times, aborting loudly on conflict
 
 **Files Committed**:
 - `docs/generated/external-stats.json`
 - `docs/generated/external-stats.md`
+- `docs/generated/badges/`
+- `docs/generated/problem-index.json` and `docs/generated/problem-index.md`
+- `docs/generated/stats.json` and `docs/generated/stats.md`
 - `README.md` (External Platform Statistics section)
+
+### Why published statistics can be older than recent workflow runs
+
+A successful workflow run does not prove that new data reached the default branch. Historical runs on December 10-12, 2026 retrieved live metrics and created a local commit, but the push was rejected:
+
+```
+remote: Permission to prathamkashyap/competitive-programming.git denied to github-actions[bot].
+```
+
+The workflow reported success because the push step used `continue-on-error`. The published data therefore remained at the November 17, 2026 commit. The workflow now declares `contents: write` and fails on a rejected push. Repository workflow permissions can still block the Actions token, in which case the run fails visibly instead of leaving stale data.
 
 ## Data Philosophy
 
@@ -352,8 +393,9 @@ Every metric includes:
 - Source (API endpoint, GraphQL, embedded state, snapshot)
 - Source type (live or snapshot)
 - Retrieval method
-- Timestamp
+- Per-platform retrieval or snapshot timestamp
 - Status (success, partial, unavailable, failed)
+- Freshness derived from that timestamp
 
 ## Troubleshooting
 
