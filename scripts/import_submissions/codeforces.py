@@ -131,6 +131,7 @@ class CodeforcesClient:
         initial_backoff: float = 2.0,
         backoff_factor: float = 2.0,
         timeout: float = 30.0,
+        timestamp_fn: Callable[[], float] = time.time,
     ) -> None:
         self.handle = (handle or "").strip()
         if not self.handle:
@@ -142,15 +143,23 @@ class CodeforcesClient:
         self._opener = opener or urllib.request.urlopen
         self._sleep = sleep
         self._timeout = timeout
+        self._timestamp_fn = timestamp_fn
         self._max_retries = max(0, int(max_retries))
         self._initial_backoff = max(0.0, float(initial_backoff))
         self._backoff_factor = max(1.0, float(backoff_factor))
         self._rate_limiter = RateLimiter(rate_limit_seconds, sleep=sleep, clock=clock)
 
+    def _redact(self, text: str) -> str:
+        for secret in (self._api_key, self._api_secret):
+            if secret:
+                text = text.replace(secret, "[redacted]")
+        return text
+
     def _build_url(self, method: str, params: Dict[str, Any]) -> str:
         query_params = {key: str(value) for key, value in params.items()}
         if self._api_key and self._api_secret:
             query_params["apiKey"] = self._api_key
+            query_params["time"] = str(int(self._timestamp_fn()))
             query = urllib.parse.urlencode(sorted(query_params.items()))
             random_prefix = secrets.token_hex(3)
             payload = "%s/%s?%s#%s" % (random_prefix, method, query, self._api_secret)
@@ -177,7 +186,9 @@ class CodeforcesClient:
                 if not isinstance(payload, dict):
                     raise CodeforcesAPIError("Unexpected Codeforces API response for %s" % method)
                 if payload.get("status") != "OK":
-                    comment = _short(payload.get("comment") or "Unknown API error")
+                    comment = self._redact(
+                        _short(payload.get("comment") or "Unknown API error")
+                    )
                     lowered = comment.lower()
                     if _is_source_denial(comment):
                         raise CodeforcesSourceAccessError(
@@ -202,8 +213,9 @@ class CodeforcesClient:
                     self._sleep(delay)
                     delay *= self._backoff_factor
                     continue
+                detail = ": %s" % self._redact(comment) if comment else ""
                 raise CodeforcesAPIError(
-                    "Codeforces API HTTP %s for %s" % (error.code, method)
+                    "Codeforces API HTTP %s for %s%s" % (error.code, method, detail)
                 ) from None
             except (urllib.error.URLError, TimeoutError, ConnectionError):
                 if attempt < self._max_retries:
