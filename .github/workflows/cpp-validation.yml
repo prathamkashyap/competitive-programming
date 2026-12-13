@@ -8,28 +8,63 @@ on:
       - '**.cpp'
       - '**.cc'
       - '**.cxx'
+      - '**.py'
+      - '**.java'
       - 'templates/**'
       - 'scripts/**'
       - 'tests/**'
+      - 'submissions/**'
+      - 'data/validation/**'
+      - 'data/submissions/**'
       - '.github/workflows/cpp-validation.yml'
   pull_request:
     paths:
       - '**.cpp'
       - '**.cc'
       - '**.cxx'
+      - '**.py'
+      - '**.java'
       - 'templates/**'
       - 'scripts/**'
       - 'tests/**'
+      - 'submissions/**'
+      - 'data/validation/**'
+      - 'data/submissions/**'
       - '.github/workflows/cpp-validation.yml'
+  workflow_dispatch:
+    inputs:
+      force_full:
+        description: 'Revalidate every C++ file, ignoring ledger records'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cpp-validation-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
 
     steps:
       - name: Checkout repository
+        if: github.event_name != 'pull_request'
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Checkout pull request head
+        if: github.event_name == 'pull_request'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          token: ${{ github.token }}
+          fetch-depth: 0
 
       - name: Verify C++ compiler
         timeout-minutes: 2
@@ -50,7 +85,7 @@ jobs:
             g++ --version
             COMPILER="g++"
           fi
-          # Verify C++17 compatibility with minimal test
+          # Verify the compiler can parse a minimal translation unit.
           echo 'int main() { return 0; }' | $COMPILER -std=c++17 -fsyntax-only -x c++ -
 
       - name: Verify Python installation
@@ -59,7 +94,7 @@ jobs:
           python3 --version
 
       - name: Run unit tests
-        timeout-minutes: 3
+        timeout-minutes: 5
         run: |
           python3 -m unittest discover tests
 
@@ -74,17 +109,170 @@ jobs:
           test -f docs/generated/problem-index.md
           test -f docs/generated/stats.json
 
-      - name: Run C++ validation
-        timeout-minutes: 10
+      - name: Preserve generated statistics for artifact
         run: |
-          python3 scripts/validate_cpp.py
+          mkdir -p "$RUNNER_TEMP/generated-stats"
+          cp docs/generated/stats.md \
+             docs/generated/problem-index.md \
+             docs/generated/stats.json \
+             "$RUNNER_TEMP/generated-stats/"
+
+      - name: Restore generated statistics
+        run: |
+          # The statistics check only needs to run; these outputs are not part
+          # of this workflow's commit. Restore the known generated paths so a
+          # rebase/retry starts from a clean tree.
+          git checkout -- \
+            docs/generated/stats.md \
+            docs/generated/problem-index.md \
+            docs/generated/problem-index.json \
+            docs/generated/stats.json
+
+      - name: Determine changed files
+        id: changes
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_REPO_FULL_NAME: ${{ github.event.pull_request.head.repo.full_name }}
+        run: |
+          mode="all"
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            base_remote="origin"
+            if [ "$HEAD_REPO_FULL_NAME" != "$GITHUB_REPOSITORY" ]; then
+              git remote add upstream "https://github.com/${GITHUB_REPOSITORY}.git" 2>/dev/null || true
+              base_remote="upstream"
+            fi
+            git fetch "$base_remote" "$BASE_REF" --no-tags
+            base=$(git merge-base FETCH_HEAD HEAD)
+
+            git diff --name-status -z "$base" HEAD > "$RUNNER_TEMP/changes.bin"
+            mode="changed"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            before="${{ github.event.before }}"
+            if [ "$before" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$before^{commit}" 2>/dev/null; then
+              echo "No usable base commit; validating the full source population."
+            else
+              git diff --name-status -z "$before" "${{ github.event.after }}" > "$RUNNER_TEMP/changes.bin"
+              mode="changed"
+            fi
+          fi
+          if [ "${{ inputs.force_full }}" = "true" ]; then
+            mode="forced"
+          fi
+          if [ "$mode" = "changed" ] && [ ! -f data/validation/ledger.json ] && [ ! -f data/validation/cpp-ledger.json ]; then
+            echo "No validation ledger yet; running a full baseline scan."
+            mode="all"
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+
+      - name: Run incremental source validation
+        timeout-minutes: 30
+        run: |
+          args=(--ledger data/validation/ledger.json --repo-root . --json-report "$RUNNER_TEMP/validation-report.json")
+          if [ "${{ steps.changes.outputs.mode }}" = "changed" ]; then
+            args+=(--changed-files "$RUNNER_TEMP/changes.bin")
+          elif [ "${{ steps.changes.outputs.mode }}" = "forced" ]; then
+            args+=(--force)
+          fi
+          python3 scripts/validate_sources.py "${args[@]}"
+
+      - name: Persist validation ledger
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        env:
+          PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          if [ ! -d data/validation ]; then
+            echo "No validation ledger was produced."
+            exit 0
+          fi
+          git config user.name "prathamkashyap"
+          git config user.email "77629675+prathamkashyap@users.noreply.github.com"
+          git add data/validation
+          if git diff --staged --quiet; then
+            echo "Validation ledger unchanged."
+            exit 0
+          fi
+          # Pushed with GITHUB_TOKEN, so this commit does not retrigger the workflow.
+          git commit -m "Update validation ledger"
+
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            branch="$PR_HEAD_REF"
+          else
+            branch="${GITHUB_REF_NAME}"
+          fi
+
+          reconcile() {
+            if [ ! -f data/validation/ledger.json ]; then
+              return 0
+            fi
+            if ! python3 scripts/validation/merge_ledger.py \
+                --reconcile \
+                --ledger data/validation/ledger.json \
+                --output data/validation/ledger.json \
+                --repo-root .; then
+              echo "::error::Could not reconcile the validation ledger with the checkout."
+              return 1
+            fi
+            if ! git diff --quiet -- data/validation/ledger.json; then
+              git add data/validation/ledger.json
+              git commit -m "Reconcile validation ledger with source tree"
+            fi
+          }
+
+          if ! reconcile; then
+            exit 1
+          fi
+
+          for attempt in 1 2 3; do
+            if [ -n "$(git status --porcelain)" ]; then
+              echo "::error::Refusing to rebase with a dirty working tree."
+              git status --short
+              exit 1
+            fi
+            if git push origin "HEAD:$branch"; then
+              exit 0
+            fi
+            echo "Ledger push rejected; retrying after rebase (attempt $attempt)."
+            git fetch origin "$branch"
+            if git rebase "origin/$branch"; then
+              if ! reconcile; then
+                exit 1
+              fi
+              continue
+            fi
+            conflicted=$(git diff --name-only --diff-filter=U)
+            if [ "$conflicted" = "data/validation/ledger.json" ]; then
+              git show :1:data/validation/ledger.json > "$RUNNER_TEMP/ledger-base.json" 2>/dev/null || true
+              git show :2:data/validation/ledger.json > "$RUNNER_TEMP/ledger-ours.json" 2>/dev/null || true
+              git show :3:data/validation/ledger.json > "$RUNNER_TEMP/ledger-theirs.json" 2>/dev/null || true
+              if python3 scripts/validation/merge_ledger.py \
+                  --base "$RUNNER_TEMP/ledger-base.json" \
+                  --ours "$RUNNER_TEMP/ledger-ours.json" \
+                  --theirs "$RUNNER_TEMP/ledger-theirs.json" \
+                  --output data/validation/ledger.json \
+                  --repo-root . \
+                && git add data/validation/ledger.json \
+                && GIT_EDITOR=true git rebase --continue; then
+                if ! reconcile; then
+                  exit 1
+                fi
+                continue
+              fi
+            fi
+            git rebase --abort 2>/dev/null || true
+            echo "::error::Could not rebase the validation ledger onto $branch."
+            exit 1
+          done
+          echo "::error::Could not persist the validation ledger."
+          exit 1
+
+      - name: Note fork ledger limitation
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name != github.repository
+        run: |
+          echo "Fork pull request: ledger updates cannot be pushed back to the fork; unchanged files may be revalidated on later runs."
 
       - name: Upload generated statistics
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: generated-stats
-          path: |
-            docs/generated/stats.md
-            docs/generated/problem-index.md
-            docs/generated/stats.json
+          path: ${{ runner.temp }}/generated-stats/

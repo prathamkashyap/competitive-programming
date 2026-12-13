@@ -7,6 +7,17 @@ on:
   workflow_dispatch:
     # Allow manual trigger via GitHub Actions UI
 
+# Required so GITHUB_TOKEN can push the generated statistics commit.
+# If the repository restricts token permissions (Settings -> Actions ->
+# General -> Workflow permissions), "Read and write permissions" must be
+# enabled there as well.
+permissions:
+  contents: write
+
+concurrency:
+  group: update-external-stats
+  cancel-in-progress: false
+
 jobs:
   update-stats:
     runs-on: ubuntu-latest
@@ -37,14 +48,45 @@ jobs:
           test -f docs/generated/problem-index.json || echo "Warning: problem-index.json not generated"
 
       - name: Commit generated files
+        id: commit
         run: |
           git config user.name "prathamkashyap"
           git config user.email "77629675+prathamkashyap@users.noreply.github.com"
-          git add docs/generated/external-stats.json docs/generated/external-stats.md docs/generated/badges/ docs/generated/problem-index.json docs/generated/stats.json README.md
-          git diff --staged --quiet || git commit -m "chore(stats): update external platform statistics"
-        continue-on-error: true
+          git add \
+            docs/generated/external-stats.json \
+            docs/generated/external-stats.md \
+            docs/generated/badges/ \
+            docs/generated/problem-index.json \
+            docs/generated/problem-index.md \
+            docs/generated/stats.json \
+            docs/generated/stats.md \
+            README.md
+          if git diff --staged --quiet; then
+            echo "No generated changes to commit"
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "Update external platform statistics"
+            echo "committed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Push changes
+        if: steps.commit.outputs.committed == 'true'
         run: |
-          git push
-        continue-on-error: true
+          for attempt in 1 2 3; do
+            if [ -n "$(git status --porcelain)" ]; then
+              echo "::error::Refusing to rebase with a dirty working tree."
+              git status --short
+              exit 1
+            fi
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected; retrying after rebase (attempt $attempt)."
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort 2>/dev/null || true
+              echo "::error::Could not rebase generated statistics onto ${GITHUB_REF_NAME}."
+              exit 1
+            fi
+          done
+          echo "::error::Could not push generated statistics."
+          exit 1

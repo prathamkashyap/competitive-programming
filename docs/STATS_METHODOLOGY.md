@@ -325,8 +325,11 @@ The "External Platform Statistics" section is automatically updated with:
 **Behavior**:
 - Runs `scripts/external_stats.py`
 - Continues even if some platforms fail (partial success acceptable)
-- Auto-commits generated files with conventional commit message
-- Commit message: `chore(stats): update external platform statistics`
+- Auto-commits generated files and pushes them with `GITHUB_TOKEN`
+  (`permissions: contents: write`)
+- Commit message: `Update external platform statistics`
+- Skips the commit when there are no generated changes
+- Does not suppress push failures: a rejected push fails the workflow
 
 **Files Committed**:
 - `docs/generated/external-stats.json`
