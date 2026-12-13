@@ -29,13 +29,16 @@ python3 scripts/generate_stats.py
 
 ### external_stats.py
 
-Fetches live statistics from external competitive programming platforms.
+Retrieves statistics from external competitive programming platforms.
 
 **What it does:**
 - Discovers profile URLs from README files
 - Fetches statistics from Codeforces, LeetCode, CodeChef, HackerRank, HackerEarth, GeeksforGeeks
 - Uses official APIs, public GraphQL, and structured profiles
-- Generates badges and updates README with platform statistics
+- Falls back to clearly labelled snapshots when live retrieval fails
+- Classifies freshness (fresh/aging/stale/snapshot/unavailable) from each
+  platform's own retrieval timestamp
+- Generates badges and updates only the marked README statistics section
 
 **Usage:**
 ```bash
@@ -45,8 +48,14 @@ python3 scripts/external_stats.py
 **Output:**
 - `docs/generated/external-stats.json` - Platform statistics in JSON
 - `docs/generated/external-stats.md` - Platform statistics in markdown
-- `docs/generated/badges/` - SVG badges for README
-- Updated `README.md` with platform statistics
+- `docs/generated/badges/` - SVG badges for the README hero
+- Updated `README.md` external-statistics section (no badge images)
+
+**Behavior:**
+- Per-platform failures are isolated and reported.
+- If no platform yields usable data, it exits non-zero and leaves previous
+  output unchanged.
+- Generated output is validated before badges and README are updated.
 
 **Platform methods:**
 - Codeforces: Official API (rate limited to 1 req/2s)
@@ -123,8 +132,9 @@ The repository uses three GitHub Actions workflows:
 
 ### .github/workflows/cpp-validation.yml
 
-Runs on push, pull request, and manual dispatch to validate source compilation
-incrementally across every supported language.
+Display name: `Incremental Source Validation`. Runs on push, pull request, and
+manual dispatch to validate source compilation incrementally across every
+supported language.
 
 **Triggers:**
 - Push to main

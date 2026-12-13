@@ -38,14 +38,60 @@ jobs:
       - name: Run external statistics generator
         run: |
           python3 scripts/external_stats.py
-        continue-on-error: true
-        # Continue even if some platforms fail - partial success is acceptable
 
-      - name: Check generated files exist
+      - name: Verify generated external statistics
         run: |
-          test -f docs/generated/external-stats.json || echo "Warning: external-stats.json not generated"
-          test -f docs/generated/external-stats.md || echo "Warning: external-stats.md not generated"
-          test -f docs/generated/problem-index.json || echo "Warning: problem-index.json not generated"
+          python3 - <<'PY'
+          from pathlib import Path
+          from scripts.external_stats.external_stats import validate_generated_outputs
+
+          print(validate_generated_outputs(Path("docs/generated")))
+          PY
+
+      - name: Summarize external statistics
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from scripts.external_stats.freshness import classify_freshness
+
+          path = Path("docs/generated/external-stats.json")
+          lines = ["### External Statistics", ""]
+          if not path.is_file():
+              lines.append("No external statistics output is present.")
+          else:
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8"))
+              except ValueError:
+                  data = []
+                  lines.append("external-stats.json is not valid JSON.")
+              if data:
+                  lines.extend([
+                      "| Platform | Status | Source | Freshness | Last verified |",
+                      "| :--- | :--- | :--- | :--- | :--- |",
+                  ])
+                  for item in data:
+                      freshness = classify_freshness(
+                          item.get("retrieved_at"),
+                          item.get("source_type", "live"),
+                          item.get("status"),
+                          bool(item.get("metrics")),
+                      )
+                      lines.append(
+                          "| %s | %s | %s | %s | %s |"
+                          % (
+                              item.get("platform", "unknown"),
+                              item.get("status", "unknown"),
+                              item.get("source_type", "unknown"),
+                              freshness,
+                              item.get("retrieved_at") or "unknown",
+                          )
+                      )
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
+              handle.write("\n".join(lines) + "\n")
+          PY
 
       - name: Commit generated files
         id: commit

@@ -1,202 +1,223 @@
-# Competitive Programming & Algorithmic Problem Solving
+# Competitive Programming
 
-My personal collection of competitive programming solutions, reusable templates, and algorithmic notes that I use for contest practice and interview preparation.
+> A personal algorithmic workspace, solution archive and submission pipeline.
 
----
+Solutions, contest templates, theory notes, and the automation that keeps them
+organized - built for practice, interviews and long-term recall.
 
-## Quick Links
+[![Codeforces rating](docs/generated/badges/codeforces-rating.svg)](https://codeforces.com/profile/prathamkashyap)
+[![LeetCode solved](docs/generated/badges/leetcode-solved.svg)](https://leetcode.com/u/prathamkashyap/)
+[![CodeChef rating](docs/generated/badges/codechef-rating.svg)](https://www.codechef.com/users/prathamkashyap)
+[![Repository solutions](docs/generated/badges/repo-solutions.svg)](docs/generated/stats.md)
 
-- [Interactive Dashboard](docs/dashboard/index.html) - Live stats and searchable problem browser
-- [Notes & Cheat Sheets](notes/) - Theory and quick reference for contest revision
-- [Templates](templates/) - Copy-paste ready data structures and algorithms
-- [Codeforces Solutions](codeforces/) - Problems organized by rating
-- [Submission Import](docs/SUBMISSION_IMPORT.md) - Cloud-only synchronization of accepted submissions
-- [Incremental Validation](docs/INCREMENTAL_VALIDATION.md) - Content-aware multi-language validation ledger
-- [Documentation](docs/) - Stats, methodology, and patterns
-
-## Repository at a Glance
-
-**463** solutions • **476** C++ • **2** Python • **2** Java • **17** templates • **20** notes
+[Dashboard](docs/dashboard/index.html) · [Submission Import](docs/SUBMISSION_IMPORT.md) · [Validation Ledger](docs/INCREMENTAL_VALIDATION.md) · [Documentation](docs/)
 
 ---
 
-## Live Platform Statistics
+## Navigate
 
-![Codeforces Rating](docs/generated/badges/codeforces-rating.svg)
-![LeetCode Solved](docs/generated/badges/leetcode-solved.svg)
-![CodeChef Rating](docs/generated/badges/codechef-rating.svg)
-![Repo Solutions](docs/generated/badges/repo-solutions.svg)
+| Explore | Reference | Automation |
+| :--- | :--- | :--- |
+| [Repository overview](#repository-overview) | [Templates](templates/) | [Submission import](docs/SUBMISSION_IMPORT.md) |
+| [External statistics](#external-platform-statistics) | [Notes and cheat sheets](notes/) | [Incremental validation](docs/INCREMENTAL_VALIDATION.md) |
+| [Repository contents](#repository-contents) | [Algorithmic patterns](patterns/) | [Workflows](#automation-and-workflows) |
+| [Solution archive](codeforces/) | [Interview prep](interview/) | [Dashboard](docs/dashboard/index.html) |
+
+---
+
+## Repository Overview
+
+This repository is where I keep the work around competitive programming rather
+than only the accepted answers: the solutions themselves, reusable contest
+templates, short theory notes, pattern write-ups, interview preparation, and the
+tooling that indexes, validates and imports submissions.
+
+Two source populations are deliberately kept separate:
+
+- **The problem library** - manually maintained solutions under the platform
+  directories, organized for reading and reuse.
+- **The submission archive** - original submitted source imported from the cloud
+  into `submissions/` by a reviewed pull request. It is never mixed into the
+  manually maintained problem counts.
+
+Counts are generated, not hand-typed. See the
+[repository statistics](docs/generated/stats.md),
+[problem index](docs/generated/problem-index.md), and
+[external platform report](docs/generated/external-stats.md).
+
+---
+
+## External Platform Statistics
 
 <!-- START_EXTERNAL_STATS -->
 ### External Platform Statistics
 
-Public profile statistics from external competitive programming platforms (verified from public APIs, GraphQL, and structured profiles):
+| Platform | Profile | Status | Source | Freshness | Last verified | Key metrics |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
+| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:51.892699+00:00` | **573** solved (183 E / 307 M / 83 H) |
+| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:55.495305+00:00` | Rating **815** (newbie), **444** solved |
+| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:55:57.772508+00:00` | Rating **922** (★ 1), **700** solved |
+| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:00.216085+00:00` | **26** stars, **447** solved |
+| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:00.764113+00:00` | **6690** pts, **273** solved |
+| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `stale` | `2026-11-17T12:56:04.024245+00:00` | Score **836**, **211** solved |
+| **[AtCoder](https://atcoder.jp/users/prathamkashyap)** | `@prathamkashyap` | `failed` | `live` | `unavailable` | `2026-11-17T12:56:04.487169+00:00` | Rating **—** |
 
+`fresh` ≤ 48 h · `aging` ≤ 96 h · `stale` > 96 h. Non-live sources are always shown as `snapshot` with their last verified time.
 
-![Codeforces Rating](docs/generated/badges/codeforces-rating.svg) 
-![LeetCode Solved](docs/generated/badges/leetcode-solved.svg) 
-![CodeChef Rating](docs/generated/badges/codechef-rating.svg) 
-![Repo Solutions](docs/generated/badges/repo-solutions.svg)
-
-
-| Platform | Profile | Status | Solves / Rating | Key Highlights |
-| :--- | :--- | :---: | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `live` | **573** solved (183 E / 307 M / 83 H) | 90.5% AC, #164,340, 142d streak, 12 badges |
-| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `live` | Rating **815** (`newbie`), **444** solved | Max rating 815, Official API verified |
-| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `live` | Rating **922** (★ 1 Star), **700** solved | Diamond Badge achieved, Silver League, DSA Monday **1067** (Rank #2,341) |
-| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `live` | **26** stars, **447** solved | Problem Solving 6★ (#1,086), SQL 5★ (#1), C++ 5★/Java 5★/Python 5★ |
-| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `live` | **6,690** pts, **273** solved (329 subs) | 18 badges |
-| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `live` | Score **836**, **211** solved | 69 POTDs solved, 69d streak, 209 subs (2026) |
-
-<details>
-<summary><b>Detailed Platform Breakdown & Honors</b></summary>
-
-#### LeetCode ([@prathamkashyap](https://leetcode.com/u/prathamkashyap))
-- **Problem Solves**: `573` total (Easy: `183`, Medium: `307`, Hard: `83`)
-- **Submissions & Acceptance**: `1143` submissions, `1034` accepted (`90.5%` AC rate)
-- **Rankings & Streaks**: Global Rank `#164,340`, `142` days current streak, `146` total active days
-- **Languages**: C++ (`552`), Java (`119`), Python3 (`119`), Pandas (`15`)
-- **Featured Badges**: 100 Days Badge 2026, 50 Days Badge 2026, 100 Days Badge 2025, 50 Days Badge 2025, Oct LeetCoding Challenge, Sep LeetCoding Challenge
-
-#### Codeforces ([@prathamkashyap](https://codeforces.com/profile/prathamkashyap))
-- **Current Rating**: `815` (`newbie`) | **Max Rating**: `815` (`newbie`)
-- **Unique Solved Problems**: `444`
-
-#### CodeChef ([@prathamkashyap](https://www.codechef.com/users/prathamkashyap))
-- **Rating**: `922` (★ `1` Star) | **Max Rating**: `922` | **League**: `Silver League`
-- **DSA Monday Rating**: `1067` (Rank `#2,341`) | **Global Rank**: `#17,165`
-- **Total Problems Solved**: `700`
-- **Badges**: Daily Streak - Diamond Badge, Problem Solver - Gold Badge
-
-#### HackerRank ([@prathamkashyap](https://www.hackerrank.com/profile/prathamkashyap))
-- **Skill Badges**: Problem Solving (`6★`, `#1,086`), C++ (`5★`, `#66,165`), Java (`5★`, `#233,631`), Python (`5★`, `#355,294`), Sql (`5★`, `#1`)
-- **Total Stars & Solves**: `26` stars earned, `447` challenges solved
-- **Verified Skills**: `Algorithm`, `Javascript(Intermediate)`, `Data Structure`, `Python(Advanced)`, `React`, `Css`, `NodeJs`, `SQL`
-
-#### HackerEarth ([@prathamkashyap](https://www.hackerearth.com/@prathamkashyap/))
-- **Points & Solves**: `6,690` points, `273` solved, `329` solutions submitted
-- **Badges**: Basic Programming - 1 Star, Basic Programming - 2 Stars, Basic Programming - 3 Stars, Basic Programming - 4 Stars, Basic Programming - 5 Stars, Basic Programming - 6 Stars, Data Structures - 1 Star, Data Structures - 2 Stars, C++ language, Math - 1 Star, Algorithms - 1 Star, Algorithms - 2 Stars, Algorithms - 3 Stars, Novice, Amateur, Explorer, Elite, Master
-
-#### GeeksforGeeks ([@prathamkashyap](https://www.geeksforgeeks.org/profile/prathamkashyap))
-- **Coding Score**: `836` | **Total Solved**: `211` (Basic: `12`, Easy: `46`, Medium: `124`, Hard: `29`)
-- **Streaks & POTD**: `69` POTDs solved, `69` day longest streak
-- **2026 Activity**: `209` submissions across `69` active days
-
-</details>
-
-See [docs/generated/external-stats.md](docs/generated/external-stats.md) for complete external platform statistics with retrieved metrics, retrieval methods, and timestamps.
+Full report: [docs/generated/external-stats.md](docs/generated/external-stats.md).
 
 > [!NOTE]
-> External platform statistics represent actual progress on external accounts and are tracked independently from the solution files stored in this repository. Solved counts are maintained separately and not combined into a misleading total.
+> External statistics describe activity on external accounts and are tracked
+> separately from the solution files in this repository. Solved totals are
+> kept per platform and are not combined into a misleading total.
 <!-- END_EXTERNAL_STATS -->
 
 ---
 
-## Repository Map
+## Repository Contents
 
-```
-competitive-programming/
-├── codeforces/          # C++ solutions by difficulty rating (800-2000)
-├── leetcode/            # LeetCode solutions
-├── codechef/            # CodeChef solutions
-├── hackerrank/          # HackerRank solutions
-├── hackerearth/         # HackerEarth solutions
-├── geeksforgeeks/       # GeeksforGeeks solutions
-├── atcoder/             # AtCoder solutions
-├── cses/                # CSES Problem Set solutions
-├── templates/           # Reusable templates (C++, Python, Java)
-├── notes/               # Algorithmic theory and cheat sheets
-│   ├── cheatsheets/     # Quick reference for contest revision
-│   └── pitfalls/       # Common mistakes that cost contests
-├── patterns/            # Algorithmic pattern documentation
-├── interview/           # Interview preparation material
-├── docs/                # Documentation
-│   ├── dashboard/      # Interactive stats and problem browser
-│   ├── generated/      # Auto-generated statistics
-│   ├── patterns.md      # Pattern index
-│   └── roadmap.md       # Learning roadmap
-└── scripts/             # Repository automation
-```
+| Path | Contents |
+| :--- | :--- |
+| [`codeforces/`](codeforces/) | Primary solution library, grouped by problem rating. |
+| [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/), [`atcoder/`](atcoder/), [`cses/`](cses/) | Platform folders mirroring the external profiles. |
+| `submissions/` | Cloud-imported source archive, added by a reviewed import pull request. |
+| [`templates/`](templates/) | Copy-paste C++, Python and Java contest templates. |
+| [`notes/`](notes/) | Theory, cheat sheets and [common pitfalls](notes/pitfalls/). |
+| [`patterns/`](patterns/) | Algorithmic pattern notes. |
+| [`interview/`](interview/) | Interview preparation material. |
+| [`docs/`](docs/) | Documentation, generated reports and the [dashboard](docs/dashboard/index.html). |
+| [`scripts/`](scripts/) | Statistics, validation and submission-import tooling. |
+| `data/validation/` | Persistent multi-language validation ledger. |
+| `data/submissions/` | Metadata manifests for the submission archive. |
+
+`submissions/`, `data/submissions/` and their manifests are created by the import
+workflow when the first reviewed import is merged; they are not placeholders for
+hand-written solutions.
 
 ---
 
-## What's in This Repo
+## Submission Synchronization
 
-### Solutions
-- **400+ Codeforces solutions** organized by difficulty rating (800-2000)
-- Multi-platform practice: LeetCode, CodeChef, HackerRank, HackerEarth, GeeksforGeeks, AtCoder, CSES
-- C++ as primary language with Python and Java support
+Accepted Codeforces submissions can be synchronized entirely in the cloud, so no
+submitted source needs to be stored on the development machine.
 
-### Templates
-I maintain a set of copy-paste ready templates for common data structures and algorithms that I reuse in contests:
-- Fast I/O boilerplate
-- DSU, Segment Tree, Fenwick Tree
-- Linear sieve, modular arithmetic
-- Graph traversal (BFS, DFS, Dijkstra)
-- Prefix sums, sliding window
+```text
+Codeforces API
+  -> GitHub-hosted runner (source retrieval)
+  -> identity, metadata and SHA-256 checks
+  -> language validation (C++ / Python / Java)
+  -> metadata manifest + persistent validation ledger
+  -> reviewable import pull request
+  -> manual review and merge into main
+```
 
-See [templates/](templates/) for the complete collection.
+- **Implemented connector:** Codeforces, using the official `user.status` API
+  with `includeSources` and an authenticated API key.
+- **Not automatic source importers:** LeetCode, CodeChef, HackerRank,
+  HackerEarth, GeeksforGeeks, AtCoder and CSES remain subject to documented
+  export-permission, policy or account-configuration checks.
+- The importer refuses real retrieval outside a GitHub-hosted Actions runner,
+  including dry runs.
+- Dry runs retrieve and count in memory without writing source files, manifests,
+  checkpoints, branches or pull requests.
 
-### Notes & Cheat Sheets
-Concise reference material I use for contest revision:
-- Complexity analysis and time limits
-- Number theory and modular arithmetic
-- Bit manipulation tricks
-- Graph algorithms and tree queries
-- Dynamic programming patterns
-- Common pitfalls that cost contests
-
-See [notes/](notes/) for all theory and [notes/pitfalls/](notes/pitfalls/) for practical mistakes.
+See [Submission Import](docs/SUBMISSION_IMPORT.md) for setup, the platform
+capability registry, dry runs, full-history controls and troubleshooting.
 
 ---
 
-## How I Compile & Run
+## Incremental Validation
 
-### C++20 Build
+Every exact source version is validated once per validation profile and then
+reused until something relevant changes.
+
+| Mechanism | Behavior |
+| :--- | :--- |
+| Identity | Repository-relative path, content SHA-256, platform, language, submission ID and profile fingerprint must all match. |
+| Reuse | Only a successful record is reusable. Failed, skipped or environment-blocked results never become passes. |
+| Revalidation | Content changes, renames, moves, metadata changes and profile changes all trigger validation. |
+| Profile invalidation | Validator implementation, language rules, compiler/interpreter version, standard, flags and host toolchain are part of each language's fingerprint. |
+| Validators | C++ (syntax-only compilation), Python (`compile()` only), Java (`javac -proc:none` in an isolated directory, never executed). |
+| Unsupported languages | Reported explicitly with counts; for example archived JavaScript has no validator and is never marked passed. |
+| Full revalidation | `python3 scripts/validate_sources.py --force` or the workflow's `force_full` input. |
+
+The ledger lives at `data/validation/ledger.json` and contains metadata only.
+See [Incremental Validation](docs/INCREMENTAL_VALIDATION.md) for the schema,
+migration and persistence details.
+
+---
+
+## Interactive Dashboard
+
+The [dashboard](docs/dashboard/index.html) renders the latest saved generated
+data:
+
+- Platform statistic cards with source type, retrieval status, last verified
+  time and freshness.
+- A searchable, filterable problem browser.
+- A random-problem picker.
+- Responsive layout for desktop and mobile.
+
+It is a static snapshot viewer over generated files, not a real-time feed.
+
+---
+
+## Automation and Workflows
+
+| Workflow | Trigger | Purpose |
+| :--- | :--- | :--- |
+| **External Statistics** | Daily at 00:00 UTC, manual dispatch | Retrieves platform profiles, regenerates badges, JSON and Markdown, updates the generated README section, and commits changes when the push is permitted. |
+| **Incremental Source Validation** | Push, pull request, manual dispatch | Validates C++/Python/Java sources against the persistent ledger, reusing successful records and supporting forced full revalidation. |
+| **Accepted Submission Import** | Manual-first; weekly schedule only when `CP_SUBMISSION_SYNC_ENABLED=true` | Imports accepted Codeforces submissions, validates supported sources, and opens a reviewed pull request. |
+
+A statistics run can succeed while individual platforms fail or while published
+data remains stale - each platform's own retrieval timestamp, source type and
+freshness are shown rather than the workflow execution time. A failed push is a
+workflow failure, not a silent success.
+
+---
+
+## Getting Started
+
+Repository-only checks (no external platform access):
 
 ```bash
-g++ -std=c++20 -O2 -Wall -Wextra solution.cpp -o solution
-./solution < input.txt
+# Regenerate local repository statistics
+python3 scripts/generate_stats.py
+
+# Run the complete unit test suite
+python3 -m unittest discover tests
+
+# Validate C++/Python/Java sources incrementally
+python3 scripts/validate_sources.py --changed-files changes.bin
+
+# Force complete revalidation
+python3 scripts/validate_sources.py --force
+
+# C++-only compatibility wrapper
+python3 scripts/validate_cpp.py
 ```
 
-### Fast I/O Template
-
-```cpp
-#include <iostream>
-using namespace std;
-
-int main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(nullptr);
-    // solve problem
-}
-```
+Local validation compiles or parses local files only. Real submission retrieval
+is intentionally rejected outside GitHub-hosted Actions; read
+[Submission Import](docs/SUBMISSION_IMPORT.md) instead of trying to retrieve
+source locally.
 
 ---
 
-## Automation
+## Documentation
 
-The repository uses automated scripts and GitHub Actions:
-
-- **Statistics generation** - `scripts/generate_stats.py` scans the repository and generates counts
-- **External stats** - `scripts/external_stats.py` fetches live platform statistics daily
-- **Source validation** - `scripts/validate_sources.py` incrementally validates C++/Python/Java sources; `scripts/validate_cpp.py` remains a C++-only wrapper
-- **CI workflow** - GitHub Actions validates compilation on push/PR
-
-See [scripts/](scripts/) and [.github/workflows/](.github/workflows/) for details.
-
----
-
-## Repository Statistics
-
-Generated automatically from the filesystem:
-
-- **Total solutions**: See [docs/generated/stats.md](docs/generated/stats.md)
-- **By platform**: See [docs/generated/stats.md](docs/generated/stats.md)
-- **By language**: See [docs/generated/stats.md](docs/generated/stats.md)
-- **Codeforces by rating**: See [docs/generated/stats.md](docs/generated/stats.md)
-
-For the complete problem index, see [docs/generated/problem-index.md](docs/generated/problem-index.md).
+| Document | Purpose |
+| :--- | :--- |
+| [Documentation index](docs/README.md) | Entry point for all documentation. |
+| [Statistics methodology](docs/STATS_METHODOLOGY.md) | How external statistics are retrieved and classified. |
+| [Submission import](docs/SUBMISSION_IMPORT.md) | Platform capabilities, Codeforces connector, cloud-only operation. |
+| [Incremental validation](docs/INCREMENTAL_VALIDATION.md) | Validation ledger, language profiles and migration. |
+| [Scripts reference](scripts/README.md) | Repository automation and workflow details. |
+| [Repository statistics](docs/generated/stats.md) | Generated local counts. |
+| [Problem index](docs/generated/problem-index.md) | Complete solution index. |
+| [External platform report](docs/generated/external-stats.md) | Full per-platform statistics with status and freshness. |
+| [Algorithmic patterns](docs/patterns.md) / [Roadmap](docs/roadmap.md) | Study references. |
 
 ---
 
@@ -205,3 +226,9 @@ For the complete problem index, see [docs/generated/problem-index.md](docs/gener
 - [GitHub](https://github.com/prathamkashyap)
 - [LinkedIn](https://www.linkedin.com/in/prathamkashyap5)
 - [Codeforces](https://codeforces.com/profile/prathamkashyap)
+- [LeetCode](https://leetcode.com/u/prathamkashyap/)
+- [CodeChef](https://www.codechef.com/users/prathamkashyap)
+
+---
+
+<sub>Maintained by Pratham Kashyap. Statistics and indexes in this repository are generated from the source tree and external profiles; they are not hand-edited.</sub>
