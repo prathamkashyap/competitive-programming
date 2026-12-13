@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 410" width="700" height="410" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d">
 <title id="t">GeeksforGeeks profile figure</title>
 <desc id="d">GeeksforGeeks coding score, difficulty distribution and practice activity.</desc>
 
-<rect x="0" y="0" width="700" height="410" fill="#F7F7F2" rx="16"/>
-<rect x="0.5" y="0.5" width="699" height="409" fill="none" rx="16" stroke="#D8E2DA" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="420" fill="#F7F7F2" rx="16"/>
+<rect x="0.5" y="0.5" width="719" height="419" fill="none" rx="16" stroke="#D8E2DA" stroke-width="1"/>
 <g transform="translate(36 26) scale(1.08)"><path d="M21.45 14.315c-.143.28-.334.532-.565.745a3.691 3.691 0 0 1-1.104.695 4.51 4.51 0 0 1-3.116-.016 3.79 3.79 0 0 1-2.135-2.078 3.571 3.571 0 0 1-.13-.353h7.418a4.26 4.26 0 0 1-.368 1.008zm-11.99-.654a3.793 3.793 0 0 1-2.134 2.078 4.51 4.51 0 0 1-3.117.016 3.7 3.7 0 0 1-1.104-.695 2.652 2.652 0 0 1-.564-.745 4.221 4.221 0 0 1-.368-1.006H9.59c-.038.12-.08.238-.13.352zm14.501-1.758a3.849 3.849 0 0 0-.082-.475l-9.634-.008a3.932 3.932 0 0 1 1.143-2.348c.363-.35.79-.625 1.26-.809a3.97 3.97 0 0 1 4.484.957l1.521-1.49a5.7 5.7 0 0 0-1.922-1.357 6.283 6.283 0 0 0-2.544-.49 6.35 6.35 0 0 0-2.405.457 6.007 6.007 0 0 0-1.963 1.276 6.142 6.142 0 0 0-1.325 1.94 5.862 5.862 0 0 0-.466 1.864h-.063a5.857 5.857 0 0 0-.467-1.865 6.13 6.13 0 0 0-1.325-1.939A6 6 0 0 0 8.21 6.34a6.698 6.698 0 0 0-4.949.031A5.708 5.708 0 0 0 1.34 7.73l1.52 1.49a4.166 4.166 0 0 1 4.484-.958c.47.184.898.46 1.26.81.368.36.66.792.859 1.268.146.344.242.708.285 1.08l-9.635.008A4.714 4.714 0 0 0 0 12.457a6.493 6.493 0 0 0 .345 2.127 4.927 4.927 0 0 0 1.08 1.783c.528.56 1.17 1 1.88 1.293a6.454 6.454 0 0 0 2.504.457c.824.005 1.64-.15 2.404-.457a5.986 5.986 0 0 0 1.964-1.277 6.116 6.116 0 0 0 1.686-3.076h.273a6.13 6.13 0 0 0 1.686 3.077 5.99 5.99 0 0 0 1.964 1.276 6.345 6.345 0 0 0 2.405.457 6.45 6.45 0 0 0 2.502-.457 5.42 5.42 0 0 0 1.882-1.293 4.928 4.928 0 0 0 1.08-1.783A6.52 6.52 0 0 0 24 12.457a4.757 4.757 0 0 0-.039-.554z" fill="#2F8D46"/></g>
 <text x="70" y="47" font-size="18" fill="#16261B" font-weight="700">GeeksforGeeks</text>
 <text x="36" y="72" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://www.geeksforgeeks.org/profile/prathamkashyap">@prathamkashyap</a></text>
@@ -22,34 +22,34 @@
 <text x="180" y="248" font-size="68" fill="#16261B" font-weight="700" text-anchor="middle">958</text>
 <text x="180" y="272" font-size="8.5" fill="#2F8D46" text-anchor="middle" letter-spacing="2">CODING SCORE</text>
 <text x="180" y="294" font-size="9.5" fill="#5F7065" text-anchor="middle">242 problems solved</text>
-<text x="372" y="138" font-size="7.5" fill="#5F7065" letter-spacing="1.6">DIFFICULTY DISTRIBUTION</text>
-<rect x="380" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="380" y="270.85" width="42" height="11.15" fill="#9DBFA6" rx="3"/>
-<text x="401" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">BASIC</text>
-<text x="401" y="314" font-size="10" fill="#16261B" text-anchor="middle">12</text>
-<rect x="454" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="454" y="230.87" width="42" height="51.13" fill="#7CB98A" rx="3"/>
-<text x="475" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">EASY</text>
-<text x="475" y="314" font-size="10" fill="#16261B" text-anchor="middle">55</text>
-<rect x="528" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="528" y="150" width="42" height="132" fill="#2F8D46" rx="3"/>
-<text x="549" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">MEDIUM</text>
-<text x="549" y="314" font-size="10" fill="#16261B" text-anchor="middle">142</text>
-<rect x="602" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="602" y="251.32" width="42" height="30.68" fill="#1F6B33" rx="3"/>
-<text x="623" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">HARD</text>
-<text x="623" y="314" font-size="10" fill="#16261B" text-anchor="middle">33</text>
-<line x1="36" y1="330" x2="664" y2="330" stroke="#D8E2DA" stroke-width="1"/>
+<text x="392" y="138" font-size="7.5" fill="#5F7065" letter-spacing="1.6">DIFFICULTY DISTRIBUTION</text>
+<rect x="400" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
+<rect x="400" y="270.85" width="42" height="11.15" fill="#9DBFA6" rx="3"/>
+<text x="421" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">BASIC</text>
+<text x="421" y="314" font-size="10" fill="#16261B" text-anchor="middle">12</text>
+<rect x="474" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
+<rect x="474" y="230.87" width="42" height="51.13" fill="#7CB98A" rx="3"/>
+<text x="495" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">EASY</text>
+<text x="495" y="314" font-size="10" fill="#16261B" text-anchor="middle">55</text>
+<rect x="548" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
+<rect x="548" y="150" width="42" height="132" fill="#2F8D46" rx="3"/>
+<text x="569" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">MEDIUM</text>
+<text x="569" y="314" font-size="10" fill="#16261B" text-anchor="middle">142</text>
+<rect x="622" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
+<rect x="622" y="251.32" width="42" height="30.68" fill="#1F6B33" rx="3"/>
+<text x="643" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">HARD</text>
+<text x="643" y="314" font-size="10" fill="#16261B" text-anchor="middle">33</text>
+<line x1="36" y1="330" x2="684" y2="330" stroke="#D8E2DA" stroke-width="1"/>
 <text x="36" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">ACTIVE DAYS</text>
 <text x="36" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
-<text x="142" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">CURRENT STREAK</text>
-<text x="142" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
-<text x="248" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">LONGEST STREAK</text>
-<text x="248" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
-<text x="354" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">POTD SOLVED</text>
-<text x="354" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
-<text x="460" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">MONTHLY SCORE</text>
-<text x="460" y="372" font-size="14" fill="#16261B" font-weight="700">78</text>
-<text x="566" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">2026 SUBMISSIONS</text>
-<text x="566" y="372" font-size="14" fill="#16261B" font-weight="700">240</text>
+<text x="148" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">CURRENT STREAK</text>
+<text x="148" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="260" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">LONGEST STREAK</text>
+<text x="260" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="372" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">POTD SOLVED</text>
+<text x="372" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="484" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">MONTHLY SCORE</text>
+<text x="484" y="372" font-size="14" fill="#16261B" font-weight="700">78</text>
+<text x="596" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">2026 SUBMISSIONS</text>
+<text x="596" y="372" font-size="14" fill="#16261B" font-weight="700">240</text>
 </svg>

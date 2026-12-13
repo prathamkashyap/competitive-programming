@@ -2,8 +2,10 @@ name: Update External Stats
 
 on:
   schedule:
-    # Run daily at 00:00 UTC
+    # Daily at midnight India Standard Time (Asia/Kolkata).
+    # GitHub may delay scheduled runs during periods of high load.
     - cron: '0 0 * * *'
+      timezone: 'Asia/Kolkata'
   workflow_dispatch:
     # Allow manual trigger via GitHub Actions UI
 

@@ -289,7 +289,7 @@ def _unavailable(entry: Optional[Dict[str, Any]], platform: str, x: float, y: fl
 
 
 def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 640, 430
+    W, H = 720, 420
     BG, PANEL = "#0C0A07", "#151109"
     ORANGE, CREAM, MUTED_DARK, DIM = "#FFA116", "#F5F2EC", "#8A7A63", "#3A2E1E"
 
@@ -325,9 +325,9 @@ def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     badges = _integer(metrics.get("badges_count"))
     active_badge = metrics.get("active_badge")
 
-    body.append(_t(600, 48, badges if badges is not None else "n/a", size=18, fill=ORANGE, anchor="end", weight=700))
-    body.append(_t(600, 62, "BADGES", size=7, fill=MUTED_DARK, anchor="end", spacing=1.6))
-    body.append(_t(600, 80, _truncate(active_badge, 30) if active_badge else "no active badge", size=7.8, fill=CREAM, anchor="end"))
+    body.append(_t(680, 48, badges if badges is not None else "n/a", size=18, fill=ORANGE, anchor="end", weight=700))
+    body.append(_t(680, 62, "BADGES", size=7, fill=MUTED_DARK, anchor="end", spacing=1.6))
+    body.append(_t(680, 80, _truncate(active_badge, 30) if active_badge else "no active badge", size=7.8, fill=CREAM, anchor="end"))
 
     if solved is not None:
         body.append(_t(40, 196, "{:,}".format(solved), size=104, fill=CREAM, weight=700))
@@ -341,7 +341,7 @@ def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     maximum = max(valid) if valid else 0
     base_y, track_top, track_h = 300.0, 130.0, 170.0
     for index, (label, value, color) in enumerate(columns):
-        x = 380 + index * 74
+        x = 456 + index * 76
         body.append(_r(x, track_top, 52, track_h, "#1B140B", rx=4, stroke="#2A2114", stroke_width=1))
         if value is not None and maximum > 0:
             height = track_h * value / maximum
@@ -358,7 +358,7 @@ def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
                 items.append((str(name), parsed))
     items.sort(key=lambda item: (-item[1], item[0]))
 
-    body.append(_l(40, 340, 600, 340, DIM, 1))
+    body.append(_l(40, 340, 680, 340, DIM, 1))
     if items:
         body.append(_t(40, 362, " · ".join("%s %s" % (name, "{:,}".format(count)) for name, count in items), size=9, fill=CREAM))
     else:
@@ -374,8 +374,6 @@ def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     if active_days is not None:
         inline.append("ACTIVE %sd" % active_days)
     body.append(_t(40, 390, "   ·   ".join(inline) if inline else "activity metrics unavailable", size=8.5, fill=MUTED_DARK, spacing=0.6))
-    body.append(_diamond(40, 410, 4, ORANGE))
-    body.append(_t(52, 413, "leetcode.com/u/prathamkashyap", size=7.5, fill=MUTED_DARK, family=MONO))
 
     return W, H, _doc(W, H, "LeetCode profile figure", "LeetCode solved totals, difficulty skyline, languages and activity.", body, defs)
 
@@ -386,15 +384,15 @@ def _render_leetcode(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
 
 
 def _render_codeforces(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 720, 350
+    W, H = 720, 420
     BG, BLUE, RED = "#0B1623", "#1F8ACB", "#E63946"
     IVORY, MUTED_CF, GHOST = "#F5F2EC", "#7E93A8", "#22374B"
 
     body = [
         _r(0, 0, W, H, BG, rx=16),
-        _p("M0 350 L720 40 L720 350 Z", "#0E1D2C"),
-        _p("M470 0 L500 0 L300 350 L270 350 Z", BLUE, opacity=0.10),
-        _p("M500 0 L516 0 L316 350 L300 350 Z", RED, opacity=0.08),
+        _p("M0 420 L720 40 L720 420 Z", "#0E1D2C"),
+        _p("M470 0 L500 0 L300 420 L270 420 Z", BLUE, opacity=0.10),
+        _p("M500 0 L516 0 L316 420 L300 420 Z", RED, opacity=0.08),
         _r(0.5, 0.5, W - 1, H - 1, "none", rx=16, stroke="#22374B", stroke_width=1),
         _logo("codeforces", 40, 28, 26, BLUE),
         _t(74, 49, "Codeforces", size=18, fill=IVORY, weight=700),
@@ -414,34 +412,34 @@ def _render_codeforces(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     rank_color = "#808080"
 
     if rating:
-        body.append(_t(40, 205, rating, size=112, fill=IVORY, weight=700))
-        body.append(_t(44, 229, "CURRENT RATING", size=8.5, fill=BLUE, spacing=2.4, weight=700))
+        body.append(_t(40, 240, rating, size=112, fill=IVORY, weight=700))
+        body.append(_t(44, 264, "CURRENT RATING", size=8.5, fill=BLUE, spacing=2.4, weight=700))
     else:
-        body.append(_t(40, 205, "n/a", size=112, fill=MUTED_CF, weight=700))
-        body.append(_t(44, 229, "CURRENT RATING - UNAVAILABLE", size=8.5, fill=MUTED_CF, spacing=1.4))
+        body.append(_t(40, 240, "n/a", size=112, fill=MUTED_CF, weight=700))
+        body.append(_t(44, 264, "CURRENT RATING - UNAVAILABLE", size=8.5, fill=MUTED_CF, spacing=1.4))
 
-    emblem_x, emblem_y = 360.0, 175.0
+    emblem_x, emblem_y = 360.0, 210.0
     body.append(_p(
-        "M%s 110 L%s 110 L%s 178 L%s 200 L%s 178 Z" % (
+        "M%s 145 L%s 145 L%s 213 L%s 235 L%s 213 Z" % (
             _n(emblem_x - 34), _n(emblem_x + 34), _n(emblem_x + 34),
             _n(emblem_x), _n(emblem_x - 34),
         ),
         "none", stroke=rank_color, stroke_width=1.4, opacity=0.9,
     ))
-    body.append(_t(emblem_x, 162, str(rank).upper() if rank else "UNRATED", size=11, fill=rank_color, anchor="middle", spacing=2.0))
-    body.append(_t(emblem_x, 182, "CURRENT RANK", size=6.8, fill=MUTED_CF, anchor="middle", spacing=1.2))
+    body.append(_t(emblem_x, 197, str(rank).upper() if rank else "UNRATED", size=11, fill=rank_color, anchor="middle", spacing=2.0))
+    body.append(_t(emblem_x, 217, "CURRENT RANK", size=6.8, fill=MUTED_CF, anchor="middle", spacing=1.2))
 
-    body.append(_t(680, 126, max_rating or "n/a", size=64, fill=GHOST, anchor="end", weight=700))
-    body.append(_t(680, 146, "MAXIMUM RATING", size=8, fill=MUTED_CF, anchor="end", spacing=1.6))
-    body.append(_t(680, 166, "MAX RANK %s" % (str(max_rank).upper() if max_rank else "N/A"), size=7.5, fill=MUTED_CF, anchor="end", spacing=1.0))
+    body.append(_t(680, 150, max_rating or "n/a", size=64, fill=GHOST, anchor="end", weight=700))
+    body.append(_t(680, 170, "MAXIMUM RATING", size=8, fill=MUTED_CF, anchor="end", spacing=1.6))
+    body.append(_t(680, 190, "MAX RANK %s" % (str(max_rank).upper() if max_rank else "N/A"), size=7.5, fill=MUTED_CF, anchor="end", spacing=1.0))
 
-    body.append(_l(520, 220, 680, 220, "#22374B", 1))
+    body.append(_l(520, 250, 680, 250, "#22374B", 1))
     if solved:
-        body.append(_t(680, 292, solved, size=52, fill=IVORY, anchor="end", weight=700))
-        body.append(_t(680, 312, "PROBLEMS SOLVED", size=8, fill=BLUE, anchor="end", spacing=1.8))
+        body.append(_t(680, 330, solved, size=52, fill=IVORY, anchor="end", weight=700))
+        body.append(_t(680, 350, "PROBLEMS SOLVED", size=8, fill=BLUE, anchor="end", spacing=1.8))
     else:
-        body.append(_t(680, 292, "n/a", size=52, fill=MUTED_CF, anchor="end", weight=700))
-        body.append(_t(680, 312, "PROBLEMS SOLVED - UNAVAILABLE", size=8, fill=MUTED_CF, anchor="end"))
+        body.append(_t(680, 330, "n/a", size=52, fill=MUTED_CF, anchor="end", weight=700))
+        body.append(_t(680, 350, "PROBLEMS SOLVED - UNAVAILABLE", size=8, fill=MUTED_CF, anchor="end"))
 
     return W, H, _doc(W, H, "Codeforces profile figure", "Codeforces rating, rank and solved statistics.", body)
 
@@ -452,22 +450,29 @@ def _render_codeforces(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
 
 
 def _render_codechef(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 600, 470
-    BG, PANEL = "#120D08", "#1B130C"
-    AMBER, CREAM, MUTED_CC = "#C8873B", "#F5EFE4", "#8C7B64"
+    W, H = 720, 420
+    BG, PANEL = "#0F0C09", "#181310"
+    AMBER, CREAM, MUTED_CC, CRIMSON = "#D99A4E", "#F6EFE2", "#8E7E6A", "#B5493A"
+
+    defs = """<defs>
+  <radialGradient id="cc-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#D99A4E" stop-opacity="0.18"/>
+    <stop offset="1" stop-color="#D99A4E" stop-opacity="0"/>
+  </radialGradient>
+</defs>"""
 
     body = [
         _r(0, 0, W, H, BG, rx=18),
         _r(0.5, 0.5, W - 1, H - 1, "none", rx=18, stroke="#2E2316", stroke_width=1),
-        _logo("codechef", 36, 26, 26, AMBER),
-        _t(70, 47, "CodeChef", size=18, fill=CREAM, weight=700),
+        _logo("codechef", 36, 28, 26, AMBER),
+        _t(70, 49, "CodeChef", size=18, fill=CREAM, weight=700),
     ]
-    body += _identity(entry, 36, 72)
+    body += _identity(entry, 36, 74)
 
     metrics = _metrics(entry)
     if not _has_data(entry):
         body += _unavailable(entry, "CodeChef", 36, 200)
-        return W, H, _doc(W, H, "CodeChef profile figure", "CodeChef statistics unavailable.", body)
+        return W, H, _doc(W, H, "CodeChef profile figure", "CodeChef statistics unavailable.", body, defs)
 
     rating = _display_int(metrics.get("rating"))
     max_rating = _display_int(metrics.get("max_rating"))
@@ -480,46 +485,53 @@ def _render_codechef(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     badges = metrics.get("badges")
     badges = [str(item) for item in badges if isinstance(item, str)] if isinstance(badges, list) else []
 
-    body.append(_t(36, 188, rating or "n/a", size=100, fill=CREAM, weight=700))
-    body.append(_t(40, 212, "OVERALL RATING", size=8.5, fill=AMBER, spacing=2.4, weight=700))
-    body.append(_t(40, 234, "MAX %s" % (max_rating or "n/a"), size=9, fill=MUTED_CC))
+    body.append(_c(196, 226, 150, "url(#cc-glow)"))
+    body.append(_t(40, 216, rating or "n/a", size=96, fill=CREAM, weight=700))
+    body.append(_t(44, 240, "OVERALL RATING", size=8.5, fill=AMBER, spacing=2.4, weight=700))
+    body.append(_t(44, 262, "MAX %s" % (max_rating or "n/a"), size=9, fill=MUTED_CC))
 
     if stars is not None and stars > 0:
         for index in range(min(stars, 7)):
-            body.append(_star(46 + index * 15, 256, 5.4, AMBER))
-        body.append(_t(46 + min(stars, 7) * 15, 260, "%d STAR" % stars, size=8.5, fill=MUTED_CC, spacing=1.0))
+            body.append(_star(46 + index * 15, 284, 5.4, AMBER))
+        body.append(_t(46 + min(stars, 7) * 15, 288, "%d STAR" % stars, size=8.5, fill=MUTED_CC, spacing=1.0))
     else:
-        body.append(_t(40, 260, "unrated", size=9, fill=MUTED_CC))
+        body.append(_t(40, 288, "unrated", size=9, fill=MUTED_CC))
 
     if league:
-        body.append(_r(36, 276, 132, 20, "none", rx=10, stroke=AMBER, stroke_width=1))
-        body.append(_t(102, 290, str(league).upper(), size=7.2, fill=AMBER, anchor="middle", spacing=0.8))
+        body.append(_r(40, 302, 138, 20, "none", rx=10, stroke=AMBER, stroke_width=1))
+        body.append(_t(109, 316, str(league).upper(), size=7.2, fill=AMBER, anchor="middle", spacing=0.8))
 
-    dx, dy = 466.0, 190.0
-    body.append(_p("M%s 96 L%s 190 L%s 284 L%s 190 Z" % (_n(dx), _n(dx + 98), _n(dx), _n(dx - 98)), PANEL, stroke=AMBER, stroke_width=1))
-    body.append(_p("M%s 114 L%s 190 L%s 266 L%s 190 Z" % (_n(dx), _n(dx + 76), _n(dx), _n(dx - 76)), "none", stroke="#5A421F", stroke_width=1))
-    body.append(_t(dx, 154, "DSA MONDAY", size=7.2, fill=AMBER, anchor="middle", spacing=1.4))
-    body.append(_t(dx, 198, dsa_rating or "n/a", size=38, fill=CREAM, anchor="middle", weight=700))
-    body.append(_t(dx, 222, "DSA RATING", size=7.2, fill=MUTED_CC, anchor="middle", spacing=1.2))
-    body.append(_t(dx, 246, "#%s" % dsa_rank if dsa_rank else "rank n/a", size=10, fill=AMBER, anchor="middle"))
+    body.append(_l(350, 140, 350, 300, "#2E2316", 1, 0.7))
 
-    body.append(_l(36, 318, 564, 318, "#3A2A18", 1))
+    sx, sy, radius = 522.0, 200.0, 94.0
+    outer = []
+    inner = []
+    for index in range(6):
+        angle = math.radians(-90 + index * 60)
+        outer.append("%s,%s" % (_n(sx + radius * math.cos(angle)), _n(sy + radius * math.sin(angle))))
+        inner.append("%s,%s" % (_n(sx + (radius - 14) * math.cos(angle)), _n(sy + (radius - 14) * math.sin(angle))))
+    body.append(_p("M%s Z" % " L".join(outer), PANEL, stroke=CRIMSON, stroke_width=1.2))
+    body.append(_p("M%s Z" % " L".join(inner), "none", stroke="#5A3A22", stroke_width=1))
+    body.append(_t(sx, sy - 36, "DSA MONDAY", size=7.2, fill=AMBER, anchor="middle", spacing=1.4))
+    body.append(_t(sx, sy + 6, dsa_rating or "n/a", size=40, fill=CREAM, anchor="middle", weight=700))
+    body.append(_t(sx, sy + 30, "DSA RATING", size=7.2, fill=MUTED_CC, anchor="middle", spacing=1.2))
+    body.append(_t(sx, sy + 54, "#%s" % dsa_rank if dsa_rank else "rank n/a", size=11, fill=CRIMSON, anchor="middle"))
 
-    body.append(_t(36, 348, "GLOBAL RANK", size=7.2, fill=MUTED_CC, spacing=1.4))
-    body.append(_t(36, 370, "#%s" % global_rank if global_rank else "n/a", size=17, fill=CREAM))
-    body.append(_t(196, 348, "PROBLEMS SOLVED", size=7.2, fill=MUTED_CC, spacing=1.4))
-    body.append(_t(196, 370, solved or "n/a", size=17, fill=CREAM))
-
-    body.append(_t(340, 348, "EARNED BADGES", size=7.2, fill=MUTED_CC, spacing=1.4))
+    body.append(_l(40, 340, 680, 340, "#3A2A18", 1))
+    body.append(_t(40, 362, "GLOBAL RANK", size=7.2, fill=MUTED_CC, spacing=1.4))
+    body.append(_t(40, 384, "#%s" % global_rank if global_rank else "n/a", size=17, fill=CREAM))
+    body.append(_t(220, 362, "PROBLEMS SOLVED", size=7.2, fill=MUTED_CC, spacing=1.4))
+    body.append(_t(220, 384, solved or "n/a", size=17, fill=CREAM))
+    body.append(_t(400, 362, "EARNED BADGES", size=7.2, fill=MUTED_CC, spacing=1.4))
     if badges:
         for index, badge in enumerate(badges[:2]):
-            y = 366 + index * 18
-            body.append(_diamond(344, y - 3, 2.6, AMBER))
-            body.append(_t(354, y, _truncate(badge, 38), size=8.4, fill=CREAM))
+            y = 382 + index * 17
+            body.append(_diamond(404, y - 3, 2.6, AMBER))
+            body.append(_t(414, y, _truncate(badge, 36), size=8.4, fill=CREAM))
     else:
-        body.append(_t(340, 366, "none listed", size=8.4, fill=MUTED_CC))
+        body.append(_t(400, 382, "none listed", size=8.4, fill=MUTED_CC))
 
-    return W, H, _doc(W, H, "CodeChef profile figure", "CodeChef overall and DSA ratings, ranks, solved count and badges.", body)
+    return W, H, _doc(W, H, "CodeChef profile figure", "CodeChef overall and DSA ratings, ranks, solved count and badges.", body, defs)
 
 
 # ---------------------------------------------------------------------------
@@ -528,7 +540,7 @@ def _render_codechef(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
 
 
 def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 680, 410
+    W, H = 720, 420
     BG, GREEN = "#06120C", "#00EA64"
     CREAM, MUTED_HR = "#F5F2EC", "#7C9A88"
 
@@ -544,8 +556,8 @@ def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
         _r(0.5, 0.5, W - 1, H - 1, "none", rx=16, stroke="#15321F", stroke_width=1),
         _logo("hackerrank", 36, 26, 26, GREEN),
         _t(70, 47, "HackerRank", size=18, fill=CREAM, weight=700),
-        hexagon(170, 210, 130, GREEN, 0.10),
-        hexagon(170, 210, 104, GREEN, 0.08),
+        hexagon(180, 220, 130, GREEN, 0.10),
+        hexagon(180, 220, 104, GREEN, 0.08),
     ]
     body += _identity(entry, 36, 72)
 
@@ -558,10 +570,10 @@ def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     total_stars = _display_int(metrics.get("total_stars"))
     skill_badges = metrics.get("skill_badges") if isinstance(metrics.get("skill_badges"), dict) else {}
 
-    body.append(_t(36, 200, challenges or "n/a", size=92, fill=CREAM, weight=700))
-    body.append(_t(40, 224, "CHALLENGES SOLVED", size=8.5, fill=GREEN, spacing=2.2, weight=700))
-    body.append(_t(36, 282, total_stars or "n/a", size=44, fill=CREAM, weight=700))
-    body.append(_t(40, 302, "TOTAL STARS", size=8, fill=GREEN, spacing=1.8))
+    body.append(_t(36, 210, challenges or "n/a", size=92, fill=CREAM, weight=700))
+    body.append(_t(40, 234, "CHALLENGES SOLVED", size=8.5, fill=GREEN, spacing=2.2, weight=700))
+    body.append(_t(36, 292, total_stars or "n/a", size=44, fill=CREAM, weight=700))
+    body.append(_t(40, 312, "TOTAL STARS", size=8, fill=GREEN, spacing=1.8))
 
     skills = (
         ("Problem Solving", "problem_solving_stars"),
@@ -571,7 +583,7 @@ def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
         ("SQL", "sql_stars"),
     )
     for index, (name, fallback) in enumerate(skills):
-        y = 132 + index * 52
+        y = 140 + index * 52
         record = _skill(skill_badges, name) or {}
         stars = _integer(record.get("stars"))
         if stars is None:
@@ -581,17 +593,17 @@ def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
         solved = _display_int(record.get("solved"))
         rank = _display_int(record.get("rank"))
 
-        body.append(_l(340, y - 18, 644, y - 18, "#15321F", 1))
-        body.append(_t(340, y, name, size=10.5, fill=CREAM, weight=600))
+        body.append(_l(330, y - 18, 684, y - 18, "#15321F", 1))
+        body.append(_t(330, y, name, size=10.5, fill=CREAM, weight=600))
         if stars is None:
-            body.append(_t(340, y + 16, "unrated", size=8, fill=MUTED_HR))
+            body.append(_t(330, y + 14, "unrated", size=8, fill=MUTED_HR))
         elif stars == 0:
-            body.append(_t(340, y + 16, "no stars", size=8, fill=MUTED_HR))
+            body.append(_t(330, y + 14, "no stars", size=8, fill=MUTED_HR))
         else:
             for star_index in range(stars):
-                body.append(_star(342 + star_index * 12, y + 13, 4.6, "#D6B36A"))
-        body.append(_t(644, y, ("%s solved" % solved) if solved else "solved n/a", size=10, fill=MUTED_HR, anchor="end"))
-        body.append(_t(644, y + 16, ("#%s" % rank) if rank else "rank n/a", size=8, fill=GREEN if name == "SQL" else MUTED_HR, anchor="end"))
+                body.append(_star(472 + star_index * 12, y - 4, 4.6, "#D6B36A"))
+        body.append(_t(612, y, ("%s solved" % solved) if solved else "solved n/a", size=10, fill=MUTED_HR, anchor="end"))
+        body.append(_t(684, y, ("#%s" % rank) if rank else "rank n/a", size=8.5, fill=GREEN if name == "SQL" else MUTED_HR, anchor="end"))
 
     return W, H, _doc(W, H, "HackerRank profile figure", "HackerRank challenge totals and five skill tracks.", body)
 
@@ -610,7 +622,7 @@ def _skill(badges: Dict[str, Any], name: str) -> Optional[Dict[str, Any]]:
 
 
 def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 640, 430
+    W, H = 720, 420
     BG, BLUE, BLUE_LIGHT = "#0D1024", "#4C6FFF", "#8FA4FF"
     CREAM, MUTED_HE, ORANGE = "#F5F2EC", "#8890B8", "#FF7A45"
 
@@ -641,7 +653,7 @@ def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]
     badges = metrics.get("badges")
     badges = [str(item) for item in badges if isinstance(item, str)] if isinstance(badges, list) else []
 
-    cx, cy = 196.0, 250.0
+    cx, cy = 200.0, 240.0
     body.append(_c(cx, cy, 138, "none", stroke=BLUE, stroke_width=0.6, opacity=0.20))
     body.append(_c(cx, cy, 118, "none", stroke=BLUE, stroke_width=0.8, opacity=0.35))
     body.append(_c(cx, cy, 94, "url(#he-planet)", stroke=BLUE, stroke_width=1))
@@ -656,22 +668,22 @@ def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]
             ORANGE if index % 3 == 0 else BLUE_LIGHT, opacity=0.9,
         ))
 
-    body.append(_t(372, 168, solved or "n/a", size=44, fill=CREAM, weight=700))
-    body.append(_t(374, 188, "PROBLEMS SOLVED", size=8, fill=BLUE_LIGHT, spacing=1.8))
-    body.append(_t(372, 238, submissions or "n/a", size=30, fill=CREAM, weight=700))
-    body.append(_t(374, 256, "SUBMISSIONS", size=8, fill=MUTED_HE, spacing=1.6))
-    body.append(_t(372, 302, badge_count if badge_count is not None else "n/a", size=30, fill=CREAM, weight=700))
-    body.append(_t(374, 320, "BADGES", size=8, fill=MUTED_HE, spacing=1.6))
+    body.append(_t(380, 180, solved or "n/a", size=40, fill=CREAM, weight=700))
+    body.append(_t(382, 198, "PROBLEMS SOLVED", size=8, fill=BLUE_LIGHT, spacing=1.8))
+    body.append(_t(500, 180, submissions or "n/a", size=30, fill=CREAM, weight=700))
+    body.append(_t(502, 198, "SUBMISSIONS", size=8, fill=MUTED_HE, spacing=1.6))
+    body.append(_t(620, 180, badge_count if badge_count is not None else "n/a", size=30, fill=CREAM, weight=700))
+    body.append(_t(622, 198, "BADGES", size=8, fill=MUTED_HE, spacing=1.6))
 
     for index, badge in enumerate(badges[:6]):
         column = index % 2
         row = index // 2
-        x = 372 + column * 132
-        y = 352 + row * 17
+        x = 380 + column * 150
+        y = 264 + row * 28
         body.append(_c(x, y - 3, 2.0, ORANGE if index % 2 else BLUE_LIGHT))
         body.append(_t(x + 8, y, _truncate(badge, 20), size=7.8, fill=MUTED_HE))
     if len(badges) > 6:
-        body.append(_t(372, 404, "+%d more" % (len(badges) - 6), size=7.5, fill=MUTED_HE))
+        body.append(_t(380, 360, "+%d more" % (len(badges) - 6), size=7.5, fill=MUTED_HE))
 
     return W, H, _doc(W, H, "HackerEarth profile figure", "HackerEarth points, solved, submissions and badges.", body, defs)
 
@@ -682,7 +694,7 @@ def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]
 
 
 def _render_geeksforgeeks(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 700, 410
+    W, H = 720, 420
     BG, INK, GREEN = "#F7F7F2", "#16261B", "#2F8D46"
     MUTED_GFG, LINE, SOFT = "#5F7065", "#D8E2DA", "#EAF3EC"
 
@@ -727,9 +739,9 @@ def _render_geeksforgeeks(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, st
     valid = [value for _, value, _ in columns if value is not None]
     maximum = max(valid) if valid else 0
     base_y = 282.0
-    body.append(_t(372, 138, "DIFFICULTY DISTRIBUTION", size=7.5, fill=MUTED_GFG, spacing=1.6))
+    body.append(_t(392, 138, "DIFFICULTY DISTRIBUTION", size=7.5, fill=MUTED_GFG, spacing=1.6))
     for index, (label, value, color) in enumerate(columns):
-        x = 380 + index * 74
+        x = 400 + index * 74
         body.append(_r(x, 150, 42, 132, SOFT, rx=3, stroke=LINE, stroke_width=1))
         if value is not None and maximum > 0:
             height = 132 * value / maximum
@@ -737,7 +749,7 @@ def _render_geeksforgeeks(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, st
         body.append(_t(x + 21, base_y + 16, label, size=7, fill=MUTED_GFG, anchor="middle", spacing=0.8))
         body.append(_t(x + 21, base_y + 32, "{:,}".format(value) if value is not None else "n/a", size=10, fill=INK, anchor="middle"))
 
-    body.append(_l(36, 330, 664, 330, LINE, 1))
+    body.append(_l(36, 330, 684, 330, LINE, 1))
     stats = (
         ("ACTIVE DAYS", active_days),
         ("CURRENT STREAK", current),
@@ -747,7 +759,7 @@ def _render_geeksforgeeks(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, st
         ("2026 SUBMISSIONS", submissions),
     )
     for index, (label, value) in enumerate(stats):
-        x = 36 + index * 106
+        x = 36 + index * 112
         body.append(_t(x, 352, label, size=6.8, fill=MUTED_GFG, spacing=0.8))
         body.append(_t(x, 372, value or "n/a", size=14, fill=INK, weight=700))
 
@@ -872,7 +884,7 @@ def _render_mastery(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
             cursor += segment
 
         for index, topic in enumerate(entries):
-            row = 244 + index * 19
+            row = 244 + index * 18
             width = proportional_width(topic["count"], maximum, 340)
             if width > 0:
                 body.append(_r(x, row - 10, width, 15, color, rx=3, opacity=0.14))
@@ -881,12 +893,20 @@ def _render_mastery(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
             body.append(_t(x + 338, row, str(topic["count"]), size=9.5, fill=color, anchor="end"))
 
     ranked = top_topics(topics)
-    body.append(_t(40, 580, "TOP ASSOCIATIONS", size=8, fill=MUTED_M, spacing=1.6))
-    x = 40
+    maximum_ranked = ranked[0]["count"] if ranked else 1
+    body.append(_t(40, 548, "TOP ASSOCIATIONS", size=8, fill=MUTED_M, spacing=1.6))
     for index, item in enumerate(ranked):
-        label = "#%d %s %d" % (index + 1, item["name"], item["count"])
-        body.append(_t(x, 602, label, size=10, fill=TIER_COLORS[item["tier"]]))
-        x += 250
+        x = 40 + index * 350
+        color = TIER_COLORS[item["tier"]]
+        body.append(_r(x, 560, 340, 58, "#141110", rx=8, stroke="#D6B36A" if index == 0 else "#2A2118", stroke_width=1))
+        body.append(_c(x + 24, 588, 13, "none", stroke=color, stroke_width=1.2))
+        body.append(_t(x + 24, 592, str(index + 1), size=12, fill=color, anchor="middle", weight=700))
+        body.append(_t(x + 46, 581, _truncate(item["name"], 30), size=10.5, fill=CREAM, weight=700))
+        body.append(_t(x + 46, 596, item["tier"].upper(), size=6.6, fill=MUTED_M, spacing=1.1))
+        body.append(_t(x + 328, 586, str(item["count"]), size=16, fill=color, anchor="end", weight=700))
+        width = 278 * item["count"] / maximum_ranked if maximum_ranked else 0
+        body.append(_r(x + 46, 604, 282, 3, "#2A2118", rx=1.5))
+        body.append(_r(x + 46, 604, width, 3, color, rx=1.5))
 
     body.append(_t(40, 634, "Counts are topic associations; one problem can belong to several topics and may be counted more than once.", size=8, fill=MUTED_M))
 

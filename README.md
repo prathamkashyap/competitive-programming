@@ -11,7 +11,7 @@ organized - built for practice, interviews and long-term recall.
 [![HackerRank solved](docs/generated/badges/hackerrank-solved.svg)](https://www.hackerrank.com/profile/prathamkashyap)
 [![HackerEarth solved](docs/generated/badges/hackerearth-solved.svg)](https://www.hackerearth.com/@prathamkashyap/)
 [![GeeksforGeeks solved](docs/generated/badges/geeksforgeeks-solved.svg)](https://www.geeksforgeeks.org/profile/prathamkashyap)
-[![Repository solutions](docs/generated/badges/repo-solutions.svg)](docs/generated/stats.md)
+<a href="docs/generated/stats.md"><img src="docs/generated/badges/repo-solutions.svg" alt="Repository solutions" width="100%" /></a>
 
 [Dashboard](docs/dashboard/index.html) · [Submission Import](docs/SUBMISSION_IMPORT.md) · [Validation Ledger](docs/INCREMENTAL_VALIDATION.md) · [Documentation](docs/)
 
@@ -51,7 +51,7 @@ Counts are generated, not hand-typed. See the
 ---
 
 <!-- START_EXTERNAL_STATS -->
-### External Platform Statistics
+## External Platform Statistics
 
 | Platform | Profile | Status | Source | Last retrieved | Key metrics |
 | :--- | :--- | :---: | :---: | :--- | :--- |
@@ -123,7 +123,7 @@ Six independent platform figures generated from each platform's own saved statis
   </tr>
 </table>
 
-### Topic & Skill Mastery
+## Topic & Skill Mastery
 
 <p align="center">
   <a href="docs/PROFILE_VISUALS.md">
@@ -227,7 +227,7 @@ It is a static snapshot viewer over generated files, not a real-time feed.
 
 | Workflow | Trigger | Purpose |
 | :--- | :--- | :--- |
-| **External Statistics** | Daily at 00:00 UTC, manual dispatch | Retrieves platform profiles, regenerates badges, JSON and Markdown, updates the generated README section, and commits changes when the push is permitted. |
+| **External Statistics** | Daily at 00:00 Asia/Kolkata (midnight IST), manual dispatch | Retrieves platform profiles, regenerates badges, JSON and Markdown, updates the generated README section, and commits changes when the push is permitted. |
 | **Incremental Source Validation** | Push, pull request, manual dispatch | Validates C++/Python/Java sources against the persistent ledger, reusing successful records and supporting forced full revalidation. |
 | **Accepted Submission Import** | Manual-first; weekly schedule only when `CP_SUBMISSION_SYNC_ENABLED=true` | Imports accepted Codeforces submissions, validates supported sources, and opens a reviewed pull request. |
 
@@ -235,6 +235,13 @@ A statistics run can succeed while individual platforms fail or while published
 data is outdated - each platform's own retrieval timestamp and source type are
 shown rather than the workflow execution time. A failed push is a workflow
 failure, not a silent success.
+
+None of these workflows is triggered by a submission made on an external
+platform. A Git push validates this repository's sources, the weekly import
+archives accepted Codeforces submissions only when enabled, and the statistics
+workflow refreshes saved profile data on its schedule or manual dispatch.
+GitHub may delay scheduled runs during periods of high load, so midnight IST is
+the scheduled start, not a guaranteed completion time.
 
 ---
 

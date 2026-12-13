@@ -52,7 +52,7 @@ python3 scripts/external_stats.py
 ```
 
 ### Scheduled Updates
-The External Statistics workflow runs daily at 00:00 UTC (and on manual dispatch). It refreshes data where providers permit it; each platform's own retrieval timestamp is shown, not the workflow execution time.
+The External Statistics workflow runs daily at 00:00 Asia/Kolkata (midnight IST) and on manual dispatch. It refreshes data where providers permit it; each platform's own retrieval timestamp is shown, not the workflow execution time.
 
 > [!WARNING]
 > Do not edit files in `generated/` manually - your changes will be overwritten.

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d">
 <title id="t">HackerEarth profile figure</title>
 <desc id="d">HackerEarth points, solved, submissions and badges.</desc>
 <defs>
@@ -8,54 +8,54 @@
     <stop offset="1" stop-color="#10142B"/>
   </radialGradient>
 </defs>
-<rect x="0" y="0" width="640" height="430" fill="#0D1024" rx="18"/>
-<rect x="0.5" y="0.5" width="639" height="429" fill="none" rx="18" stroke="#232A52" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="420" fill="#0D1024" rx="18"/>
+<rect x="0.5" y="0.5" width="719" height="419" fill="none" rx="18" stroke="#232A52" stroke-width="1"/>
 <g transform="translate(36 26) scale(1.08)"><path d="M18.447 20.936H5.553V19.66h12.894zM20.973 0H9.511v6.51h.104c.986-1.276 2.206-1.4 3.538-1.306 1.967.117 3.89 1.346 4.017 5.169v7.322c0 .089-.05.177-.138.177h-2.29c-.09 0-.253-.082-.253-.177V10.6c0-1.783-.58-3.115-2.341-3.115-1.282 0-2.637.892-2.637 2.77v7.417c0 .089-.008.072-.102.072h-2.29c-.09 0-.29.022-.29-.072V0H3.178c-.843 0-1.581.673-1.581 1.515v20.996c0 .843.738 1.489 1.58 1.489h17.797c.843 0 1.431-.646 1.431-1.489V1.515c0-.842-.588-1.515-1.43-1.515" fill="#8FA4FF"/></g>
 <text x="70" y="47" font-size="18" fill="#F5F2EC" font-weight="700">HackerEarth</text>
 <text x="36" y="72" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://www.hackerearth.com/@prathamkashyap/">@prathamkashyap</a></text>
-<circle cx="196" cy="250" r="138" fill="none" opacity="0.2" stroke="#4C6FFF" stroke-width="0.6"/>
-<circle cx="196" cy="250" r="118" fill="none" opacity="0.35" stroke="#4C6FFF" stroke-width="0.8"/>
-<circle cx="196" cy="250" r="94" fill="url(#he-planet)" stroke="#4C6FFF" stroke-width="1"/>
-<text x="196" y="252" font-size="38" fill="#F5F2EC" font-weight="700" text-anchor="middle">7,880</text>
-<text x="196" y="276" font-size="8" fill="#8FA4FF" text-anchor="middle" letter-spacing="2">POINTS</text>
-<circle cx="196" cy="132" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="230.78" cy="137.24" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="262.47" cy="152.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="288.26" cy="176.43" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="305.84" cy="206.89" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="313.67" cy="241.18" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="311.04" cy="276.26" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="298.19" cy="309" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="276.26" cy="336.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="247.2" cy="356.31" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="213.59" cy="366.68" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="178.41" cy="366.68" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="144.8" cy="356.31" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="115.74" cy="336.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="93.81" cy="309" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="80.96" cy="276.26" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="78.33" cy="241.18" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="86.16" cy="206.89" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="103.74" cy="176.43" r="2.4" fill="#FF7A45" opacity="0.9"/>
-<circle cx="129.53" cy="152.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<circle cx="161.22" cy="137.24" r="2.4" fill="#8FA4FF" opacity="0.9"/>
-<text x="372" y="168" font-size="44" fill="#F5F2EC" font-weight="700">319</text>
-<text x="374" y="188" font-size="8" fill="#8FA4FF" letter-spacing="1.8">PROBLEMS SOLVED</text>
-<text x="372" y="238" font-size="30" fill="#F5F2EC" font-weight="700">390</text>
-<text x="374" y="256" font-size="8" fill="#8890B8" letter-spacing="1.6">SUBMISSIONS</text>
-<text x="372" y="302" font-size="30" fill="#F5F2EC" font-weight="700">21</text>
-<text x="374" y="320" font-size="8" fill="#8890B8" letter-spacing="1.6">BADGES</text>
-<circle cx="372" cy="349" r="2" fill="#8FA4FF"/>
-<text x="380" y="352" font-size="7.8" fill="#8890B8">Math - 1 Star</text>
-<circle cx="504" cy="349" r="2" fill="#FF7A45"/>
-<text x="512" y="352" font-size="7.8" fill="#8890B8">Math - 2 Stars</text>
-<circle cx="372" cy="366" r="2" fill="#8FA4FF"/>
-<text x="380" y="369" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
-<circle cx="504" cy="366" r="2" fill="#FF7A45"/>
-<text x="512" y="369" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
-<circle cx="372" cy="383" r="2" fill="#8FA4FF"/>
-<text x="380" y="386" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
-<circle cx="504" cy="383" r="2" fill="#FF7A45"/>
-<text x="512" y="386" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
-<text x="372" y="404" font-size="7.5" fill="#8890B8">+15 more</text>
+<circle cx="200" cy="240" r="138" fill="none" opacity="0.2" stroke="#4C6FFF" stroke-width="0.6"/>
+<circle cx="200" cy="240" r="118" fill="none" opacity="0.35" stroke="#4C6FFF" stroke-width="0.8"/>
+<circle cx="200" cy="240" r="94" fill="url(#he-planet)" stroke="#4C6FFF" stroke-width="1"/>
+<text x="200" y="242" font-size="38" fill="#F5F2EC" font-weight="700" text-anchor="middle">7,880</text>
+<text x="200" y="266" font-size="8" fill="#8FA4FF" text-anchor="middle" letter-spacing="2">POINTS</text>
+<circle cx="200" cy="122" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="234.78" cy="127.24" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="266.47" cy="142.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="292.26" cy="166.43" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="309.84" cy="196.89" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="317.67" cy="231.18" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="315.04" cy="266.26" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="302.19" cy="299" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="280.26" cy="326.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="251.2" cy="346.31" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="217.59" cy="356.68" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="182.41" cy="356.68" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="148.8" cy="346.31" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="119.74" cy="326.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="97.81" cy="299" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="84.96" cy="266.26" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="82.33" cy="231.18" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="90.16" cy="196.89" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="107.74" cy="166.43" r="2.4" fill="#FF7A45" opacity="0.9"/>
+<circle cx="133.53" cy="142.5" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<circle cx="165.22" cy="127.24" r="2.4" fill="#8FA4FF" opacity="0.9"/>
+<text x="380" y="180" font-size="40" fill="#F5F2EC" font-weight="700">319</text>
+<text x="382" y="198" font-size="8" fill="#8FA4FF" letter-spacing="1.8">PROBLEMS SOLVED</text>
+<text x="500" y="180" font-size="30" fill="#F5F2EC" font-weight="700">390</text>
+<text x="502" y="198" font-size="8" fill="#8890B8" letter-spacing="1.6">SUBMISSIONS</text>
+<text x="620" y="180" font-size="30" fill="#F5F2EC" font-weight="700">21</text>
+<text x="622" y="198" font-size="8" fill="#8890B8" letter-spacing="1.6">BADGES</text>
+<circle cx="380" cy="261" r="2" fill="#8FA4FF"/>
+<text x="388" y="264" font-size="7.8" fill="#8890B8">Math - 1 Star</text>
+<circle cx="530" cy="261" r="2" fill="#FF7A45"/>
+<text x="538" y="264" font-size="7.8" fill="#8890B8">Math - 2 Stars</text>
+<circle cx="380" cy="289" r="2" fill="#8FA4FF"/>
+<text x="388" y="292" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
+<circle cx="530" cy="289" r="2" fill="#FF7A45"/>
+<text x="538" y="292" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
+<circle cx="380" cy="317" r="2" fill="#8FA4FF"/>
+<text x="388" y="320" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
+<circle cx="530" cy="317" r="2" fill="#FF7A45"/>
+<text x="538" y="320" font-size="7.8" fill="#8890B8">Basic Programming -…</text>
+<text x="380" y="360" font-size="7.5" fill="#8890B8">+15 more</text>
 </svg>

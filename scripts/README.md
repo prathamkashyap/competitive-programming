@@ -153,10 +153,10 @@ supported language.
 
 ### .github/workflows/update-external-stats.yml
 
-Runs daily at 00:00 UTC and on manual trigger to update external platform statistics.
+Runs daily at 00:00 Asia/Kolkata (midnight IST) and on manual trigger to update external platform statistics.
 
 **Triggers:**
-- Schedule: `0 0 * * *` (daily at 00:00 UTC)
+- Schedule: `0 0 * * *` with `timezone: Asia/Kolkata` (midnight IST)
 - Manual: `workflow_dispatch` (trigger from GitHub Actions UI)
 
 **Steps:**
