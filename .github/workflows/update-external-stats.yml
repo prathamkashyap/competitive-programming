@@ -48,6 +48,18 @@ jobs:
           print(validate_generated_outputs(Path("docs/generated")))
           PY
 
+      - name: Generate profile visuals
+        run: |
+          python3 -m scripts.external_stats.profile_visuals \
+            --input docs/generated/external-stats.json \
+            --output-dir docs/generated
+
+      - name: Validate profile visuals
+        run: |
+          python3 -m scripts.external_stats.profile_visuals \
+            --validate \
+            --output-dir docs/generated
+
       - name: Summarize external statistics
         if: always()
         run: |
@@ -91,6 +103,8 @@ jobs:
           git config user.name "prathamkashyap"
           git config user.email "77629675+prathamkashyap@users.noreply.github.com"
           git add \
+            docs/generated/platforms/ \
+            docs/generated/topic-skill-mastery.svg \
             docs/generated/external-stats.json \
             docs/generated/external-stats.md \
             docs/generated/badges/ \

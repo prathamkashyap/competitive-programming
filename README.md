@@ -212,6 +212,7 @@ source locally.
 | [Statistics methodology](docs/STATS_METHODOLOGY.md) | How external statistics are retrieved and classified. |
 | [Submission import](docs/SUBMISSION_IMPORT.md) | Platform capabilities, Codeforces connector, cloud-only operation. |
 | [Incremental validation](docs/INCREMENTAL_VALIDATION.md) | Validation ledger, language profiles and migration. |
+| [Profile visuals](docs/PROFILE_VISUALS.md) | Generated platform figures and the topic mastery chart. |
 | [Scripts reference](scripts/README.md) | Repository automation and workflow details. |
 | [Repository statistics](docs/generated/stats.md) | Generated local counts. |
 | [Problem index](docs/generated/problem-index.md) | Complete solution index. |

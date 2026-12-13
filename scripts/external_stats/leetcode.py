@@ -42,6 +42,63 @@ def fetch_leetcode_stats(username: str, profile_url: str) -> PlatformStats:
     return stats
 
 
+TOPIC_TIERS = ("advanced", "intermediate", "fundamental")
+
+
+def _parse_topic_counts(raw: Any) -> Optional[Dict[str, List[Dict[str, Any]]]]:
+    """
+    Normalize matchedUser.tagProblemCounts.
+
+    Preserves LeetCode's tier membership and exact names/counts, drops malformed
+    entries, de-duplicates by slug (keeping the highest count), sorts
+    deterministically, and returns None when no usable topic exists.
+    """
+    if not isinstance(raw, dict):
+        return None
+
+    parsed: Dict[str, List[Dict[str, Any]]] = {}
+    for tier in TOPIC_TIERS:
+        entries = raw.get(tier)
+        if not isinstance(entries, list):
+            entries = []
+
+        by_slug: Dict[str, Dict[str, Any]] = {}
+        for item in entries:
+            if not isinstance(item, dict):
+                continue
+            name = item.get("tagName")
+            slug = item.get("tagSlug")
+            count = item.get("problemsSolved")
+
+            if not isinstance(name, str) or not name.strip():
+                continue
+            if isinstance(count, bool) or not isinstance(count, int) or count < 0:
+                continue
+
+            normalized_slug = (
+                slug.strip()
+                if isinstance(slug, str) and slug.strip()
+                else name.strip().lower().replace(" ", "-")
+            )
+            candidate = {
+                "tagName": name.strip(),
+                "tagSlug": normalized_slug,
+                "problemsSolved": count,
+            }
+            existing = by_slug.get(normalized_slug)
+            if existing is None or candidate["problemsSolved"] > existing["problemsSolved"]:
+                by_slug[normalized_slug] = candidate
+
+        parsed[tier] = sorted(
+            by_slug.values(),
+            key=lambda entry: (-entry["problemsSolved"], entry["tagName"].lower()),
+        )
+
+    if not any(parsed[tier] for tier in TOPIC_TIERS):
+        return None
+    return parsed
+
+
 def _execute_graphql(query: str, variables: Dict[str, Any], timeout: int = 15) -> Optional[Dict]:
     """Execute a single GraphQL query against LeetCode's endpoint."""
     try:
@@ -192,7 +249,28 @@ def _fetch_leetcode_graphql(username: str, profile_url: str) -> PlatformStats:
         if langs:
             metrics["languages"] = langs
 
-    # 5. Contest Ranking
+    # 5. Topic Problem Counts (optional enrichment; failure must not invalidate
+    # the core profile statistics above)
+    topic_query = """
+    query tagProblemCounts($username: String!) {
+        matchedUser(username: $username) {
+            tagProblemCounts {
+                advanced { tagName tagSlug problemsSolved }
+                intermediate { tagName tagSlug problemsSolved }
+                fundamental { tagName tagSlug problemsSolved }
+            }
+        }
+    }
+    """
+    res = _execute_graphql(topic_query, {"username": username})
+    if res and "data" in res and res["data"].get("matchedUser"):
+        topic_counts = _parse_topic_counts(
+            res["data"]["matchedUser"].get("tagProblemCounts")
+        )
+        if topic_counts:
+            metrics["topic_problem_counts"] = topic_counts
+
+    # 6. Contest Ranking
     contest_query = """
     query userContestRanking($username: String!) {
         userContestRanking(username: $username) {

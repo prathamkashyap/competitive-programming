@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="hr-title hr-desc">
+<title id="hr-title">HackerRank profile figure</title>
+<desc id="hr-desc">HackerRank skill stars, solved counts and ranks.</desc>
+<defs>
+  <radialGradient id="hr-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#D6B36A" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#D6B36A" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hr-cool" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#8E7CC3" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#8E7CC3" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="hr-metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F0D9A2"/>
+    <stop offset="0.45" stop-color="#D6B36A"/>
+    <stop offset="1" stop-color="#8A6F3D"/>
+  </linearGradient>
+  <linearGradient id="hr-panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#19191C"/>
+    <stop offset="1" stop-color="#0C0C0E"/>
+  </linearGradient>
+  <pattern id="hr-grain" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.7" fill="#303035" opacity="0.5"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="720" height="440" fill="#080809" rx="20"/>
+<rect x="0" y="0" width="720" height="440" fill="url(#hr-grain)" rx="20" opacity="0.35"/>
+<circle cx="520" cy="110" r="230" fill="url(#hr-glow)"/>
+<circle cx="108" cy="396" r="190" fill="url(#hr-cool)"/>
+<rect x="0.5" y="0.5" width="719" height="439" fill="none" rx="20" stroke="#303035" stroke-width="1"/>
+<line x1="40" y1="38" x2="64" y2="38" stroke="#D6B36A" stroke-width="1" opacity="0.9"/>
+<path d="M72,35.6 L74.4,38 L72,40.4 L69.6,38 Z" fill="#D6B36A"></path>
+<text x="40" y="48" font-size="12" fill="#F5F2EC" font-weight="700" letter-spacing="3.4">HACKERRANK</text>
+<text x="40" y="66" font-size="9.5" fill="#A4A1A0"><a href="https://www.hackerrank.com/profile/prathamkashyap">@prathamkashyap · www.hackerrank.com/profile/prathamkashyap</a></text>
+<text x="680" y="44" font-size="8.5" fill="#D6B36A" font-weight="700" text-anchor="end" letter-spacing="1.6">SUCCESS</text>
+<text x="680" y="60" font-size="8.5" fill="#F0D9A2" font-weight="700" text-anchor="end" letter-spacing="1.6">LIVE</text>
+<text x="680" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 11:04 UTC</text>
+<line x1="40" y1="88" x2="680" y2="88" stroke="#303035" stroke-width="1" opacity="0.9"/>
+<text x="40" y="160" font-size="52" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">472</text>
+<text x="44" y="180" font-size="8" fill="#D6B36A" letter-spacing="2">CHALLENGES SOLVED</text>
+<text x="680" y="152" font-size="34" fill="#F0D9A2" font-weight="700" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">26</text>
+<text x="680" y="172" font-size="8" fill="#A4A1A0" text-anchor="end" letter-spacing="1.8">TOTAL STARS</text>
+<line x1="40" y1="194" x2="680" y2="194" stroke="#303035" stroke-width="1" opacity="0.5"/>
+<text x="40" y="204" font-size="11.5" fill="#F5F2EC" font-weight="700">Problem Solving</text>
+<path d="M194,195 L195.23,198.3 L198.76,198.45 L196,200.65 L196.94,204.05 L194,202.1 L191.06,204.05 L192,200.65 L189.24,198.45 L192.77,198.3 Z" fill="#D6B36A"></path>
+<path d="M207,195 L208.23,198.3 L211.76,198.45 L209,200.65 L209.94,204.05 L207,202.1 L204.06,204.05 L205,200.65 L202.24,198.45 L205.77,198.3 Z" fill="#D6B36A"></path>
+<path d="M220,195 L221.23,198.3 L224.76,198.45 L222,200.65 L222.94,204.05 L220,202.1 L217.06,204.05 L218,200.65 L215.24,198.45 L218.77,198.3 Z" fill="#D6B36A"></path>
+<path d="M233,195 L234.23,198.3 L237.76,198.45 L235,200.65 L235.94,204.05 L233,202.1 L230.06,204.05 L231,200.65 L228.24,198.45 L231.77,198.3 Z" fill="#D6B36A"></path>
+<path d="M246,195 L247.23,198.3 L250.76,198.45 L248,200.65 L248.94,204.05 L246,202.1 L243.06,204.05 L244,200.65 L241.24,198.45 L244.77,198.3 Z" fill="#D6B36A"></path>
+<path d="M259,195 L260.23,198.3 L263.76,198.45 L261,200.65 L261.94,204.05 L259,202.1 L256.06,204.05 L257,200.65 L254.24,198.45 L257.77,198.3 Z" fill="#D6B36A"></path>
+<text x="470" y="204" font-size="9.5" fill="#A4A1A0" text-anchor="end">347 solved</text>
+<text x="680" y="204" font-size="9.5" fill="#69696F" text-anchor="end">#828</text>
+<text x="40" y="216" font-size="7.8" fill="#69696F">19,394 pts</text>
+<line x1="40" y1="226" x2="680" y2="226" stroke="#303035" stroke-width="1" opacity="0.5"/>
+<text x="40" y="236" font-size="11.5" fill="#F5F2EC" font-weight="700">C++</text>
+<path d="M194,227 L195.23,230.3 L198.76,230.45 L196,232.65 L196.94,236.05 L194,234.1 L191.06,236.05 L192,232.65 L189.24,230.45 L192.77,230.3 Z" fill="#D6B36A"></path>
+<path d="M207,227 L208.23,230.3 L211.76,230.45 L209,232.65 L209.94,236.05 L207,234.1 L204.06,236.05 L205,232.65 L202.24,230.45 L205.77,230.3 Z" fill="#D6B36A"></path>
+<path d="M220,227 L221.23,230.3 L224.76,230.45 L222,232.65 L222.94,236.05 L220,234.1 L217.06,236.05 L218,232.65 L215.24,230.45 L218.77,230.3 Z" fill="#D6B36A"></path>
+<path d="M233,227 L234.23,230.3 L237.76,230.45 L235,232.65 L235.94,236.05 L233,234.1 L230.06,236.05 L231,232.65 L228.24,230.45 L231.77,230.3 Z" fill="#D6B36A"></path>
+<path d="M246,227 L247.23,230.3 L250.76,230.45 L248,232.65 L248.94,236.05 L246,234.1 L243.06,236.05 L244,232.65 L241.24,230.45 L244.77,230.3 Z" fill="#D6B36A"></path>
+<text x="470" y="236" font-size="9.5" fill="#A4A1A0" text-anchor="end">18 solved</text>
+<text x="680" y="236" font-size="9.5" fill="#69696F" text-anchor="end">#66,312</text>
+<text x="40" y="248" font-size="7.8" fill="#69696F">425 pts</text>
+<line x1="40" y1="258" x2="680" y2="258" stroke="#303035" stroke-width="1" opacity="0.5"/>
+<text x="40" y="268" font-size="11.5" fill="#F5F2EC" font-weight="700">Java</text>
+<path d="M194,259 L195.23,262.3 L198.76,262.45 L196,264.65 L196.94,268.05 L194,266.1 L191.06,268.05 L192,264.65 L189.24,262.45 L192.77,262.3 Z" fill="#D6B36A"></path>
+<path d="M207,259 L208.23,262.3 L211.76,262.45 L209,264.65 L209.94,268.05 L207,266.1 L204.06,268.05 L205,264.65 L202.24,262.45 L205.77,262.3 Z" fill="#D6B36A"></path>
+<path d="M220,259 L221.23,262.3 L224.76,262.45 L222,264.65 L222.94,268.05 L220,266.1 L217.06,268.05 L218,264.65 L215.24,262.45 L218.77,262.3 Z" fill="#D6B36A"></path>
+<path d="M233,259 L234.23,262.3 L237.76,262.45 L235,264.65 L235.94,268.05 L233,266.1 L230.06,268.05 L231,264.65 L228.24,262.45 L231.77,262.3 Z" fill="#D6B36A"></path>
+<path d="M246,259 L247.23,262.3 L250.76,262.45 L248,264.65 L248.94,268.05 L246,266.1 L243.06,268.05 L244,264.65 L241.24,262.45 L244.77,262.3 Z" fill="#D6B36A"></path>
+<text x="470" y="268" font-size="9.5" fill="#A4A1A0" text-anchor="end">22 solved</text>
+<text x="680" y="268" font-size="9.5" fill="#69696F" text-anchor="end">#234,527</text>
+<text x="40" y="280" font-size="7.8" fill="#69696F">258 pts</text>
+<line x1="40" y1="290" x2="680" y2="290" stroke="#303035" stroke-width="1" opacity="0.5"/>
+<text x="40" y="300" font-size="11.5" fill="#F5F2EC" font-weight="700">Python</text>
+<path d="M194,291 L195.23,294.3 L198.76,294.45 L196,296.65 L196.94,300.05 L194,298.1 L191.06,300.05 L192,296.65 L189.24,294.45 L192.77,294.3 Z" fill="#D6B36A"></path>
+<path d="M207,291 L208.23,294.3 L211.76,294.45 L209,296.65 L209.94,300.05 L207,298.1 L204.06,300.05 L205,296.65 L202.24,294.45 L205.77,294.3 Z" fill="#D6B36A"></path>
+<path d="M220,291 L221.23,294.3 L224.76,294.45 L222,296.65 L222.94,300.05 L220,298.1 L217.06,300.05 L218,296.65 L215.24,294.45 L218.77,294.3 Z" fill="#D6B36A"></path>
+<path d="M233,291 L234.23,294.3 L237.76,294.45 L235,296.65 L235.94,300.05 L233,298.1 L230.06,300.05 L231,296.65 L228.24,294.45 L231.77,294.3 Z" fill="#D6B36A"></path>
+<path d="M246,291 L247.23,294.3 L250.76,294.45 L248,296.65 L248.94,300.05 L246,298.1 L243.06,300.05 L244,296.65 L241.24,294.45 L244.77,294.3 Z" fill="#D6B36A"></path>
+<text x="470" y="300" font-size="9.5" fill="#A4A1A0" text-anchor="end">26 solved</text>
+<text x="680" y="300" font-size="9.5" fill="#69696F" text-anchor="end">#357,081</text>
+<text x="40" y="312" font-size="7.8" fill="#69696F">405 pts</text>
+<line x1="40" y1="322" x2="680" y2="322" stroke="#303035" stroke-width="1" opacity="0.5"/>
+<text x="40" y="332" font-size="11.5" fill="#F0D9A2" font-weight="700">SQL</text>
+<path d="M194,323 L195.23,326.3 L198.76,326.45 L196,328.65 L196.94,332.05 L194,330.1 L191.06,332.05 L192,328.65 L189.24,326.45 L192.77,326.3 Z" fill="#D6B36A"></path>
+<path d="M207,323 L208.23,326.3 L211.76,326.45 L209,328.65 L209.94,332.05 L207,330.1 L204.06,332.05 L205,328.65 L202.24,326.45 L205.77,326.3 Z" fill="#D6B36A"></path>
+<path d="M220,323 L221.23,326.3 L224.76,326.45 L222,328.65 L222.94,332.05 L220,330.1 L217.06,332.05 L218,328.65 L215.24,326.45 L218.77,326.3 Z" fill="#D6B36A"></path>
+<path d="M233,323 L234.23,326.3 L237.76,326.45 L235,328.65 L235.94,332.05 L233,330.1 L230.06,332.05 L231,328.65 L228.24,326.45 L231.77,326.3 Z" fill="#D6B36A"></path>
+<path d="M246,323 L247.23,326.3 L250.76,326.45 L248,328.65 L248.94,332.05 L246,330.1 L243.06,332.05 L244,328.65 L241.24,326.45 L244.77,326.3 Z" fill="#D6B36A"></path>
+<text x="470" y="332" font-size="9.5" fill="#A4A1A0" text-anchor="end">58 solved</text>
+<text x="680" y="332" font-size="9.5" fill="#D6B36A" text-anchor="end">#1</text>
+<text x="40" y="344" font-size="7.8" fill="#69696F">1,130 pts</text>
+<text x="40" y="358" font-size="7.5" fill="#69696F" letter-spacing="1.6">VERIFIED</text>
+<rect x="100" y="362" width="62.6" height="16" fill="none" rx="8" stroke="#303035" stroke-width="1"/>
+<text x="131.3" y="373" font-size="8" fill="#A4A1A0" text-anchor="middle">Algorithm</text>
+<rect x="168.6" y="362" width="111.2" height="16" fill="none" rx="8" stroke="#303035" stroke-width="1"/>
+<text x="224.2" y="373" font-size="8" fill="#A4A1A0" text-anchor="middle">Javascript(Interm…</text>
+<rect x="285.8" y="362" width="89.6" height="16" fill="none" rx="8" stroke="#303035" stroke-width="1"/>
+<text x="330.6" y="373" font-size="8" fill="#A4A1A0" text-anchor="middle">Data Structure</text>
+<rect x="381.4" y="362" width="100.4" height="16" fill="none" rx="8" stroke="#303035" stroke-width="1"/>
+<text x="431.6" y="373" font-size="8" fill="#A4A1A0" text-anchor="middle">Python(Advanced)</text>
+<text x="489.8" y="373" font-size="8" fill="#69696F">+4</text>
+<text x="40" y="394" font-size="7.8" fill="#69696F">TRACK RANKS · Algorithms #1,191 · Data Structures #1,149</text>
+<line x1="40" y1="406" x2="680" y2="406" stroke="#303035" stroke-width="1" opacity="0.6"/>
+<text x="40" y="424" font-size="7.5" fill="#69696F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">prathamkashyap / competitive-programming</text>
+<text x="680" y="424" font-size="7.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">independent platform figures · counts never combined</text>
+</svg>
