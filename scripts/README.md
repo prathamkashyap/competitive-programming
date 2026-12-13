@@ -47,7 +47,7 @@ python3 scripts/external_stats.py
 **Output:**
 - `docs/generated/external-stats.json` - Platform statistics in JSON
 - `docs/generated/external-stats.md` - Platform statistics in markdown
-- `docs/generated/badges/` - SVG badges for the README hero
+- `docs/generated/badges/` - One SVG badge per platform plus the repository badge
 - Updated `README.md` external-statistics section (no badge images)
 
 **Behavior:**

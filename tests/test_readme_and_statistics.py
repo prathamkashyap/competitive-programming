@@ -31,6 +31,9 @@ BADGES = (
     "codeforces-rating.svg",
     "leetcode-solved.svg",
     "codechef-rating.svg",
+    "hackerrank-solved.svg",
+    "hackerearth-solved.svg",
+    "geeksforgeeks-solved.svg",
     "repo-solutions.svg",
 )
 
@@ -267,6 +270,21 @@ class TestReadmeUpdater(unittest.TestCase):
             self.assertEqual(text.count(badge), 1, badge)
         self.assertNotIn("[image]", text.lower())
 
+    def test_badge_links_point_to_the_right_destinations(self):
+        text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        links = {
+            "leetcode-solved.svg": "https://leetcode.com/u/prathamkashyap/",
+            "codeforces-rating.svg": "https://codeforces.com/profile/prathamkashyap",
+            "codechef-rating.svg": "https://www.codechef.com/users/prathamkashyap",
+            "hackerrank-solved.svg": "https://www.hackerrank.com/profile/prathamkashyap",
+            "hackerearth-solved.svg": "https://www.hackerearth.com/@prathamkashyap/",
+            "geeksforgeeks-solved.svg": "https://www.geeksforgeeks.org/profile/prathamkashyap",
+            "repo-solutions.svg": "docs/generated/stats.md",
+        }
+        for badge, target in links.items():
+            pattern = r"\[!\[[^\]]*\]\([^)]*" + badge.replace(".", "\\.") + r"\)\]\(" + target.replace(".", "\\.") + r"\)"
+            self.assertRegex(text, pattern, badge)
+
     def test_repeated_updates_are_idempotent(self):
         update_readme_external_stats(sample_results(), self.readme)
         first = self.readme.read_text(encoding="utf-8")
@@ -386,6 +404,8 @@ class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
         self.assertNotIn("continue-on-error", text)
         self.assertIn("validate_generated_outputs", text)
         self.assertIn("GITHUB_STEP_SUMMARY", text)
+        self.assertIn("profile_visuals", text)
+        self.assertIn("--validate", text)
 
     def test_dashboard_stats_rendering_uses_safe_dom(self):
         text = (REPO_ROOT / "docs/dashboard/app.js").read_text(encoding="utf-8")

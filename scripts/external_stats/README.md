@@ -44,14 +44,17 @@ If you update a profile URL in a README, the system will automatically discover 
 
 ## Supported Platforms
 
-| Platform | Status | Source | Retrieval Method | Notes |
-|----------|--------|--------|------------------|-------|
-| Codeforces | Success | Official API | API | Retrieves rating, rank, solved count |
-| CodeChef | Success | Public Profile | Rendered Profile | Retrieves rating, global rank via browser rendering |
-| HackerRank | Success | Public Profile | Scrape | Retrieves badges, stars, certifications |
-| LeetCode | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
-| HackerEarth | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
-| GeeksforGeeks | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
+| Platform | Primary method | Notes |
+|----------|----------------|-------|
+| Codeforces | Official API | Rating, rank, solved count (rate limited) |
+| LeetCode | Public GraphQL | Profile metrics and optional topic counts |
+| CodeChef | Embedded profile state | Rating, ranks, solved count, badges |
+| HackerRank | Public REST endpoints | Skill badges, stars, challenge counts |
+| HackerEarth | Public JSON API | Points, solved count, submissions, badges |
+| GeeksforGeeks | Embedded state and practice API | Score, difficulty breakdown, streaks, POTD |
+
+Current per-platform status, source type and retrieval time are always reported
+in `docs/generated/external-stats.md`, never assumed from this table.
 
 ## Status Meanings
 
@@ -77,19 +80,14 @@ This will:
 
 ## Important Distinction
 
-**External account statistics** (from external-stats.md):
-- Codeforces: 374 solved, rating 815
-- HackerRank: 2530 badges, 22 stars, 20 certifications
-- These represent actual progress on external platforms
+**External account statistics** (`docs/generated/external-stats.md`) describe
+progress on external platform accounts.
 
-**Repository file statistics** (from stats.md):
-- C++ solution files: 399
-- Python solution files: 2
-- Java solution files: 2
-- Codeforces solutions in repository: 392
-- These represent actual files in this GitHub repository
+**Repository file statistics** (`docs/generated/stats.md`) describe files in
+this GitHub repository.
 
-These are separate concepts and should never be combined.
+These are separate concepts and are never combined. See the generated reports
+for current values rather than hardcoded numbers.
 
 ## Architecture
 
@@ -138,45 +136,15 @@ The provider should return a `PlatformStats` object with appropriate status and 
 
 ## Current Retrieved Statistics
 
-As of the last refresh:
-
-**Codeforces** (via official API):
-- Username: prathamkashyap
-- Rating: 815
-- Max Rating: 815
-- Rank: newbie
-- Solved: 374
-- Status: success
-
-**CodeChef** (via browser rendering):
-- Username: prathamkashyap
-- Rating: 922
-- Max Rating: 922
-- Global Rank: 17165
-- Status: success
-
-**HackerRank** (via public profile scrape with semantic verification):
-- Username: prathamkashyap
-- Badges: 22 (semantically verified from profile context)
-- Certifications: 20
-- Status: success
-
-**Other platforms**: unavailable - could not extract statistics from rendered profiles
+Current values are generated, not maintained here. See
+[`docs/generated/external-stats.md`](../../docs/generated/external-stats.md) for
+per-platform metrics, status, source type and retrieval timestamps.
 
 ## Browser Rendering Limitations
 
-Despite browser rendering with Playwright and network inspection, three platforms remain unavailable:
-
-**LeetCode**: The page renders successfully and network requests were captured. However, the specific GraphQL/JSON data path for user statistics could not be reliably identified in the captured responses. The embedded Next.js state structure is complex and requires more specific reverse engineering. The visible text extraction patterns also did not match the rendered page structure.
-
-**HackerEarth**: The page renders and network requests were captured, but no structured JSON/GraphQL responses containing profile statistics were found in the public network traffic. The statistics are likely loaded through complex JavaScript or require authenticated endpoints. Visible text patterns did not yield extractable data.
-
-**GeeksforGeeks**: Similar to HackerEarth - the page renders and network requests were captured, but no structured public responses containing profile statistics were found. The site may use private APIs or complex client-side state management that is not exposed in public network traffic.
-
-These limitations are due to:
-- Complex GraphQL/JSON data structures requiring site-specific reverse engineering
-- Statistics potentially loaded through authenticated or private endpoints
-- Proprietary client-side state management not exposed in public network traffic
-- Evolving page structures requiring ongoing maintenance
-
-**Network Inspection Added**: The system now captures and inspects public network requests (XHR, fetch, JSON, GraphQL) during page rendering. This allows extraction from structured public responses when available, but the three platforms above either don't expose profile data in public network requests or use complex data paths that require more specific reverse engineering.
+Browser rendering with Playwright is optional. It helps with client-rendered
+profiles but does not guarantee extraction: some platforms expose statistics
+only through complex client state or authenticated endpoints. Providers are
+isolated, so a failure on one platform does not stop the others. Check the
+generated report for actual per-platform status rather than assuming a method
+always succeeds.
