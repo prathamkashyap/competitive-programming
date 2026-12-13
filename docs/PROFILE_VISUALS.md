@@ -50,8 +50,10 @@ No third-party icon pack is used without documented origin and license.
 
 - **Platform logos:** [Simple Icons](https://simpleicons.org) paths and official brand hex values (CC0 icon paths; trademarks belong to each platform). Dark brand colors are lightened for contrast where needed.
 - **HackerRank skill icons:** flattened from HackerRank skill-track icon SVGs supplied by the repository owner, stored in `hackerrank_skill_icons.py` with no shared CSS classes. They are HackerRank artwork used only to identify the owner's earned badges.
-- **HackerRank earned badges:** original golden shield vectors drawn from the verified `skill_badges` data. Star counts come from the data; they are not official downloaded badge images (no official image URLs are exposed by the public badges endpoint).
-- **HackerEarth achievements:** original vector representations. Raster badge artwork in the reference directory could not be visually inspected, so no claim is made that a rendered badge reproduces an official image.
+- **HackerRank earned badges:** the curved-hexagon shell follows the recreated badge artwork supplied by the repository owner, with star counts and labels drawn from the verified `skill_badges` data. They are not official downloaded badge images (no official image URLs are exposed by the public badges endpoint).
+- **HackerEarth achievements:** original vector medal representations. Raster badge artwork in the reference directory could not be visually inspected, so no claim is made that a rendered badge reproduces an official image.
+- **CodeChef diamond:** the owner-supplied vector diamond is embedded in the DSA feature. Other CodeChef badge files are raster and cannot be embedded in a self-contained SVG; the league asset supplied depicts a five-star league while the profile reports one star, so it is not used.
+- **LeetCode badge artwork:** the supplied files are raster GIF/PNG images and cannot be embedded in a self-contained SVG without violating the no-raster rule. The figure keeps its vector badge seal driven by the badge name and count.
 - **HackerEarth ranking:** star tracks keep the highest earned level per family, milestones keep the highest from the platform's listing order, and the strongest six are shown. No remainder marker or truncated label is used.
 - **Codeforces rank crest:** rank name and official rank color come from the provider data (`newbie` gray, `pupil` green, and so on). No contest history or achieved titles are invented.
 

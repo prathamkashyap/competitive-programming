@@ -20,9 +20,9 @@ from scripts.external_stats.profile_visuals import (
     PLATFORM_RENDERERS,
     TIER_ORDER,
     VisualValidationError,
+    HACKERRANK_HEX_PATH,
     _hexagon_path,
     _normalize_topics,
-    _shield_path,
     generate_all_visuals,
     prioritize_badges,
     proportional_width,
@@ -338,7 +338,7 @@ class TestAchievementPresentation(unittest.TestCase):
         }
         for name, stars in expected.items():
             self.assertIn("<title>%s: %d stars</title>" % (name, stars), svg)
-        self.assertEqual(svg.count(_shield_path()), 10)
+        self.assertEqual(svg.count(HACKERRANK_HEX_PATH), 5)
         self.assertEqual(svg.count("url(#hr-gold)"), 5)
         self.assertEqual(svg.count("#FFFFFF"), 1)
         self.assertIn('fill="#00EA64"', svg)
@@ -347,9 +347,8 @@ class TestAchievementPresentation(unittest.TestCase):
 
     def test_hackerrank_uses_supplied_icons(self):
         svg = generate_all_visuals(full_data())["platforms/hackerrank.svg"]
-        for name in ("Problem Solving", "Java", "Python", "SQL"):
+        for name in ("Problem Solving", "C++", "Java", "Python", "SQL"):
             self.assertIn(SKILL_ICONS[name]["content"][:60], svg)
-        self.assertIn(">C++<", svg)
 
     def test_hackerrank_display_size_legibility(self):
         cell_width = 430
@@ -367,7 +366,7 @@ class TestAchievementPresentation(unittest.TestCase):
         self.assertIn("OVERALL RATING", svg)
         self.assertIn("922", svg)
         self.assertNotIn("#B5493A", svg)
-        self.assertNotIn("DSA", svg.replace("DSA MONDAY", "").replace("DSA RATING", "").replace("DSA", ""))
+        self.assertGreaterEqual(svg.count("DSA"), 2)
 
     def test_codeforces_rank_emblem_is_data_bound(self):
         newbie = generate_all_visuals(full_data())["platforms/codeforces.svg"]

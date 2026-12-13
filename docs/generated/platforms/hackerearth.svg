@@ -30,28 +30,28 @@
 <text x="175" y="351" font-size="5.8" fill="#8890B8" text-anchor="middle" letter-spacing="0.8">HACKEREARTH MILESTONE</text>
 <text x="330" y="132" font-size="8" fill="#8890B8" letter-spacing="1.8">ACHIEVEMENTS</text>
 <line x1="330" y1="144" x2="684" y2="144" stroke="#232A52" stroke-width="1" opacity="0.8"/>
-<circle cx="342" cy="160" r="11" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
-<path d="M342,155.8 L343.04,158.57 L345.99,158.7 L343.68,160.55 L344.47,163.4 L342,161.76 L339.53,163.4 L340.32,160.55 L338.01,158.7 L340.96,158.57 Z" fill="#E8B04B"/>
+<path d="M342,146 L351.53,151.5 L351.53,162.5 L342,168 L332.47,162.5 L332.47,151.5 Z" fill="#1D2448" stroke="#E8B04B" stroke-width="1"/>
+<text x="342" y="160" font-size="7.5" fill="#E8B04B" font-weight="700" text-anchor="middle">6</text>
 <text x="362" y="163" font-size="9.5" fill="#F5F2EC">Basic Programming - 6 Stars</text>
 <text x="684" y="163" font-size="9" fill="#E8B04B" font-weight="700" text-anchor="end">6★</text>
 <line x1="330" y1="186" x2="684" y2="186" stroke="#232A52" stroke-width="1" opacity="0.8"/>
-<circle cx="342" cy="202" r="11" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
-<path d="M342,197.8 L343.04,200.57 L345.99,200.7 L343.68,202.55 L344.47,205.4 L342,203.76 L339.53,205.4 L340.32,202.55 L338.01,200.7 L340.96,200.57 Z" fill="#E8B04B"/>
+<path d="M342,188 L351.53,193.5 L351.53,204.5 L342,210 L332.47,204.5 L332.47,193.5 Z" fill="#1D2448" stroke="#E8B04B" stroke-width="1"/>
+<text x="342" y="202" font-size="7.5" fill="#E8B04B" font-weight="700" text-anchor="middle">4</text>
 <text x="362" y="205" font-size="9.5" fill="#F5F2EC">Algorithms - 4 Stars</text>
 <text x="684" y="205" font-size="9" fill="#E8B04B" font-weight="700" text-anchor="end">4★</text>
 <line x1="330" y1="228" x2="684" y2="228" stroke="#232A52" stroke-width="1" opacity="0.8"/>
-<circle cx="342" cy="244" r="11" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
-<path d="M342,239.8 L343.04,242.57 L345.99,242.7 L343.68,244.55 L344.47,247.4 L342,245.76 L339.53,247.4 L340.32,244.55 L338.01,242.7 L340.96,242.57 Z" fill="#E8B04B"/>
+<path d="M342,230 L351.53,235.5 L351.53,246.5 L342,252 L332.47,246.5 L332.47,235.5 Z" fill="#1D2448" stroke="#E8B04B" stroke-width="1"/>
+<text x="342" y="244" font-size="7.5" fill="#E8B04B" font-weight="700" text-anchor="middle">3</text>
 <text x="362" y="247" font-size="9.5" fill="#F5F2EC">Data Structures - 3 Stars</text>
 <text x="684" y="247" font-size="9" fill="#E8B04B" font-weight="700" text-anchor="end">3★</text>
 <line x1="330" y1="270" x2="684" y2="270" stroke="#232A52" stroke-width="1" opacity="0.8"/>
-<circle cx="342" cy="286" r="11" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
-<path d="M342,281.8 L343.04,284.57 L345.99,284.7 L343.68,286.55 L344.47,289.4 L342,287.76 L339.53,289.4 L340.32,286.55 L338.01,284.7 L340.96,284.57 Z" fill="#E8B04B"/>
+<path d="M342,272 L351.53,277.5 L351.53,288.5 L342,294 L332.47,288.5 L332.47,277.5 Z" fill="#1D2448" stroke="#E8B04B" stroke-width="1"/>
+<text x="342" y="286" font-size="7.5" fill="#E8B04B" font-weight="700" text-anchor="middle">2</text>
 <text x="362" y="289" font-size="9.5" fill="#F5F2EC">Math - 2 Stars</text>
 <text x="684" y="289" font-size="9" fill="#E8B04B" font-weight="700" text-anchor="end">2★</text>
 <line x1="330" y1="312" x2="684" y2="312" stroke="#232A52" stroke-width="1" opacity="0.8"/>
-<circle cx="342" cy="328" r="11" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
-<path d="M342,323.8 L343.04,326.57 L345.99,326.7 L343.68,328.55 L344.47,331.4 L342,329.76 L339.53,331.4 L340.32,328.55 L338.01,326.7 L340.96,326.57 Z" fill="#E8B04B"/>
+<path d="M342,314 L351.53,319.5 L351.53,330.5 L342,336 L332.47,330.5 L332.47,319.5 Z" fill="#1D2448" stroke="#E8B04B" stroke-width="1"/>
+<path d="M342,320.6 L342.84,322.84 L345.23,322.95 L343.36,324.44 L344,326.75 L342,325.43 L340,326.75 L340.64,324.44 L338.77,322.95 L341.16,322.84 Z" fill="#E8B04B"/>
 <text x="362" y="331" font-size="9.5" fill="#F5F2EC">C++ language</text>
 <text x="330" y="384" font-size="7.2" fill="#8890B8">Highest achievement per track · all values from saved profile data</text>
 </svg>

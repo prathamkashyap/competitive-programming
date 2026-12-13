@@ -25,6 +25,7 @@ from xml.etree import ElementTree
 from xml.sax.saxutils import escape, quoteattr
 
 from .hackerrank_skill_icons import SKILL_ICONS
+from .platform_art import CODECHEF_DIAMOND
 from .platform_logos import LOGO_COLORS, LOGO_PATHS, LOGO_VIEWBOX
 
 SVG_NS = "http://www.w3.org/2000/svg"
@@ -534,21 +535,30 @@ def _render_codechef(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     body.append(_l(350, 140, 350, 300, "#2E2316", 1, 0.7))
 
     dsa_gold = "#E8B04B"
-    sq_x, sq_y, sq_w, sq_h = 424.0, 112.0, 200.0, 180.0
+    sq_x, sq_y, sq_w, sq_h = 420.0, 108.0, 208.0, 188.0
+    skew = 22.0
     sq_cx = sq_x + sq_w / 2
-    body.append(_r(sq_x, sq_y, sq_w, sq_h, "#241A0E", rx=14, stroke=dsa_gold, stroke_width=1.3))
-    body.append(_r(sq_x + 9, sq_y + 9, sq_w - 18, sq_h - 18, "none", rx=9, stroke="#6B4E1F", stroke_width=1))
-    body.append(_t(sq_cx, sq_y + 30, "DSA MONDAY", size=8.2, fill=dsa_gold, anchor="middle", spacing=2.0, weight=700))
-    body.append(_l(sq_x + 26, sq_y + 42, sq_x + sq_w - 26, sq_y + 42, "#6B4E1F", 1, 0.8))
     body.append(_p(
         "M%s,%s L%s,%s L%s,%s L%s,%s Z"
-        % (_n(sq_cx), _n(sq_y + 54), _n(sq_cx + 8), _n(sq_y + 64),
-           _n(sq_cx), _n(sq_y + 74), _n(sq_cx - 8), _n(sq_y + 64)),
-        "none", stroke=dsa_gold, stroke_width=1.1,
+        % (_n(sq_x + skew), _n(sq_y), _n(sq_x + sq_w), _n(sq_y),
+           _n(sq_x + sq_w - skew), _n(sq_y + sq_h), _n(sq_x), _n(sq_y + sq_h)),
+        "#241A0E", stroke=dsa_gold, stroke_width=1.3,
     ))
-    body.append(_t(sq_cx, sq_y + 106, dsa_rating or "n/a", size=42, fill=CREAM, anchor="middle", weight=700))
-    body.append(_t(sq_cx, sq_y + 128, "DSA RATING", size=7.4, fill=MUTED_CC, anchor="middle", spacing=1.2))
-    body.append(_t(sq_cx, sq_y + 154, "#%s" % dsa_rank if dsa_rank else "rank n/a", size=11.5, fill=dsa_gold, anchor="middle", weight=700))
+    body.append(_p(
+        "M%s,%s L%s,%s L%s,%s L%s,%s Z"
+        % (_n(sq_x + skew + 8), _n(sq_y + 8), _n(sq_x + sq_w - 8), _n(sq_y + 8),
+           _n(sq_x + sq_w - skew - 8), _n(sq_y + sq_h - 8), _n(sq_x + 8), _n(sq_y + sq_h - 8)),
+        "none", stroke="#6B4E1F", stroke_width=1,
+    ))
+    body.append(
+        '<svg x="%s" y="%s" width="28" height="28" viewBox="0 0 44 44">%s</svg>'
+        % (_n(sq_x + 18), _n(sq_y + 16), CODECHEF_DIAMOND)
+    )
+    body.append(_t(sq_cx + 16, sq_y + 32, "DSA MONDAY", size=8.2, fill=dsa_gold, anchor="middle", spacing=2.0, weight=700))
+    body.append(_l(sq_x + 28, sq_y + 46, sq_x + sq_w - 30, sq_y + 46, "#6B4E1F", 1, 0.8))
+    body.append(_t(sq_cx, sq_y + 108, dsa_rating or "n/a", size=42, fill=CREAM, anchor="middle", weight=700))
+    body.append(_t(sq_cx, sq_y + 130, "DSA RATING", size=7.4, fill=MUTED_CC, anchor="middle", spacing=1.2))
+    body.append(_t(sq_cx, sq_y + 160, "#%s" % dsa_rank if dsa_rank else "rank n/a", size=11.5, fill=dsa_gold, anchor="middle", weight=700))
 
     body.append(_l(40, 340, 680, 340, "#3A2A18", 1))
     body.append(_t(40, 362, "GLOBAL RANK", size=7.2, fill=MUTED_CC, spacing=1.4))
@@ -584,12 +594,21 @@ def _skill_icon(name: str, cx: float, cy: float, size: float) -> str:
     )
 
 
-def _shield_path() -> str:
-    return (
-        "M66 2 C98 2 130 20 130 46 L130 110 "
-        "C130 136 102 154 66 158 C30 154 2 136 2 110 "
-        "L2 46 C2 20 34 2 66 2 Z"
-    )
+HACKERRANK_HEX_PATH = (
+    "M150 9 C160 9 169 13 179 19 L267 71 C282 80 291 95 291 112 "
+    "L291 188 C291 205 282 220 267 229 L179 281 C161 292 139 292 121 281 "
+    "L33 229 C18 220 9 205 9 188 L9 112 C9 95 18 80 33 71 "
+    "L121 19 C131 13 140 9 150 9 Z"
+)
+HACKERRANK_HEX_INNER_PATH = (
+    "M150 16 C158 16 166 20 175 25 L261 76 C273 83 284 97 284 112 "
+    "L284 188 C284 202 276 215 261 223 L175 275 C159 284 141 284 125 275 "
+    "L39 223 C24 215 16 202 16 188 L16 112 C16 97 27 83 39 76 "
+    "L125 25 C134 20 142 16 150 16 Z"
+)
+_HACKERRANK_HEX_HIGHLIGHT = "M34 75 L125 22 M266 75 L175 22"
+_HACKERRANK_HEX_GLOW = "M31 76 Q150 5 269 76 L269 106 Q150 55 31 106 Z"
+_HEX_SCALE = 0.44
 
 
 def _earned_badge(
@@ -600,36 +619,32 @@ def _earned_badge(
     x: float,
     y: float,
 ) -> List[str]:
+    center = x + 66
     lines = [
-        '<g transform="translate(%s %s)">' % (_n(x), _n(y)),
+        '<g transform="translate(%s %s) scale(%s)">' % (_n(x), _n(y), _n(_HEX_SCALE)),
         "<title>%s: %s</title>" % (
             escape(name),
             "%d stars" % stars if stars is not None else "star level unavailable",
         ),
-        _p(_shield_path(), "url(#hr-gold)", stroke="#8A5F12", stroke_width=1.4),
-        '<g transform="translate(66 80) scale(0.9) translate(-66 -80)">'
-        + _p(_shield_path(), "none", stroke="#F6E3A8", stroke_width=1, opacity=0.8)
-        + "</g>",
+        _p(HACKERRANK_HEX_PATH, "url(#hr-gold)", stroke="#B9850A", stroke_width=3.5),
+        _p(HACKERRANK_HEX_INNER_PATH, "none", stroke="#FFF2A6", stroke_width=2, opacity=0.82),
+        _p(_HACKERRANK_HEX_HIGHLIGHT, "none", stroke="#FFF8C9", stroke_width=1.2, opacity=0.26),
+        _p(_HACKERRANK_HEX_GLOW, "url(#hr-inner)", opacity=0.55),
+        "</g>",
     ]
-    if name != "C++":
-        lines.append(_skill_icon(name, 66, 44, 30))
-    lines.append("</g>")
-
-    if name == "C++":
-        lines.append(_t(x + 66, y + 52, "C++", size=17, fill="#2A1D06", anchor="middle", weight=700))
-
-    lines.append(_t(x + 66, y + 92, name, size=9, fill="#2A1D06", anchor="middle", weight=700))
+    lines.append(_skill_icon(name, center, y + 42, 22))
+    lines.append(_t(center, y + 87, name, size=9, fill="#263344", anchor="middle", weight=700))
 
     if stars is None:
-        lines.append(_t(x + 66, y + 112, "unrated", size=7, fill="#6B4E1F", anchor="middle"))
+        lines.append(_t(center, y + 104, "unrated", size=7, fill="#6B4E1F", anchor="middle"))
     elif stars == 0:
-        lines.append(_t(x + 66, y + 112, "no stars", size=7, fill="#6B4E1F", anchor="middle"))
+        lines.append(_t(center, y + 104, "no stars", size=7, fill="#6B4E1F", anchor="middle"))
     else:
         spacing = 9.0
-        start_x = x + 66 - (stars - 1) * spacing / 2
+        start_x = center - (stars - 1) * spacing / 2
         for index in range(stars):
-            lines.append(_star(start_x + index * spacing, y + 109, 3.6, "#2A1D06"))
-        lines.append(_t(x + 66, y + 126, "%d stars" % stars, size=6.5, fill="#6B4E1F", anchor="middle"))
+            lines.append(_star(start_x + index * spacing, y + 101, 3.6, "#263344"))
+        lines.append(_t(center, y + 117, "%d stars" % stars, size=6.5, fill="#6B4E1F", anchor="middle"))
 
     detail = []
     if solved:
@@ -637,7 +652,7 @@ def _earned_badge(
     if rank:
         detail.append("#%s" % rank)
     if detail:
-        lines.append(_t(x + 66, y + 145, " · ".join(detail), size=6.4, fill="#5A3F10", anchor="middle"))
+        lines.append(_t(center, y + 145, " · ".join(detail), size=6.4, fill="#7C9A88", anchor="middle"))
 
     return lines
 
@@ -648,10 +663,14 @@ def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     GREEN, CREAM, MUTED_HR = "#00EA64", "#F5F2EC", "#7C9A88"
 
     defs = """<defs>
-  <linearGradient id="hr-gold" x1="0" y1="0" x2="0.6" y2="1">
-    <stop offset="0" stop-color="#F6D98A"/>
-    <stop offset="0.5" stop-color="#D9A93F"/>
-    <stop offset="1" stop-color="#B57E1F"/>
+  <linearGradient id="hr-gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFE45C"/>
+    <stop offset="0.48" stop-color="#FFD43B"/>
+    <stop offset="1" stop-color="#F5C52D"/>
+  </linearGradient>
+  <linearGradient id="hr-inner" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFF3A0" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#FFF3A0" stop-opacity="0"/>
   </linearGradient>
   <radialGradient id="hr-glow" cx="0.5" cy="0.5" r="0.5">
     <stop offset="0" stop-color="#00EA64" stop-opacity="0.16"/>
@@ -837,8 +856,11 @@ def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]
     for index, item in enumerate(listed):
         row = 160 + index * 42
         body.append(_l(330, row - 16, 684, row - 16, "#232A52", 1, 0.8))
-        body.append(_c(342, row, 11, "none", stroke=GOLD, stroke_width=1.1))
-        body.append(_star(342, row, 4.2, GOLD))
+        body.append(_p(_hexagon_path(342, row - 3, 11), "#1D2448", stroke=GOLD, stroke_width=1))
+        if item["stars"]:
+            body.append(_t(342, row, str(item["stars"]), size=7.5, fill=GOLD, anchor="middle", weight=700))
+        else:
+            body.append(_star(342, row - 4, 3.4, GOLD))
         body.append(_t(362, row + 3, item["name"], size=9.5, fill=CREAM))
         suffix = ("%d★" % item["stars"]) if item["stars"] is not None else ""
         if suffix:
