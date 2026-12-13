@@ -1,68 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="lc-title lc-desc">
-<title id="lc-title">LeetCode profile figure</title>
-<desc id="lc-desc">LeetCode solved, difficulty, rank, activity and language statistics.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 430" width="640" height="430" role="img" aria-labelledby="t d">
+<title id="t">LeetCode profile figure</title>
+<desc id="d">LeetCode solved totals, difficulty skyline, languages and activity.</desc>
 <defs>
   <radialGradient id="lc-glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#D6B36A" stop-opacity="0.16"/>
-    <stop offset="1" stop-color="#D6B36A" stop-opacity="0"/>
+    <stop offset="0" stop-color="#FFA116" stop-opacity="0.20"/>
+    <stop offset="1" stop-color="#FFA116" stop-opacity="0"/>
   </radialGradient>
-  <radialGradient id="lc-cool" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#8E7CC3" stop-opacity="0.10"/>
-    <stop offset="1" stop-color="#8E7CC3" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="lc-metal" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#F0D9A2"/>
-    <stop offset="0.45" stop-color="#D6B36A"/>
-    <stop offset="1" stop-color="#8A6F3D"/>
-  </linearGradient>
-  <linearGradient id="lc-panel" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#19191C"/>
-    <stop offset="1" stop-color="#0C0C0E"/>
-  </linearGradient>
-  <pattern id="lc-grain" width="18" height="18" patternUnits="userSpaceOnUse">
-    <circle cx="1" cy="1" r="0.7" fill="#303035" opacity="0.5"/>
-  </pattern>
 </defs>
-<rect x="0" y="0" width="720" height="440" fill="#080809" rx="20"/>
-<rect x="0" y="0" width="720" height="440" fill="url(#lc-grain)" rx="20" opacity="0.35"/>
-<circle cx="590" cy="70" r="230" fill="url(#lc-glow)"/>
-<circle cx="108" cy="396" r="190" fill="url(#lc-cool)"/>
-<rect x="0.5" y="0.5" width="719" height="439" fill="none" rx="20" stroke="#303035" stroke-width="1"/>
-<line x1="40" y1="38" x2="64" y2="38" stroke="#D6B36A" stroke-width="1" opacity="0.9"/>
-<path d="M72,35.6 L74.4,38 L72,40.4 L69.6,38 Z" fill="#D6B36A"></path>
-<text x="40" y="48" font-size="12" fill="#F5F2EC" font-weight="700" letter-spacing="3.4">LEETCODE</text>
-<text x="40" y="66" font-size="9.5" fill="#A4A1A0"><a href="https://leetcode.com/u/prathamkashyap">@prathamkashyap · leetcode.com/u/prathamkashyap</a></text>
-<text x="680" y="44" font-size="8.5" fill="#D6B36A" font-weight="700" text-anchor="end" letter-spacing="1.6">SUCCESS</text>
-<text x="680" y="60" font-size="8.5" fill="#F0D9A2" font-weight="700" text-anchor="end" letter-spacing="1.6">LIVE</text>
-<text x="680" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 14:51 UTC</text>
-<line x1="40" y1="88" x2="680" y2="88" stroke="#303035" stroke-width="1" opacity="0.9"/>
-<text x="40" y="196" font-size="86" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">598</text>
-<text x="44" y="222" font-size="9" fill="#D6B36A" font-weight="700" letter-spacing="2.6">PROBLEMS SOLVED</text>
-<path d="M566,110 A68,68 0 0 1 630.36,199.94 L619.01,196.07 A56,56 0 0 0 566,122 Z" fill="#F0D9A2"></path>
-<path d="M628.68,204.38 A68,68 0 1 1 507.23,143.79 L517.6,149.82 A56,56 0 1 0 617.62,199.72 Z" fill="#D6B36A"></path>
-<path d="M509.76,139.77 A68,68 0 0 1 561.26,110.17 L562.09,122.14 A56,56 0 0 0 519.69,146.52 Z" fill="#8A6F3D"></path>
-<text x="566" y="176" font-size="22" fill="#F5F2EC" font-weight="700" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">90.7%</text>
-<text x="566" y="194" font-size="7.5" fill="#69696F" text-anchor="middle" letter-spacing="1.4">ACCEPTANCE</text>
-<path d="M452,261.8 L455.2,265 L452,268.2 L448.8,265 Z" fill="#F0D9A2"></path>
-<text x="464" y="268" font-size="8.5" fill="#A4A1A0" letter-spacing="1">EASY</text>
-<text x="676" y="268" font-size="10" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">187</text>
-<path d="M452,279.8 L455.2,283 L452,286.2 L448.8,283 Z" fill="#D6B36A"></path>
-<text x="464" y="286" font-size="8.5" fill="#A4A1A0" letter-spacing="1">MEDIUM</text>
-<text x="676" y="286" font-size="10" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">322</text>
-<path d="M452,297.8 L455.2,301 L452,304.2 L448.8,301 Z" fill="#8A6F3D"></path>
-<text x="464" y="304" font-size="8.5" fill="#A4A1A0" letter-spacing="1">HARD</text>
-<text x="676" y="304" font-size="10" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">89</text>
-<text x="40" y="324" font-size="8" fill="#69696F" letter-spacing="1.8">LANGUAGE SOLVES</text>
-<rect x="40" y="334" width="438.67" height="8" fill="#D6B36A" rx="2" opacity="0.9"/>
-<rect x="480.67" y="334" width="91.94" height="8" fill="#F0D9A2" rx="2" opacity="0.9"/>
-<rect x="574.61" y="334" width="91.94" height="8" fill="#8A6F3D" rx="2" opacity="0.9"/>
-<rect x="668.54" y="334" width="9.46" height="8" fill="#7C8B99" rx="2" opacity="0.9"/>
-<text x="40" y="360" font-size="9" fill="#A4A1A0">C++ 577 · Java 123 · Python3 123 · Pandas 15</text>
-<text x="40" y="388" font-size="8.5" fill="#A4A1A0" letter-spacing="0.8">#150,946 GLOBAL RANK   ◇   168 DAY STREAK   ◇   172 ACTIVE DAYS</text>
-<path d="M50,390 L55,395 L50,400 L45,395 Z" fill="#D6B36A"></path>
-<text x="62" y="398" font-size="9" fill="#D6B36A">100 Days Badge 2026 · 13 badges</text>
-<line x1="40" y1="406" x2="680" y2="406" stroke="#303035" stroke-width="1" opacity="0.6"/>
-<text x="40" y="424" font-size="7.5" fill="#69696F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">prathamkashyap / competitive-programming</text>
-<text x="680" y="424" font-size="7.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">independent platform figures · counts never combined</text>
+<rect x="0" y="0" width="640" height="430" fill="#0C0A07" rx="18"/>
+<circle cx="560" cy="40" r="180" fill="url(#lc-glow)"/>
+<rect x="0.5" y="0.5" width="639" height="429" fill="none" rx="18" stroke="#2A2114" stroke-width="1"/>
+<g transform="translate(40 34) scale(1.08)"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" fill="#FFA116"/></g>
+<text x="76" y="55" font-size="20" fill="#F5F2EC" font-weight="700">LeetCode</text>
+<text x="40" y="82" font-size="9.5" fill="#8A7A63" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">@prathamkashyap</text>
+<text x="600" y="48" font-size="18" fill="#FFA116" font-weight="700" text-anchor="end">13</text>
+<text x="600" y="62" font-size="7" fill="#8A7A63" text-anchor="end" letter-spacing="1.6">BADGES</text>
+<text x="600" y="80" font-size="7.8" fill="#F5F2EC" text-anchor="end">100 Days Badge 2026</text>
+<text x="40" y="196" font-size="104" fill="#F5F2EC" font-weight="700">598</text>
+<text x="44" y="220" font-size="8.5" fill="#FFA116" font-weight="700" letter-spacing="2.4">PROBLEMS SOLVED</text>
+<rect x="380" y="130" width="52" height="170" fill="#1B140B" rx="4" stroke="#2A2114" stroke-width="1"/>
+<rect x="380" y="201.27" width="52" height="98.73" fill="#FFD08A" rx="4" opacity="0.92"/>
+<text x="406" y="318" font-size="7.5" fill="#8A7A63" text-anchor="middle" letter-spacing="1.2">EASY</text>
+<text x="406" y="122" font-size="11" fill="#F5F2EC" font-weight="700" text-anchor="middle">187</text>
+<rect x="454" y="130" width="52" height="170" fill="#1B140B" rx="4" stroke="#2A2114" stroke-width="1"/>
+<rect x="454" y="130" width="52" height="170" fill="#FFA116" rx="4" opacity="0.92"/>
+<text x="480" y="318" font-size="7.5" fill="#8A7A63" text-anchor="middle" letter-spacing="1.2">MEDIUM</text>
+<text x="480" y="122" font-size="11" fill="#F5F2EC" font-weight="700" text-anchor="middle">322</text>
+<rect x="528" y="130" width="52" height="170" fill="#1B140B" rx="4" stroke="#2A2114" stroke-width="1"/>
+<rect x="528" y="253.01" width="52" height="46.99" fill="#C97A0F" rx="4" opacity="0.92"/>
+<text x="554" y="318" font-size="7.5" fill="#8A7A63" text-anchor="middle" letter-spacing="1.2">HARD</text>
+<text x="554" y="122" font-size="11" fill="#F5F2EC" font-weight="700" text-anchor="middle">89</text>
+<line x1="40" y1="340" x2="600" y2="340" stroke="#3A2E1E" stroke-width="1"/>
+<text x="40" y="362" font-size="9" fill="#F5F2EC">C++ 577 · Java 123 · Python3 123 · Pandas 15</text>
+<text x="40" y="390" font-size="8.5" fill="#8A7A63" letter-spacing="0.6">RANK #150,946   ·   ACCEPTANCE 90.7%   ·   STREAK 168d   ·   ACTIVE 172d</text>
+<path d="M40,406 L44,410 L40,414 L36,410 Z" fill="#FFA116"/>
+<text x="52" y="413" font-size="7.5" fill="#8A7A63" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">leetcode.com/u/prathamkashyap</text>
 </svg>

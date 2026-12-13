@@ -321,7 +321,7 @@ The marked "External Platform Statistics" section is automatically updated with:
 - Key metrics
 - A link to the detailed external-stats.md
 
-The four canonical SVG badges are authored once in the README hero. The generator never inserts badges into the marked section. Missing, duplicated or malformed markers abort the update instead of overwriting unrelated content.
+The canonical badge strip (one badge per platform plus the separate repository badge) is authored once in the README hero. The generator never inserts badges into the marked section. Missing, duplicated or malformed markers abort the update instead of overwriting unrelated content.
 
 ## Scheduled Updates
 

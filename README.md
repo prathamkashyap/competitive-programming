@@ -5,9 +5,12 @@
 Solutions, contest templates, theory notes, and the automation that keeps them
 organized - built for practice, interviews and long-term recall.
 
-[![Codeforces rating](docs/generated/badges/codeforces-rating.svg)](https://codeforces.com/profile/prathamkashyap)
 [![LeetCode solved](docs/generated/badges/leetcode-solved.svg)](https://leetcode.com/u/prathamkashyap/)
+[![Codeforces rating](docs/generated/badges/codeforces-rating.svg)](https://codeforces.com/profile/prathamkashyap)
 [![CodeChef rating](docs/generated/badges/codechef-rating.svg)](https://www.codechef.com/users/prathamkashyap)
+[![HackerRank solved](docs/generated/badges/hackerrank-solved.svg)](https://www.hackerrank.com/profile/prathamkashyap)
+[![HackerEarth solved](docs/generated/badges/hackerearth-solved.svg)](https://www.hackerearth.com/@prathamkashyap/)
+[![GeeksforGeeks solved](docs/generated/badges/geeksforgeeks-solved.svg)](https://www.geeksforgeeks.org/profile/prathamkashyap)
 [![Repository solutions](docs/generated/badges/repo-solutions.svg)](docs/generated/stats.md)
 
 [Dashboard](docs/dashboard/index.html) · [Submission Import](docs/SUBMISSION_IMPORT.md) · [Validation Ledger](docs/INCREMENTAL_VALIDATION.md) · [Documentation](docs/)
