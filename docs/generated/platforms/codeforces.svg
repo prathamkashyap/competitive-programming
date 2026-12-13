@@ -1,25 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d">
 <title id="t">Codeforces profile figure</title>
 <desc id="d">Codeforces rating, rank and solved statistics.</desc>
 
-<rect x="0" y="0" width="720" height="350" fill="#0B1623" rx="16"/>
-<path d="M0 350 L720 40 L720 350 Z" fill="#0E1D2C"/>
-<path d="M470 0 L500 0 L300 350 L270 350 Z" fill="#1F8ACB" opacity="0.1"/>
-<path d="M500 0 L516 0 L316 350 L300 350 Z" fill="#E63946" opacity="0.08"/>
-<rect x="0.5" y="0.5" width="719" height="349" fill="none" rx="16" stroke="#22374B" stroke-width="1"/>
+<rect x="0" y="0" width="720" height="420" fill="#0B1623" rx="16"/>
+<path d="M0 420 L720 40 L720 420 Z" fill="#0E1D2C"/>
+<path d="M470 0 L500 0 L300 420 L270 420 Z" fill="#1F8ACB" opacity="0.1"/>
+<path d="M500 0 L516 0 L316 420 L300 420 Z" fill="#E63946" opacity="0.08"/>
+<rect x="0.5" y="0.5" width="719" height="419" fill="none" rx="16" stroke="#22374B" stroke-width="1"/>
 <g transform="translate(40 28) scale(1.08)"><path d="M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3zm9 7.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z" fill="#1F8ACB"/></g>
 <text x="74" y="49" font-size="18" fill="#F5F2EC" font-weight="700">Codeforces</text>
 <text x="40" y="74" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://codeforces.com/profile/prathamkashyap">@prathamkashyap</a></text>
-<text x="40" y="205" font-size="112" fill="#F5F2EC" font-weight="700">815</text>
-<text x="44" y="229" font-size="8.5" fill="#1F8ACB" font-weight="700" letter-spacing="2.4">CURRENT RATING</text>
-<path d="M326 110 L394 110 L394 178 L360 200 L326 178 Z" fill="none" stroke="#808080" stroke-width="1.4" opacity="0.9"/>
-<text x="360" y="162" font-size="11" fill="#808080" text-anchor="middle" letter-spacing="2">NEWBIE</text>
-<text x="360" y="182" font-size="6.8" fill="#7E93A8" text-anchor="middle" letter-spacing="1.2">CURRENT RANK</text>
-<text x="680" y="126" font-size="64" fill="#22374B" font-weight="700" text-anchor="end">815</text>
-<text x="680" y="146" font-size="8" fill="#7E93A8" text-anchor="end" letter-spacing="1.6">MAXIMUM RATING</text>
-<text x="680" y="166" font-size="7.5" fill="#7E93A8" text-anchor="end" letter-spacing="1">MAX RANK NEWBIE</text>
-<line x1="520" y1="220" x2="680" y2="220" stroke="#22374B" stroke-width="1"/>
-<text x="680" y="292" font-size="52" fill="#F5F2EC" font-weight="700" text-anchor="end">477</text>
-<text x="680" y="312" font-size="8" fill="#1F8ACB" text-anchor="end" letter-spacing="1.8">PROBLEMS SOLVED</text>
+<text x="40" y="240" font-size="112" fill="#F5F2EC" font-weight="700">815</text>
+<text x="44" y="264" font-size="8.5" fill="#1F8ACB" font-weight="700" letter-spacing="2.4">CURRENT RATING</text>
+<path d="M360,127 L427.55,166 L427.55,244 L360,283 L292.45,244 L292.45,166 Z" fill="#0E1D2C" stroke="#808080" stroke-width="2"/>
+<path d="M360,139 L417.16,172 L417.16,238 L360,271 L302.84,238 L302.84,172 Z" fill="#808080" opacity="0.14"/>
+<path d="M360,139 L417.16,172 L417.16,238 L360,271 L302.84,238 L302.84,172 Z" fill="none" stroke="#808080" stroke-width="0.8" opacity="0.85"/>
+<path d="M306 232 Q330 266 360 266 Q390 266 414 232" fill="none" stroke="#808080" stroke-width="1.2" opacity="0.75"/>
+<path d="M320,243.4 L322.6,246 L320,248.6 L317.4,246 Z" fill="#808080"/>
+<path d="M340,255.4 L342.6,258 L340,260.6 L337.4,258 Z" fill="#808080"/>
+<path d="M380,255.4 L382.6,258 L380,260.6 L377.4,258 Z" fill="#808080"/>
+<path d="M400,243.4 L402.6,246 L400,248.6 L397.4,246 Z" fill="#808080"/>
+<text x="360" y="193" font-size="15" fill="#808080" font-weight="700" text-anchor="middle" letter-spacing="2">NEWBIE</text>
+<text x="360" y="213" font-size="6.8" fill="#7E93A8" text-anchor="middle" letter-spacing="1.2">CURRENT RANK</text>
+<path d="M360,227.8 L364.2,232 L360,236.2 L355.8,232 Z" fill="#808080"/>
+<text x="680" y="150" font-size="64" fill="#22374B" font-weight="700" text-anchor="end">815</text>
+<text x="680" y="170" font-size="8" fill="#7E93A8" text-anchor="end" letter-spacing="1.6">MAXIMUM RATING</text>
+<text x="680" y="190" font-size="7.5" fill="#7E93A8" text-anchor="end" letter-spacing="1">MAX RANK NEWBIE</text>
+<line x1="520" y1="250" x2="680" y2="250" stroke="#22374B" stroke-width="1"/>
+<text x="680" y="330" font-size="52" fill="#F5F2EC" font-weight="700" text-anchor="end">477</text>
+<text x="680" y="350" font-size="8" fill="#1F8ACB" text-anchor="end" letter-spacing="1.8">PROBLEMS SOLVED</text>
 </svg>

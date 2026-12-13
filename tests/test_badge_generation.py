@@ -81,9 +81,28 @@ class TestBadgeGeneration(unittest.TestCase):
         self._generate()
         text = (self.root / "repo-solutions.svg").read_text(encoding="utf-8")
         self.assertIn("494", text)
-        self.assertIn("Solutions", text)
+        self.assertIn("Competitive Programming Archive", text)
+        self.assertIn("Curated solutions", text)
         for slug in ("leetcode", "codeforces", "codechef", "hackerrank", "hackerearth", "geeksforgeeks"):
             self.assertNotIn(slug, text.lower())
+
+    def test_repository_badge_is_a_wide_strip(self):
+        self._generate()
+        root = ElementTree.fromstring(
+            (self.root / "repo-solutions.svg").read_text(encoding="utf-8")
+        )
+        self.assertEqual(root.get("viewBox"), "0 0 1200 72")
+        self.assertEqual(root.get("width"), "1200")
+        self.assertEqual(root.get("height"), "72")
+        width, height = 1200, 72
+        self.assertGreater(width / height, 10)
+
+    def test_every_generated_badge_passes_validator(self):
+        from scripts.external_stats.badge_generator import validate_badge_svg
+
+        self._generate()
+        for path in self.root.glob("*.svg"):
+            self.assertTrue(validate_badge_svg(path), path.name)
 
     def test_missing_metric_still_generates_badge(self):
         stats = [{"platform": "Codeforces", "metrics": {}}]

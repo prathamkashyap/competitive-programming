@@ -282,8 +282,20 @@ class TestReadmeUpdater(unittest.TestCase):
             "repo-solutions.svg": "docs/generated/stats.md",
         }
         for badge, target in links.items():
+            if badge == "repo-solutions.svg":
+                self.assertRegex(
+                    text,
+                    r'<a href="docs/generated/stats\.md"><img src="[^"]*repo-solutions\.svg"',
+                )
+                continue
             pattern = r"\[!\[[^\]]*\]\([^)]*" + badge.replace(".", "\\.") + r"\)\]\(" + target.replace(".", "\\.") + r"\)"
             self.assertRegex(text, pattern, badge)
+
+    def test_generated_external_statistics_heading_is_h2(self):
+        update_readme_external_stats(sample_results(), self.readme)
+        text = self.readme.read_text(encoding="utf-8")
+        self.assertIn("## External Platform Statistics", text)
+        self.assertNotIn("### External Platform Statistics", text)
 
     def test_repeated_updates_are_idempotent(self):
         update_readme_external_stats(sample_results(), self.readme)
@@ -406,6 +418,30 @@ class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
         self.assertIn("GITHUB_STEP_SUMMARY", text)
         self.assertIn("profile_visuals", text)
         self.assertIn("--validate", text)
+
+    def test_readme_main_sections_use_h2(self):
+        text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("## External Platform Statistics", text)
+        self.assertIn("## Topic & Skill Mastery", text)
+
+    def test_stats_workflow_schedule_is_midnight_ist(self):
+        text = (
+            REPO_ROOT / ".github/workflows/update-external-stats.yml"
+        ).read_text(encoding="utf-8")
+        self.assertIn("cron: '0 0 * * *'", text)
+        self.assertIn("timezone: 'Asia/Kolkata'", text)
+        self.assertIn("workflow_dispatch:", text)
+
+    def test_readme_references_seven_individual_figures(self):
+        text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        for name in (
+            "leetcode", "codeforces", "codechef",
+            "hackerrank", "hackerearth", "geeksforgeeks",
+        ):
+            self.assertEqual(
+                text.count("docs/generated/platforms/%s.svg" % name), 1, name
+            )
+        self.assertEqual(text.count("docs/generated/topic-skill-mastery.svg"), 1)
 
     def test_dashboard_stats_rendering_uses_safe_dom(self):
         text = (REPO_ROOT / "docs/dashboard/app.js").read_text(encoding="utf-8")

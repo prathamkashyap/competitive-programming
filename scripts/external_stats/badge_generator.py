@@ -124,6 +124,65 @@ def generate_svg_badge(
     return svg
 
 
+def generate_repo_strip(total_solutions: int, filename: Optional[Path] = None) -> str:
+    """
+    Generate the wide repository-solutions strip.
+
+    This is a repository-level banner, not a platform badge: it spans the README
+    content width and carries the generated solution count.
+    """
+    value = "{:,}".format(total_solutions) if total_solutions else "n/a"
+    width, height = 1200, 72
+    svg = (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
+        'viewBox="0 0 %d %d" role="img" aria-label="Competitive Programming Archive: %s curated solutions">'
+        "<title>Competitive Programming Archive: %s curated solutions</title>"
+        "<defs>"
+        '<linearGradient id="repo-bg" x1="0" y1="0" x2="1" y2="0">'
+        '<stop offset="0" stop-color="#101012"/>'
+        '<stop offset="0.5" stop-color="#18181B"/>'
+        '<stop offset="1" stop-color="#0D0D0F"/>'
+        "</linearGradient>"
+        '<linearGradient id="repo-gold" x1="0" y1="0" x2="1" y2="0">'
+        '<stop offset="0" stop-color="#8A6F3D"/>'
+        '<stop offset="0.5" stop-color="#F0D9A2"/>'
+        '<stop offset="1" stop-color="#8A6F3D"/>'
+        "</linearGradient>"
+        "</defs>"
+        '<rect x="0.5" y="0.5" width="%d" height="%d" rx="10" fill="url(#repo-bg)" stroke="#303035"/>'
+        '<rect x="24" y="66" width="1152" height="1" fill="url(#repo-gold)" opacity="0.35"/>'
+        '<g transform="translate(36 26)">'
+        '<rect x="0" y="0" width="20" height="20" transform="rotate(45 10 10)" fill="none" '
+        'stroke="#D6B36A" stroke-width="1.2"/>'
+        '<path d="M6 6 L2 10 L6 14" fill="none" stroke="#F0D9A2" stroke-width="1.5" '
+        'stroke-linecap="round" stroke-linejoin="round"/>'
+        '<path d="M14 6 L18 10 L14 14" fill="none" stroke="#F0D9A2" stroke-width="1.5" '
+        'stroke-linecap="round" stroke-linejoin="round"/>'
+        "</g>"
+        '<text x="80" y="31" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="13" font-weight="600" fill="#F5F2EC">Competitive Programming Archive</text>'
+        '<text x="80" y="49" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="8.5" fill="#8A8A90">Solutions · Templates · Notes · Patterns</text>'
+        '<path d="M430 36 q18 -9 36 0 t36 0 t36 0 t36 0" fill="none" stroke="#D6B36A" '
+        'stroke-width="1" opacity="0.45"/>'
+        '<circle cx="628" cy="36" r="2" fill="#D6B36A" opacity="0.8"/>'
+        '<line x1="1010" y1="18" x2="1010" y2="54" stroke="#303035"/>'
+        '<text x="1168" y="43" text-anchor="end" font-family="Georgia, \'Times New Roman\', serif" '
+        'font-size="32" font-weight="700" fill="#F5F2EC">%s</text>'
+        '<text x="1168" y="58" text-anchor="end" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="8.5" fill="#D6B36A">Curated solutions</text>'
+        "</svg>"
+        % (width, height, width, height, _escape(value), _escape(value),
+           width - 1, height - 1, _escape(value))
+    )
+
+    if filename:
+        target = Path(filename)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(svg, encoding="utf-8")
+    return svg
+
+
 def _platform_entry(external_stats: list, name: str) -> Optional[Dict[str, Any]]:
     wanted = name.lower()
     for item in external_stats:
@@ -195,12 +254,7 @@ def generate_all_badges(
             if isinstance(raw, int) and not isinstance(raw, bool):
                 total_solutions = raw
     repo_target = output_dir / "repo-solutions.svg"
-    generate_svg_badge(
-        label="Solutions",
-        value="{:,}".format(total_solutions) if total_solutions else "n/a",
-        color=REPO_ACCENT,
-        filename=repo_target,
-    )
+    generate_repo_strip(total_solutions, repo_target)
     badge_paths["repo"] = str(repo_target)
 
     for badge_path in badge_paths.values():

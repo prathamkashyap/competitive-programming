@@ -14,13 +14,13 @@ same data correctness and quality bar.
 
 | Asset | Size | Design | Metrics |
 | :--- | :--- | :--- | :--- |
-| [`platforms/leetcode.svg`](generated/platforms/leetcode.svg) | 640×430 | Warm ink editorial with a difficulty skyline and language ticker | Solved, Easy/Medium/Hard, rank, acceptance, streak, active days, languages, badges, active badge |
-| [`platforms/codeforces.svg`](generated/platforms/codeforces.svg) | 720×350 | Wide scoreboard banner with rank emblem and ghost maximum | Current/max rating, current/max rank, solved |
-| [`platforms/codechef.svg`](generated/platforms/codechef.svg) | 600×470 | Warm vertical menu card with a separate DSA diamond | Overall rating/max/stars/league, global rank, solved, DSA rating and rank, badges |
-| [`platforms/hackerrank.svg`](generated/platforms/hackerrank.svg) | 680×410 | Green signal board with hexagon geometry | Challenges solved, stars, five skill tracks with stars/solved/ranks |
-| [`platforms/hackerearth.svg`](generated/platforms/hackerearth.svg) | 640×430 | Indigo orbital map around a points planet | Points, solved, submissions, badge count, badge list |
-| [`platforms/geeksforgeeks.svg`](generated/platforms/geeksforgeeks.svg) | 700×410 | Light editorial scorecard | Coding score, solved, difficulty distribution, streaks, POTD, monthly and annual activity |
-| [`topic-skill-mastery.svg`](generated/topic-skill-mastery.svg) | 1120×660 | Ranked proportional ledger grouped by tier | Every LeetCode topic name, count and tier |
+| [`platforms/leetcode.svg`](generated/platforms/leetcode.svg) | 720×420 | Warm ink editorial: oversized solved count, difficulty skyline, language ticker, badge seal | Solved, Easy/Medium/Hard, rank, acceptance, streak, active days, languages, badges, active badge |
+| [`platforms/codeforces.svg`](generated/platforms/codeforces.svg) | 720×420 | Wide scoreboard banner with a central rank crest in the official rank color and a ghost maximum rating | Current/max rating, current/max rank, solved |
+| [`platforms/codechef.svg`](generated/platforms/codechef.svg) | 720×420 | Warm charcoal menu card: overall rating zone and a separate titled amber DSA square | Overall rating/max/stars/league, global rank, solved, DSA rating and rank, badges |
+| [`platforms/hackerrank.svg`](generated/platforms/hackerrank.svg) | 720×420 | Green signal board with five golden earned-skill badges | Challenges solved, total stars, five skill badges with stars, solved and rank |
+| [`platforms/hackerearth.svg`](generated/platforms/hackerearth.svg) | 720×420 | Indigo achievement vault: points hero, featured Master milestone, prioritized achievements | Points, solved, submissions, badge count, top achievements |
+| [`platforms/geeksforgeeks.svg`](generated/platforms/geeksforgeeks.svg) | 720×420 | Light editorial scorecard | Coding score, solved, difficulty distribution, streaks, POTD, monthly and annual activity |
+| [`topic-skill-mastery.svg`](generated/topic-skill-mastery.svg) | 1120×660 | Tiered proportional ledger with ranked feature panels | Every LeetCode topic name, count and tier |
 
 The figures contain no status pills, no live/snapshot labels, no printed profile
 URLs, no repository identity line and no repeated disclaimers. Handles are
@@ -45,6 +45,17 @@ The six figures and the six platform badges use the brand paths in
 No third-party icon pack is used without documented origin and license.
 
 ---
+
+## Achievement artwork and prioritization
+
+- **Platform logos:** [Simple Icons](https://simpleicons.org) paths and official brand hex values (CC0 icon paths; trademarks belong to each platform). Dark brand colors are lightened for contrast where needed.
+- **HackerRank skill icons:** flattened from HackerRank skill-track icon SVGs supplied by the repository owner, stored in `hackerrank_skill_icons.py` with no shared CSS classes. They are HackerRank artwork used only to identify the owner's earned badges.
+- **HackerRank earned badges:** the curved-hexagon shell follows the recreated badge artwork supplied by the repository owner, with star counts and labels drawn from the verified `skill_badges` data. They are not official downloaded badge images (no official image URLs are exposed by the public badges endpoint).
+- **HackerEarth achievements:** original vector medal representations. Raster badge artwork in the reference directory could not be visually inspected, so no claim is made that a rendered badge reproduces an official image.
+- **CodeChef diamond:** the owner-supplied vector diamond is embedded in the DSA feature. Other CodeChef badge files are raster and cannot be embedded in a self-contained SVG; the league asset supplied depicts a five-star league while the profile reports one star, so it is not used.
+- **LeetCode badge artwork:** the supplied files are raster GIF/PNG images and cannot be embedded in a self-contained SVG without violating the no-raster rule. The figure keeps its vector badge seal driven by the badge name and count.
+- **HackerEarth ranking:** star tracks keep the highest earned level per family, milestones keep the highest from the platform's listing order, and the strongest six are shown. No remainder marker or truncated label is used.
+- **Codeforces rank crest:** rank name and official rank color come from the provider data (`newbie` gray, `pupil` green, and so on). No contest history or achieved titles are invented.
 
 ## Topic & Skill Mastery
 

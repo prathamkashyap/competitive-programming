@@ -329,7 +329,7 @@ The canonical badge strip (one badge per platform plus the separate repository b
 
 **File**: `.github/workflows/update-external-stats.yml`
 
-**Schedule**: Daily at 00:00 UTC
+**Schedule**: Daily at 00:00 Asia/Kolkata (midnight IST); GitHub may delay scheduled runs during high load
 
 **Manual Trigger**: Available via `workflow_dispatch`
 

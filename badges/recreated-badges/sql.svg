@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300"
+     role="img" aria-labelledby="title desc">
+  <title id="title">HackerRank SQL, 5 stars</title>
+  <desc id="desc">A golden curved hexagonal skill badge using the supplied sql vector artwork.</desc>
+  
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFE45C"/>
+        <stop offset=".48" stop-color="#FFD43B"/>
+        <stop offset="1" stop-color="#F5C52D"/>
+      </linearGradient>
+      <linearGradient id="innerGlow" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#FFF3A0" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#FFF3A0" stop-opacity="0"/>
+      </linearGradient>
+    </defs>
+    
+  
+    <path d="M150 9
+      C160 9 169 13 179 19
+      L267 71
+      C282 80 291 95 291 112
+      L291 188
+      C291 205 282 220 267 229
+      L179 281
+      C161 292 139 292 121 281
+      L33 229
+      C18 220 9 205 9 188
+      L9 112
+      C9 95 18 80 33 71
+      L121 19
+      C131 13 140 9 150 9 Z"
+      fill="url(#gold)" stroke="#B9850A" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M150 16
+      C158 16 166 20 175 25
+      L261 76
+      C273 83 284 97 284 112
+      L284 188
+      C284 202 276 215 261 223
+      L175 275
+      C159 284 141 284 125 275
+      L39 223
+      C24 215 16 202 16 188
+      L16 112
+      C16 97 27 83 39 76
+      L125 25
+      C134 20 142 16 150 16 Z"
+      fill="none" stroke="#FFF2A6" stroke-width="2" stroke-opacity=".82"/>
+    <path d="M34 75 L125 22 M266 75 L175 22"
+      fill="none" stroke="#FFF8C9" stroke-opacity=".26" stroke-width="1.2"/>
+    
+  <path d="M31 76 Q150 5 269 76 L269 106 Q150 55 31 106 Z" fill="url(#innerGlow)" opacity=".55"/>
+  <svg x="103" y="50" width="94" height="94" viewBox="0 0 98.3 98.8" preserveAspectRatio="xMidYMid meet" aria-hidden="true"><ns0:style xmlns:ns0="http://www.w3.org/2000/svg" type="text/css">
+	.st0{fill:none;stroke:#263344;stroke-width:8;stroke-miterlimit:10;}
+	.st1{fill:none;stroke:#263344;stroke-width:8;stroke-linecap:round;stroke-miterlimit:10;}
+</ns0:style>
+
+<ns0:g xmlns:ns0="http://www.w3.org/2000/svg">
+	<ns0:ellipse class="st0" cx="48.5" cy="22.8" rx="43.3" ry="15" />
+	<ns0:path class="st1" d="M6.3,44.7c0,0,35.9,21.1,86.5,0" />
+	<ns0:path class="st1" d="M6.3,60.7c0,0,35.9,21.1,86.5,0" />
+	<ns0:path class="st1" d="M6.3,78.9c0,0,35.9,21.1,86.5,0" />
+</ns0:g>
+</svg>
+  <text x="150" y="202" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700"
+        fill="#263344" letter-spacing="-.35">Sql</text>
+  <polygon points="107,235.4 109.557,241.481 116.13,242.033 111.137,246.344 112.643,252.767 107,249.35 101.357,252.767 102.863,246.344 97.87,242.033 104.443,241.481" fill="#263344"/>
+<polygon points="128.5,235.4 131.057,241.481 137.63,242.033 132.637,246.344 134.143,252.767 128.5,249.35 122.857,252.767 124.363,246.344 119.37,242.033 125.943,241.481" fill="#263344"/>
+<polygon points="150,235.4 152.557,241.481 159.13,242.033 154.137,246.344 155.643,252.767 150,249.35 144.357,252.767 145.863,246.344 140.87,242.033 147.443,241.481" fill="#263344"/>
+<polygon points="171.5,235.4 174.057,241.481 180.63,242.033 175.637,246.344 177.143,252.767 171.5,249.35 165.857,252.767 167.363,246.344 162.37,242.033 168.943,241.481" fill="#263344"/>
+<polygon points="193,235.4 195.557,241.481 202.13,242.033 197.137,246.344 198.643,252.767 193,249.35 187.357,252.767 188.863,246.344 183.87,242.033 190.443,241.481" fill="#263344"/>
+  <path d="M104 263 Q150 270 196 263" fill="none" stroke="#B9850A" stroke-opacity=".35" stroke-width="1.1"/>
+</svg>

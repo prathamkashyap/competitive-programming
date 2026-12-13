@@ -500,7 +500,7 @@ def _external_stats_block(results: List[PlatformStats]) -> str:
     """Build the generated README section (no badge images)."""
     lines = [
         EXTERNAL_STATS_START,
-        "### External Platform Statistics",
+        "## External Platform Statistics",
         "",
         "| Platform | Profile | Status | Source | Last retrieved | Key metrics |",
         "| :--- | :--- | :---: | :---: | :--- | :--- |",
@@ -554,7 +554,7 @@ def _replace_external_stats_section(content: str, block: str) -> str:
 
     if start_count == 0 and end_count == 0:
         legacy = re.compile(
-            r"### External Platform Statistics\n.*?(?=\n## Automation)",
+            r"#{2,3} External Platform Statistics\n.*?(?=\n## Automation)",
             re.DOTALL,
         )
         if legacy.search(content):
