@@ -264,21 +264,7 @@ If live retrieval fails (UNAVAILABLE or FAILED status):
 
 ### Principle
 
-**Never merge snapshot data into live records.** Live and snapshot data are kept strictly separate to maintain transparency about data freshness and source.
-
-### Freshness Classification
-
-Freshness is derived from each platform's own retrieval timestamp, never from the workflow execution time:
-
-| State | Meaning |
-| :--- | :--- |
-| `fresh` | Live data retrieved within 48 hours. |
-| `aging` | Live data older than 48 hours but within 96 hours. |
-| `stale` | Live data older than 96 hours, a missing timestamp, or a timestamp in the future. |
-| `snapshot` | Non-live source; shown with its last verified time regardless of age. |
-| `unavailable` | No usable metrics, or status `failed`/`unavailable`/`unconfigured`. |
-
-The thresholds are defined in `scripts/external_stats/freshness.py` and mirrored by the dashboard.
+**Never merge snapshot data into live records.** Live and snapshot data are kept strictly separate to maintain transparency about data recency and source.
 
 ## Rate Limiting
 
@@ -323,7 +309,7 @@ Machine-readable JSON with all platform statistics:
 
 Human-readable Markdown with:
 - A generated-at line describing the report time (not a platform retrieval time)
-- Platform summary table with status, source, freshness and last-verified time
+- Platform summary table with status, source and last-retrieved time
 - Detailed platform profiles
 - Methodology notes
 
@@ -331,7 +317,7 @@ Human-readable Markdown with:
 
 The marked "External Platform Statistics" section is automatically updated with:
 - A compact summary for each platform
-- Retrieval status, live/snapshot source type, freshness and last-verified time
+- Retrieval status, live/snapshot source type and last-retrieved time
 - Key metrics
 - A link to the detailed external-stats.md
 
@@ -351,7 +337,7 @@ The four canonical SVG badges are authored once in the README hero. The generato
 - Runs `scripts/external_stats.py`
 - Continues after individual platform failures (partial success acceptable)
 - Fails when no platform produced usable data or generated output validation fails
-- Writes a per-platform status/freshness table to the Actions job summary
+- Writes a per-platform status and last-retrieved table to the Actions job summary
 - Auto-commits generated files and pushes them with `GITHUB_TOKEN`
   (`permissions: contents: write`)
 - Commit message: `Update external platform statistics`
@@ -395,7 +381,6 @@ Every metric includes:
 - Retrieval method
 - Per-platform retrieval or snapshot timestamp
 - Status (success, partial, unavailable, failed)
-- Freshness derived from that timestamp
 
 ## Troubleshooting
 

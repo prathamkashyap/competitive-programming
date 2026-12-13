@@ -112,25 +112,6 @@ _PLATFORMS: Dict[str, PlatformCapability] = {
             "export must be verified against a permitted mechanism first."
         ),
     ),
-    "atcoder": PlatformCapability(
-        platform="atcoder",
-        status=CapabilityStatus.POLICY_REVIEW_REQUIRED,
-        notes=(
-            "Requires policy and account-setting review, including AtCoder's "
-            "submitted-code licensing policy and AI-training preferences."
-        ),
-        prerequisites=("AtCoder account privacy and submission-code settings review",),
-    ),
-    "cses": PlatformCapability(
-        platform="cses",
-        status=CapabilityStatus.CONFIGURATION_REQUIRED,
-        notes=(
-            "Requires account-specific configuration and access assessment. "
-            "Only the generic problemset URL is known; no account identifier "
-            "is assumed."
-        ),
-        prerequisites=("CSES account configuration review",),
-    ),
 }
 
 PLATFORM_ORDER: Tuple[str, ...] = (
@@ -140,8 +121,6 @@ PLATFORM_ORDER: Tuple[str, ...] = (
     "hackerrank",
     "hackerearth",
     "geeksforgeeks",
-    "atcoder",
-    "cses",
 )
 
 

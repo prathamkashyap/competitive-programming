@@ -23,8 +23,6 @@ PLATFORM_DIRS = {
     'codeforces',
     'leetcode',
     'codechef',
-    'cses',
-    'atcoder',
     'hackerearth',
     'hackerrank',
     'geeksforgeeks',

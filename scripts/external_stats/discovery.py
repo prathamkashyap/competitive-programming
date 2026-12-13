@@ -34,13 +34,6 @@ PLATFORM_PATTERNS = {
         r"https?://www\.geeksforgeeks\.org/profile/([a-zA-Z0-9_\-\.]+)",
         r"https?://www\.geeksforgeeks\.org/profile/([a-zA-Z0-9_\-\.]+)/?",
     ],
-    "atcoder": [
-        r"https?://atcoder\.jp/users/([a-zA-Z0-9_\-\.]+)",
-        r"https?://atcoder\.jp/users/([a-zA-Z0-9_\-\.]+)/?",
-    ],
-    "cses": [
-        r"https?://cses\.fi/problemset/",  # CSES doesn't have user profiles in the same way
-    ],
 }
 
 
@@ -78,8 +71,6 @@ def discover_profiles(repo_root: Path) -> Dict[str, Tuple[str, str]]:
         repo_root / "hackerearth" / "README.md",
         repo_root / "hackerrank" / "README.md",
         repo_root / "geeksforgeeks" / "README.md",
-        repo_root / "atcoder" / "README.md",
-        repo_root / "cses" / "README.md",
     ]
 
     for file_path in files_to_search:
@@ -94,11 +85,7 @@ def discover_profiles(repo_root: Path) -> Dict[str, Tuple[str, str]]:
 
         for url in urls:
             # Try to match against each platform
-            for platform, patterns in PLATFORM_PATTERNS.items():
-                if platform == "cses":
-                    # CSES doesn't have user profiles
-                    continue
-
+            for platform in PLATFORM_PATTERNS:
                 username = extract_username_from_url(url, platform)
                 if username:
                     profiles[platform] = (username, url)

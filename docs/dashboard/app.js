@@ -29,33 +29,6 @@ async function loadData() {
     }
 }
 
-const FRESH_HOURS = 48;
-const AGING_HOURS = 96;
-
-function parseTimestamp(value) {
-    if (!value) return null;
-    const parsed = new Date(value);
-    return Number.isNaN(parsed.getTime()) ? null : parsed;
-}
-
-function classifyFreshness(item, now = new Date()) {
-    const status = String(item.status || '').toLowerCase();
-    const metrics = item.metrics || {};
-    if (Object.keys(metrics).length === 0 || ['failed', 'unavailable', 'unconfigured'].includes(status)) {
-        return 'unavailable';
-    }
-    if ((item.source_type || 'live') !== 'live') {
-        return 'snapshot';
-    }
-    const retrieved = parseTimestamp(item.retrieved_at);
-    if (!retrieved) return 'stale';
-    const ageHours = (now.getTime() - retrieved.getTime()) / 3600000;
-    if (ageHours < 0) return 'stale';
-    if (ageHours <= FRESH_HOURS) return 'fresh';
-    if (ageHours <= AGING_HOURS) return 'aging';
-    return 'stale';
-}
-
 function metricLines(stat) {
     const metrics = stat.metrics || {};
     const platform = (stat.platform || '').toLowerCase();
@@ -123,8 +96,6 @@ function renderStats() {
             (stat.source_type || 'live') === 'live' ? 'Live retrieval' : 'Snapshot'
         );
         sourceBadge.title = 'Data source type';
-        const freshness = classifyFreshness(stat);
-        appendText(badges, 'span', 'freshness-badge freshness-' + freshness, freshness);
         card.appendChild(badges);
 
         appendText(card, 'div', 'stat-detail', `Status: ${stat.status || 'unknown'}`);

@@ -55,7 +55,6 @@ jobs:
           import json
           import os
           from pathlib import Path
-          from scripts.external_stats.freshness import classify_freshness
 
           path = Path("docs/generated/external-stats.json")
           lines = ["### External Statistics", ""]
@@ -69,23 +68,16 @@ jobs:
                   lines.append("external-stats.json is not valid JSON.")
               if data:
                   lines.extend([
-                      "| Platform | Status | Source | Freshness | Last verified |",
-                      "| :--- | :--- | :--- | :--- | :--- |",
+                      "| Platform | Status | Source | Last retrieved |",
+                      "| :--- | :--- | :--- | :--- |",
                   ])
                   for item in data:
-                      freshness = classify_freshness(
-                          item.get("retrieved_at"),
-                          item.get("source_type", "live"),
-                          item.get("status"),
-                          bool(item.get("metrics")),
-                      )
                       lines.append(
-                          "| %s | %s | %s | %s | %s |"
+                          "| %s | %s | %s | %s |"
                           % (
                               item.get("platform", "unknown"),
                               item.get("status", "unknown"),
                               item.get("source_type", "unknown"),
-                              freshness,
                               item.get("retrieved_at") or "unknown",
                           )
                       )

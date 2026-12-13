@@ -30,8 +30,6 @@ not treated as evidence of source-export capability.
 | HackerRank | `blocked pending verification` | Personal practice-source export/API must be verified first. |
 | HackerEarth | `blocked pending verification` | Permitted source export/API must be verified first. |
 | GeeksforGeeks | `blocked pending verification` | Permitted source export/API must be verified first. |
-| AtCoder | `blocked pending policy review` | Requires policy and account-setting review, including AtCoder's submitted-code licensing policy and AI-training preferences. |
-| CSES | `blocked pending configuration` | Requires account-specific configuration and access assessment. Only the generic problemset URL is known; no account identifier is assumed. |
 
 Unregistered platforms report `not implemented`.
 

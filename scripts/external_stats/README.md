@@ -52,8 +52,6 @@ If you update a profile URL in a README, the system will automatically discover 
 | LeetCode | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
 | HackerEarth | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
 | GeeksforGeeks | ⊘ Unavailable | Public Profile | Rendered Profile | Could not extract statistics from rendered page |
-| AtCoder | - | - | - | No profile URL in repository |
-| CSES | ⊘ Unavailable | None | None | No user profiles with public statistics |
 
 ## Status Meanings
 
@@ -108,9 +106,7 @@ scripts/
     ├── codechef.py            # CodeChef provider (public profile scrape)
     ├── hackerearth.py         # HackerEarth provider (public profile scrape)
     ├── hackerrank.py          # HackerRank provider (public profile scrape)
-    ├── geeksforgeeks.py       # GeeksforGeeks provider (public profile scrape)
-    ├── atcoder.py             # AtCoder provider (public profile scrape)
-    └── cses.py                # CSES provider (unavailable)
+    └── geeksforgeeks.py       # GeeksforGeeks provider (public profile scrape)
 ```
 
 ## Adding a New Platform
