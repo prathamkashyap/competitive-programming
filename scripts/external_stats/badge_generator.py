@@ -135,12 +135,12 @@ def generate_repo_strip(total_solutions: int, filename: Optional[Path] = None) -
     width, height = 1200, 72
     svg = (
         '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
-        'viewBox="0 0 %d %d" role="img" aria-label="Repository solutions: %s">'
-        "<title>Repository solutions: %s</title>"
+        'viewBox="0 0 %d %d" role="img" aria-label="Competitive Programming Archive: %s curated solutions">'
+        "<title>Competitive Programming Archive: %s curated solutions</title>"
         "<defs>"
         '<linearGradient id="repo-bg" x1="0" y1="0" x2="1" y2="0">'
-        '<stop offset="0" stop-color="#111113"/>'
-        '<stop offset="0.5" stop-color="#17171A"/>'
+        '<stop offset="0" stop-color="#101012"/>'
+        '<stop offset="0.5" stop-color="#18181B"/>'
         '<stop offset="1" stop-color="#0D0D0F"/>'
         "</linearGradient>"
         '<linearGradient id="repo-gold" x1="0" y1="0" x2="1" y2="0">'
@@ -149,25 +149,28 @@ def generate_repo_strip(total_solutions: int, filename: Optional[Path] = None) -
         '<stop offset="1" stop-color="#8A6F3D"/>'
         "</linearGradient>"
         "</defs>"
-        '<rect x="0.5" y="0.5" width="%d" height="%d" rx="10" fill="url(#repo-bg)" '
-        'stroke="#303035"/>'
-        '<path d="M36 22 L27 36 L36 50" fill="none" stroke="#D6B36A" stroke-width="2" '
-        'stroke-linecap="round" stroke-linejoin="round"/>'
-        '<path d="M52 22 L61 36 L52 50" fill="none" stroke="#D6B36A" stroke-width="2" '
-        'stroke-linecap="round" stroke-linejoin="round"/>'
-        '<circle cx="44" cy="36" r="2.2" fill="#F0D9A2"/>'
-        '<text x="80" y="31" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
-        'font-size="12" font-weight="700" letter-spacing="2.6" fill="#F5F2EC">'
-        "COMPETITIVE PROGRAMMING ARCHIVE</text>"
-        '<text x="80" y="49" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
-        'font-size="8.5" letter-spacing="1.4" fill="#8A8A90">'
-        "SOLUTIONS · TEMPLATES · NOTES · PATTERNS</text>"
-        '<line x1="1010" y1="18" x2="1010" y2="54" stroke="#303035"/>'
-        '<text x="1168" y="44" text-anchor="end" font-family="Georgia, \'Times New Roman\', serif" '
-        'font-size="34" font-weight="700" fill="#F5F2EC">%s</text>'
-        '<text x="1168" y="59" text-anchor="end" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
-        'font-size="7.5" letter-spacing="1.6" fill="#D6B36A">CURATED SOLUTIONS</text>'
+        '<rect x="0.5" y="0.5" width="%d" height="%d" rx="10" fill="url(#repo-bg)" stroke="#303035"/>'
         '<rect x="24" y="66" width="1152" height="1" fill="url(#repo-gold)" opacity="0.35"/>'
+        '<g transform="translate(36 26)">'
+        '<rect x="0" y="0" width="20" height="20" transform="rotate(45 10 10)" fill="none" '
+        'stroke="#D6B36A" stroke-width="1.2"/>'
+        '<path d="M6 6 L2 10 L6 14" fill="none" stroke="#F0D9A2" stroke-width="1.5" '
+        'stroke-linecap="round" stroke-linejoin="round"/>'
+        '<path d="M14 6 L18 10 L14 14" fill="none" stroke="#F0D9A2" stroke-width="1.5" '
+        'stroke-linecap="round" stroke-linejoin="round"/>'
+        "</g>"
+        '<text x="80" y="31" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="13" font-weight="600" fill="#F5F2EC">Competitive Programming Archive</text>'
+        '<text x="80" y="49" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="8.5" fill="#8A8A90">Solutions · Templates · Notes · Patterns</text>'
+        '<path d="M430 36 q18 -9 36 0 t36 0 t36 0 t36 0" fill="none" stroke="#D6B36A" '
+        'stroke-width="1" opacity="0.45"/>'
+        '<circle cx="628" cy="36" r="2" fill="#D6B36A" opacity="0.8"/>'
+        '<line x1="1010" y1="18" x2="1010" y2="54" stroke="#303035"/>'
+        '<text x="1168" y="43" text-anchor="end" font-family="Georgia, \'Times New Roman\', serif" '
+        'font-size="32" font-weight="700" fill="#F5F2EC">%s</text>'
+        '<text x="1168" y="58" text-anchor="end" font-family="ui-sans-serif, \'Segoe UI\', Arial, sans-serif" '
+        'font-size="8.5" fill="#D6B36A">Curated solutions</text>'
         "</svg>"
         % (width, height, width, height, _escape(value), _escape(value),
            width - 1, height - 1, _escape(value))

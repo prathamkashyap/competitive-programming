@@ -22,12 +22,14 @@
 <rect x="40" y="302" width="138" height="20" fill="none" rx="10" stroke="#D99A4E" stroke-width="1"/>
 <text x="109" y="316" font-size="7.2" fill="#D99A4E" text-anchor="middle" letter-spacing="0.8">ROOKIE LEAGUE</text>
 <line x1="350" y1="140" x2="350" y2="300" stroke="#2E2316" stroke-width="1" opacity="0.7"/>
-<path d="M522,106 L603.41,153 L603.41,247 L522,294 L440.59,247 L440.59,153 Z" fill="#181310" stroke="#B5493A" stroke-width="1.2"/>
-<path d="M522,120 L591.28,160 L591.28,240 L522,280 L452.72,240 L452.72,160 Z" fill="none" stroke="#5A3A22" stroke-width="1"/>
-<text x="522" y="164" font-size="7.2" fill="#D99A4E" text-anchor="middle" letter-spacing="1.4">DSA MONDAY</text>
-<text x="522" y="206" font-size="40" fill="#F6EFE2" font-weight="700" text-anchor="middle">1,067</text>
-<text x="522" y="230" font-size="7.2" fill="#8E7E6A" text-anchor="middle" letter-spacing="1.2">DSA RATING</text>
-<text x="522" y="254" font-size="11" fill="#B5493A" text-anchor="middle">#2,341</text>
+<rect x="424" y="112" width="200" height="180" fill="#241A0E" rx="14" stroke="#E8B04B" stroke-width="1.3"/>
+<rect x="433" y="121" width="182" height="162" fill="none" rx="9" stroke="#6B4E1F" stroke-width="1"/>
+<text x="524" y="142" font-size="8.2" fill="#E8B04B" font-weight="700" text-anchor="middle" letter-spacing="2">DSA MONDAY</text>
+<line x1="450" y1="154" x2="598" y2="154" stroke="#6B4E1F" stroke-width="1" opacity="0.8"/>
+<path d="M524,166 L532,176 L524,186 L516,176 Z" fill="none" stroke="#E8B04B" stroke-width="1.1"/>
+<text x="524" y="218" font-size="42" fill="#F6EFE2" font-weight="700" text-anchor="middle">1,067</text>
+<text x="524" y="240" font-size="7.4" fill="#8E7E6A" text-anchor="middle" letter-spacing="1.2">DSA RATING</text>
+<text x="524" y="266" font-size="11.5" fill="#E8B04B" font-weight="700" text-anchor="middle">#2,341</text>
 <line x1="40" y1="340" x2="680" y2="340" stroke="#3A2A18" stroke-width="1"/>
 <text x="40" y="362" font-size="7.2" fill="#8E7E6A" letter-spacing="1.4">GLOBAL RANK</text>
 <text x="40" y="384" font-size="17" fill="#F6EFE2">#17,165</text>

@@ -432,6 +432,17 @@ class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
         self.assertIn("timezone: 'Asia/Kolkata'", text)
         self.assertIn("workflow_dispatch:", text)
 
+    def test_readme_references_seven_individual_figures(self):
+        text = (REPO_ROOT / "README.md").read_text(encoding="utf-8")
+        for name in (
+            "leetcode", "codeforces", "codechef",
+            "hackerrank", "hackerearth", "geeksforgeeks",
+        ):
+            self.assertEqual(
+                text.count("docs/generated/platforms/%s.svg" % name), 1, name
+            )
+        self.assertEqual(text.count("docs/generated/topic-skill-mastery.svg"), 1)
+
     def test_dashboard_stats_rendering_uses_safe_dom(self):
         text = (REPO_ROOT / "docs/dashboard/app.js").read_text(encoding="utf-8")
         self.assertNotIn("classifyFreshness", text)

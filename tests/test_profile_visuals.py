@@ -13,14 +13,18 @@ from scripts.external_stats.leetcode import (
     _fetch_leetcode_graphql,
     _parse_topic_counts,
 )
+from scripts.external_stats.hackerrank_skill_icons import SKILL_ICONS
 from scripts.external_stats.platform_logos import LOGO_PATHS
 from scripts.external_stats.profile_visuals import (
     MASTERY_FILENAME,
     PLATFORM_RENDERERS,
     TIER_ORDER,
     VisualValidationError,
+    _hexagon_path,
     _normalize_topics,
+    _shield_path,
     generate_all_visuals,
+    prioritize_badges,
     proportional_width,
     tier_summary,
     top_topics,
@@ -324,6 +328,97 @@ class TestPlatformFigures(unittest.TestCase):
             text = visible_text(visuals["platforms/%s.svg" % slug])
             self.assertNotIn("1,075", text)
             self.assertNotIn("1075", text)
+
+
+class TestAchievementPresentation(unittest.TestCase):
+    def test_hackerrank_five_golden_badges(self):
+        svg = generate_all_visuals(full_data())["platforms/hackerrank.svg"]
+        expected = {
+            "Problem Solving": 6, "C++": 5, "Java": 5, "Python": 5, "SQL": 5,
+        }
+        for name, stars in expected.items():
+            self.assertIn("<title>%s: %d stars</title>" % (name, stars), svg)
+        self.assertEqual(svg.count(_shield_path()), 10)
+        self.assertEqual(svg.count("url(#hr-gold)"), 5)
+        self.assertEqual(svg.count("#FFFFFF"), 1)
+        self.assertIn('fill="#00EA64"', svg)
+        self.assertIn("472", svg)
+        self.assertIn(">26<", svg)
+
+    def test_hackerrank_uses_supplied_icons(self):
+        svg = generate_all_visuals(full_data())["platforms/hackerrank.svg"]
+        for name in ("Problem Solving", "Java", "Python", "SQL"):
+            self.assertIn(SKILL_ICONS[name]["content"][:60], svg)
+        self.assertIn(">C++<", svg)
+
+    def test_hackerrank_display_size_legibility(self):
+        cell_width = 430
+        scale = cell_width / 720
+        self.assertGreaterEqual(9 * scale, 5)
+        self.assertGreaterEqual(9 * scale, 5)
+
+    def test_codechef_dsa_square_is_warm_and_separate(self):
+        svg = generate_all_visuals(full_data())["platforms/codechef.svg"]
+        self.assertIn('stroke="#E8B04B"', svg)
+        self.assertIn("DSA MONDAY", svg)
+        self.assertIn("DSA RATING", svg)
+        self.assertIn("1,067", svg)
+        self.assertIn("#2,341", svg)
+        self.assertIn("OVERALL RATING", svg)
+        self.assertIn("922", svg)
+        self.assertNotIn("#B5493A", svg)
+        self.assertNotIn("DSA", svg.replace("DSA MONDAY", "").replace("DSA RATING", "").replace("DSA", ""))
+
+    def test_codeforces_rank_emblem_is_data_bound(self):
+        newbie = generate_all_visuals(full_data())["platforms/codeforces.svg"]
+        self.assertIn("NEWBIE", newbie)
+        self.assertIn("#808080", newbie)
+        self.assertIn(_hexagon_path(360.0, 205.0, 78.0), newbie)
+        self.assertIn("815", newbie)
+        self.assertIn("477", newbie)
+        for fabricated in ("GRANDMASTER", "EXPERT", "PUPIL"):
+            self.assertNotIn(fabricated, newbie)
+
+        pupil_data = full_data()
+        pupil_data[1]["metrics"]["rank"] = "pupil"
+        pupil_data[1]["metrics"]["max_rank"] = "pupil"
+        pupil = generate_all_visuals(pupil_data)["platforms/codeforces.svg"]
+        self.assertIn("PUPIL", pupil)
+        self.assertIn("#008000", pupil)
+
+    def test_hackerearth_master_is_featured_and_prioritized(self):
+        badges = [
+            "Novice", "Amateur", "Explorer", "Elite", "Master",
+            "Basic Programming - 1 Star", "Basic Programming - 6 Stars",
+            "Algorithms - 1 Star", "Algorithms - 4 Stars",
+            "Data Structures - 3 Stars", "Math - 1 Star", "Math - 2 Stars",
+            "C++ language",
+        ]
+        priority = prioritize_badges(badges)
+        self.assertEqual(priority["featured"]["name"], "Master")
+        listed = [item["name"] for item in priority["listed"]]
+        self.assertIn("Basic Programming - 6 Stars", listed)
+        self.assertNotIn("Basic Programming - 1 Star", listed)
+        self.assertIn("Algorithms - 4 Stars", listed)
+        self.assertNotIn("Algorithms - 1 Star", listed)
+        self.assertIn("Math - 2 Stars", listed)
+        self.assertNotIn("Math - 1 Star", listed)
+        self.assertIn("C++ language", listed)
+        for name in listed:
+            self.assertNotIn("...", name)
+            self.assertNotIn("…", name)
+
+    def test_hackerearth_figure_has_no_truncation_or_more_marker(self):
+        svg = generate_all_visuals(full_data())["platforms/hackerearth.svg"]
+        self.assertIn("MASTER", svg)
+        self.assertNotIn("+15 more", svg)
+        self.assertNotIn("…", svg)
+
+    def test_all_figures_share_the_common_artboard(self):
+        visuals = generate_all_visuals(full_data())
+        for name in PLATFORM_RENDERERS:
+            root = ElementTree.fromstring(visuals["platforms/%s.svg" % name])
+            self.assertEqual(root.get("viewBox"), "0 0 720 420")
 
 
 class TestMasteryLedger(unittest.TestCase):

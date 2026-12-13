@@ -81,7 +81,8 @@ class TestBadgeGeneration(unittest.TestCase):
         self._generate()
         text = (self.root / "repo-solutions.svg").read_text(encoding="utf-8")
         self.assertIn("494", text)
-        self.assertIn("CURATED SOLUTIONS", text)
+        self.assertIn("Competitive Programming Archive", text)
+        self.assertIn("Curated solutions", text)
         for slug in ("leetcode", "codeforces", "codechef", "hackerrank", "hackerearth", "geeksforgeeks"):
             self.assertNotIn(slug, text.lower())
 
