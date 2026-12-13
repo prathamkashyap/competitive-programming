@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="he-title he-desc">
+<title id="he-title">HackerEarth profile figure</title>
+<desc id="he-desc">HackerEarth points, solved, submissions and badges.</desc>
+<defs>
+  <radialGradient id="he-glow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#D6B36A" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#D6B36A" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="he-cool" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#8E7CC3" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#8E7CC3" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="he-metal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F0D9A2"/>
+    <stop offset="0.45" stop-color="#D6B36A"/>
+    <stop offset="1" stop-color="#8A6F3D"/>
+  </linearGradient>
+  <linearGradient id="he-panel" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#19191C"/>
+    <stop offset="1" stop-color="#0C0C0E"/>
+  </linearGradient>
+  <pattern id="he-grain" width="18" height="18" patternUnits="userSpaceOnUse">
+    <circle cx="1" cy="1" r="0.7" fill="#303035" opacity="0.5"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="720" height="440" fill="#080809" rx="20"/>
+<rect x="0" y="0" width="720" height="440" fill="url(#he-grain)" rx="20" opacity="0.35"/>
+<circle cx="540" cy="90" r="230" fill="url(#he-glow)"/>
+<circle cx="108" cy="396" r="190" fill="url(#he-cool)"/>
+<rect x="0.5" y="0.5" width="719" height="439" fill="none" rx="20" stroke="#303035" stroke-width="1"/>
+<line x1="40" y1="38" x2="64" y2="38" stroke="#D6B36A" stroke-width="1" opacity="0.9"/>
+<path d="M72,35.6 L74.4,38 L72,40.4 L69.6,38 Z" fill="#D6B36A"></path>
+<text x="40" y="48" font-size="12" fill="#F5F2EC" font-weight="700" letter-spacing="3.4">HACKEREARTH</text>
+<text x="40" y="66" font-size="9.5" fill="#A4A1A0"><a href="https://www.hackerearth.com/@prathamkashyap/">@prathamkashyap · www.hackerearth.com/@prathamkashyap</a></text>
+<text x="680" y="44" font-size="8.5" fill="#D6B36A" font-weight="700" text-anchor="end" letter-spacing="1.6">SUCCESS</text>
+<text x="680" y="60" font-size="8.5" fill="#F0D9A2" font-weight="700" text-anchor="end" letter-spacing="1.6">LIVE</text>
+<text x="680" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 11:04 UTC</text>
+<line x1="40" y1="88" x2="680" y2="88" stroke="#303035" stroke-width="1" opacity="0.9"/>
+<circle cx="190" cy="220" r="104" fill="url(#he-panel)" stroke="#303035"/>
+<circle cx="190" cy="220" r="94" fill="none" opacity="0.7" stroke="#8A6F3D" stroke-width="0.8"/>
+<circle cx="190" cy="220" r="74" fill="none" stroke="#303035" stroke-width="0.8"/>
+<text x="190" y="224" font-size="46" fill="#F5F2EC" font-weight="700" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">7,880</text>
+<text x="190" y="248" font-size="8.5" fill="#D6B36A" text-anchor="middle" letter-spacing="2.6">POINTS</text>
+<text x="190" y="268" font-size="7" fill="#69696F" text-anchor="middle" letter-spacing="1.6">HACKEREARTH</text>
+<circle cx="190" cy="136" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="214.76" cy="139.73" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="237.32" cy="150.6" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="255.67" cy="167.63" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="268.19" cy="189.31" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="273.77" cy="213.72" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="271.89" cy="238.69" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="262.75" cy="262" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="247.13" cy="281.58" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="226.45" cy="295.68" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="202.52" cy="303.06" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="177.48" cy="303.06" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="153.55" cy="295.68" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="132.87" cy="281.58" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="117.25" cy="262" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="108.11" cy="238.69" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="106.23" cy="213.72" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<circle cx="111.81" cy="189.31" r="2.2" fill="#D6B36A" opacity="0.85"/>
+<text x="348" y="176" font-size="34" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">319</text>
+<text x="350" y="194" font-size="8" fill="#D6B36A" letter-spacing="1.8">PROBLEMS SOLVED</text>
+<text x="348" y="226" font-size="26" fill="#F0D9A2" font-family="Georgia, 'Times New Roman', serif">390</text>
+<text x="350" y="242" font-size="8" fill="#A4A1A0" letter-spacing="1.6">SUBMISSIONS</text>
+<text x="348" y="274" font-size="26" fill="#F0D9A2" font-family="Georgia, 'Times New Roman', serif">21</text>
+<text x="350" y="290" font-size="8" fill="#A4A1A0" letter-spacing="1.6">BADGES</text>
+<text x="348" y="330" font-size="7.5" fill="#69696F" letter-spacing="1.6">EARNED BADGES</text>
+<path d="M344,342.6 L346.4,345 L344,347.4 L341.6,345 Z" fill="#D6B36A"></path>
+<text x="354" y="348" font-size="8.2" fill="#A4A1A0">Data Structures - 1 Star</text>
+<path d="M514,342.6 L516.4,345 L514,347.4 L511.6,345 Z" fill="#D6B36A"></path>
+<text x="524" y="348" font-size="8.2" fill="#A4A1A0">Data Structures - 2 Sta…</text>
+<path d="M344,358.6 L346.4,361 L344,363.4 L341.6,361 Z" fill="#D6B36A"></path>
+<text x="354" y="364" font-size="8.2" fill="#A4A1A0">Data Structures - 3 Sta…</text>
+<path d="M514,358.6 L516.4,361 L514,363.4 L511.6,361 Z" fill="#D6B36A"></path>
+<text x="524" y="364" font-size="8.2" fill="#A4A1A0">Algorithms - 1 Star</text>
+<path d="M344,374.6 L346.4,377 L344,379.4 L341.6,377 Z" fill="#D6B36A"></path>
+<text x="354" y="380" font-size="8.2" fill="#A4A1A0">Algorithms - 2 Stars</text>
+<path d="M514,374.6 L516.4,377 L514,379.4 L511.6,377 Z" fill="#D6B36A"></path>
+<text x="524" y="380" font-size="8.2" fill="#A4A1A0">Algorithms - 3 Stars</text>
+<text x="348" y="402" font-size="8" fill="#69696F">+15 more</text>
+<line x1="40" y1="406" x2="680" y2="406" stroke="#303035" stroke-width="1" opacity="0.6"/>
+<text x="40" y="424" font-size="7.5" fill="#69696F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">prathamkashyap / competitive-programming</text>
+<text x="680" y="424" font-size="7.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">independent platform figures · counts never combined</text>
+</svg>
