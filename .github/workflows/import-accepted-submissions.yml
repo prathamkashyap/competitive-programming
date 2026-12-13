@@ -1,0 +1,238 @@
+name: Import Accepted Submissions
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Retrieve and validate submissions without writing files or opening a pull request
+        type: boolean
+        default: true
+      max_pages:
+        description: Maximum Codeforces submission pages to read (0 means no limit)
+        type: number
+        default: 1
+      full_history:
+        description: Ignore the incremental checkpoint and scan the full history
+        type: boolean
+        default: false
+      full_rescan_after_days:
+        description: Periodic full-history rescan interval in days (0 disables)
+        type: number
+        default: 30
+  schedule:
+    # Weekly incremental synchronization, Monday 03:00 UTC.
+    # Runs only when the repository variable CP_SUBMISSION_SYNC_ENABLED=true.
+    - cron: '0 3 * * 1'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: import-accepted-submissions
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.event_name != 'schedule' || vars.CP_SUBMISSION_SYNC_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    env:
+      CODEFORCES_API_KEY: ${{ secrets.CODEFORCES_API_KEY }}
+      CODEFORCES_API_SECRET: ${{ secrets.CODEFORCES_API_SECRET }}
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Verify Python installation
+        run: |
+          python3 --version
+
+      - name: Verify hosted runner environment
+        run: |
+          test "$GITHUB_ACTIONS" = "true"
+          test "$RUNNER_ENVIRONMENT" = "github-hosted"
+
+      - name: Resolve import inputs
+        id: inputs
+        env:
+          PERIODIC_DAYS: ${{ vars.CP_FULL_RESCAN_AFTER_DAYS }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "dry_run=${{ inputs.dry_run }}" >> "$GITHUB_OUTPUT"
+            echo "max_pages=${{ inputs.max_pages }}" >> "$GITHUB_OUTPUT"
+            echo "full_history=${{ inputs.full_history }}" >> "$GITHUB_OUTPUT"
+            echo "full_rescan_after_days=${{ inputs.full_rescan_after_days }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "dry_run=false" >> "$GITHUB_OUTPUT"
+            echo "max_pages=0" >> "$GITHUB_OUTPUT"
+            echo "full_history=false" >> "$GITHUB_OUTPUT"
+            echo "full_rescan_after_days=${PERIODIC_DAYS:-30}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Verify Codeforces credentials
+        run: |
+          if [ -z "$CODEFORCES_API_KEY" ] || [ -z "$CODEFORCES_API_SECRET" ]; then
+            echo "::error::Set the CODEFORCES_API_KEY and CODEFORCES_API_SECRET repository secrets."
+            exit 1
+          fi
+
+      - name: Check for a pending import pull request
+        id: pending
+        if: steps.inputs.outputs.dry_run != 'true'
+        run: |
+          count=$(gh pr list --state open --search 'Import accepted submissions in:title' --json number --jq 'length')
+          if [ "$count" != "0" ]; then
+            echo "pending=true" >> "$GITHUB_OUTPUT"
+            echo "An import pull request is already pending; skipping this run."
+            gh pr list --state open --search 'Import accepted submissions in:title' --json number,title,headRefName --jq '.[] | "- #\(.number) \(.title) (\(.headRefName))"'
+          else
+            echo "pending=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run Codeforces import
+        if: steps.pending.outputs.pending != 'true'
+        run: |
+          args=(--platform codeforces --handle prathamkashyap --max-pages "${{ steps.inputs.outputs.max_pages }}" --full-rescan-after-days "${{ steps.inputs.outputs.full_rescan_after_days }}" --report-json "$RUNNER_TEMP/import-report.json")
+          if [ "${{ steps.inputs.outputs.full_history }}" = "true" ]; then
+            args+=(--full)
+          fi
+          if [ "${{ steps.inputs.outputs.dry_run }}" = "true" ]; then
+            args+=(--dry-run)
+          else
+            args+=(--validate-sources)
+          fi
+          python3 -m scripts.import_submissions "${args[@]}"
+
+      - name: Write import summary
+        if: always() && steps.pending.outputs.pending != 'true'
+        run: |
+          if [ ! -f "$RUNNER_TEMP/import-report.json" ]; then
+            echo "No import report was produced." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          python3 - <<'PY'
+          import json
+          import os
+
+          with open(os.path.join(os.environ["RUNNER_TEMP"], "import-report.json"), encoding="utf-8") as handle:
+              report = json.load(handle)
+
+          rows = [
+              ("Dry run", report["dry_run"]),
+              ("Mode", report["mode"]),
+              ("Validation failed", (report.get("validation") or {}).get("failed")),
+              ("Validation unsupported", (report.get("validation") or {}).get("unsupported")),
+              ("Pages fetched", report["pages_fetched"]),
+              ("Submissions seen", report["submissions_seen"]),
+              ("Accepted (OK)", report["accepted"]),
+              ("Rejected attempts", report["rejected"]),
+              ("Importable source files", report["importable"]),
+              ("Imported source files", report["imported"]),
+              ("Already archived", report["existing"]),
+              ("Duplicate IDs in response", report["duplicates"]),
+              ("Missing source", report["missing_source"]),
+              ("Unsupported language", report["unsupported_language"]),
+              ("Path collisions", report["collisions"]),
+              ("Retrieval failures", report["retrieval_failures"]),
+              ("History fully scanned", report["reached_history_end"]),
+              ("Checkpoint before", report["checkpoint_before"]),
+              ("Checkpoint after", report["checkpoint_after"]),
+              ("Periodic rescan requested", report.get("periodic_rescan")),
+              ("Full-history traversal completed", report.get("full_history_completed")),
+              ("Completion timestamp prepared", report.get("timestamp_update_prepared")),
+              ("Completion timestamp persisted locally", report.get("timestamp_persisted")),
+          ]
+
+          lines = ["### Submission import summary", "", "| Field | Value |", "| :--- | :--- |"]
+          lines.extend("| %s | `%s` |" % (label, value) for label, value in rows)
+          if report.get("timestamp_update_prepared"):
+              lines.extend(
+                  [
+                      "",
+                      "The completed scan timestamp is persisted in the import branch; "
+                      "it reaches the default branch only when the pull request is merged.",
+                  ]
+              )
+
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as handle:
+              handle.write("\n".join(lines) + "\n")
+          PY
+
+      - name: Verify submission manifests
+        if: steps.pending.outputs.pending != 'true' && steps.inputs.outputs.dry_run != 'true'
+        run: |
+          python3 -m scripts.import_submissions \
+            --verify-manifest \
+            --repo-root . \
+            --manifest-dir data/submissions
+
+      - name: Detect import changes
+        id: changes
+        if: steps.inputs.outputs.dry_run != 'true' && steps.pending.outputs.pending != 'true'
+        run: |
+          paths=(submissions data/submissions)
+          if [ -d data/validation ]; then
+            paths+=(data/validation)
+          fi
+          git status --porcelain -- "${paths[@]}" > "$RUNNER_TEMP/import-changes.txt"
+          python3 -m scripts.import_submissions \
+            --classify-changes \
+            < "$RUNNER_TEMP/import-changes.txt" \
+            > "$RUNNER_TEMP/import-classification.json"
+          kind=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["kind"])' "$RUNNER_TEMP/import-classification.json")
+          changed=$(python3 -c 'import json,sys; print(str(json.load(open(sys.argv[1]))["changed"]).lower())' "$RUNNER_TEMP/import-classification.json")
+          echo "kind=$kind" >> "$GITHUB_OUTPUT"
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+          if [ "$kind" = "none" ]; then
+            echo "No repository changes."
+          elif [ "$kind" = "metadata" ]; then
+            echo "Metadata-only synchronization state change detected."
+          else
+            echo "Source submission change detected."
+          fi
+
+      - name: Create import branch and commit
+        id: branch
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          branch="import/codeforces-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          echo "IMPORT_BRANCH=$branch" >> "$GITHUB_ENV"
+          git config user.name "prathamkashyap"
+          git config user.email "77629675+prathamkashyap@users.noreply.github.com"
+          git checkout -b "$branch"
+          [ -d submissions ] && git add submissions
+          [ -d data/submissions ] && git add data/submissions
+          [ -d data/validation ] && git add data/validation
+          if git diff --staged --quiet; then
+            echo "No staged changes; nothing to commit."
+            echo "committed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "${{ steps.changes.outputs.kind }}" = "metadata" ]; then
+            git commit -m "Update submission synchronization state"
+          else
+            git commit -m "Import accepted Codeforces submissions"
+          fi
+          echo "committed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Push import branch
+        if: steps.branch.outputs.committed == 'true'
+        run: |
+          git push origin "$IMPORT_BRANCH"
+
+      - name: Open import pull request
+        if: steps.branch.outputs.committed == 'true'
+        run: |
+          title=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["title"])' "$RUNNER_TEMP/import-classification.json")
+          body=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["body"])' "$RUNNER_TEMP/import-classification.json")
+          gh pr create \
+            --base main \
+            --head "$IMPORT_BRANCH" \
+            --title "$title" \
+            --body "$body"

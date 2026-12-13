@@ -15,6 +15,8 @@ This directory contains documentation, generated statistics, and the interactive
   - `external-stats.json` - Machine-readable platform data
   - `badges/` - Auto-generated SVG badges for README
 - **[STATS_METHODOLOGY.md](STATS_METHODOLOGY.md)** - Detailed explanation of how external platform statistics are fetched
+- **[INCREMENTAL_VALIDATION.md](INCREMENTAL_VALIDATION.md)** - Multi-language validation ledger, migration, change detection, and profile invalidation
+- **[SUBMISSION_IMPORT.md](SUBMISSION_IMPORT.md)** - Cloud-only submission import, platform capabilities, and Codeforces connector
 - **[patterns.md](patterns.md)** - Algorithmic pattern index
 - **[roadmap.md](roadmap.md)** - Progressive learning path
 

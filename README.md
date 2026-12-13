@@ -10,6 +10,8 @@ My personal collection of competitive programming solutions, reusable templates,
 - [Notes & Cheat Sheets](notes/) - Theory and quick reference for contest revision
 - [Templates](templates/) - Copy-paste ready data structures and algorithms
 - [Codeforces Solutions](codeforces/) - Problems organized by rating
+- [Submission Import](docs/SUBMISSION_IMPORT.md) - Cloud-only synchronization of accepted submissions
+- [Incremental Validation](docs/INCREMENTAL_VALIDATION.md) - Content-aware multi-language validation ledger
 - [Documentation](docs/) - Stats, methodology, and patterns
 
 ## Repository at a Glance
@@ -178,7 +180,7 @@ The repository uses automated scripts and GitHub Actions:
 
 - **Statistics generation** - `scripts/generate_stats.py` scans the repository and generates counts
 - **External stats** - `scripts/external_stats.py` fetches live platform statistics daily
-- **C++ validation** - `scripts/validate_cpp.py` verifies compilation of all C++ files
+- **Source validation** - `scripts/validate_sources.py` incrementally validates C++/Python/Java sources; `scripts/validate_cpp.py` remains a C++-only wrapper
 - **CI workflow** - GitHub Actions validates compilation on push/PR
 
 See [scripts/](scripts/) and [.github/workflows/](.github/workflows/) for details.
