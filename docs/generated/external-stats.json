@@ -275,17 +275,5 @@
     "retrieved_at": "2026-12-13T11:04:26.966240+00:00",
     "status": "success",
     "error": null
-  },
-  {
-    "platform": "AtCoder",
-    "username": "prathamkashyap",
-    "profile_url": "https://atcoder.jp/users/prathamkashyap",
-    "metrics": {},
-    "source": "public_profile",
-    "source_type": "live",
-    "retrieval_method": "scrape",
-    "retrieved_at": "2026-12-13T11:04:27.285377+00:00",
-    "status": "failed",
-    "error": "Network error: HTTP Error 404: Not Found"
   }
 ]

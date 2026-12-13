@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Dict, List, Any, Optional
 from datetime import datetime, timezone
 
-from .freshness import classify_freshness
 from .models import PlatformStats, RetrievalStatus
 from .discovery import get_profile_info
 from .snapshot_loader import get_snapshot_stats
@@ -19,7 +18,7 @@ from .badge_generator import generate_all_badges
 
 
 # Platform provider mapping
-from . import codeforces, leetcode, codechef, hackerearth, hackerrank, geeksforgeeks, atcoder, cses
+from . import codeforces, leetcode, codechef, hackerearth, hackerrank, geeksforgeeks
 
 PROVIDERS = {
     "codeforces": codeforces.fetch_codeforces_stats,
@@ -28,8 +27,6 @@ PROVIDERS = {
     "hackerearth": hackerearth.fetch_hackerearth_stats,
     "hackerrank": hackerrank.fetch_hackerrank_stats,
     "geeksforgeeks": geeksforgeeks.fetch_geeksforgeeks_stats,
-    "atcoder": atcoder.fetch_atcoder_stats,
-    "cses": cses.fetch_cses_stats,
 }
 
 EXTERNAL_STATS_START = "<!-- START_EXTERNAL_STATS -->"
@@ -171,7 +168,7 @@ def generate_external_stats_markdown(
         "-->",
         "",
         "Statistics from external competitive programming and algorithmic practice platforms.",
-        "Retrieval status, source type, freshness and last-verified time are reported per platform.",
+        "Retrieval status, source type and last-retrieved time are reported per platform.",
         "",
         "> [!NOTE]",
         "> External statistics reflect platform-specific activity and are maintained independently from the repository's local solution files.",
@@ -182,15 +179,15 @@ def generate_external_stats_markdown(
         "",
         "## Platform Summary",
         "",
-        "| Platform | Handle | Status | Source | Freshness | Last verified | Key Highlights |",
-        "| :--- | :--- | :---: | :---: | :---: | :--- | :--- |",
+        "| Platform | Handle | Status | Source | Last retrieved | Key Highlights |",
+        "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
 
     for s in results:
         lines.append(
             f"| **[{s.platform}]({s.profile_url})** | `{s.username}` | "
             f"{_status_label(s.status)} | {_source_label(s.source_type)} | "
-            f"`{s.freshness(now=now)}` | `{s.retrieved_at or '—'}` | "
+            f"`{s.retrieved_at or '—'}` | "
             f"{_format_platform_highlights(s.platform, s.metrics)} |"
         )
 
@@ -298,7 +295,6 @@ def _format_platform_detail_section(
         f"- **Source**: `{s.source}` (`{s.source_type}`)",
         f"- **Retrieval Method**: `{s.retrieval_method}`",
         f"- **Retrieval Status**: `{getattr(s.status, 'value', s.status)}`",
-        f"- **Freshness**: `{s.freshness(now=now)}`",
         f"- **Last Verified**: `{s.retrieved_at or '—'}`",
         "",
     ]
@@ -495,34 +491,29 @@ def _compact_metrics(s: PlatformStats) -> str:
         return "Score **%s**, **%s** solved" % (
             m.get("coding_score", "—"), m.get("solved", "—"),
         )
-    if p == "atcoder":
-        return "Rating **%s**" % (m.get("rating", "—"),)
     if m:
         return ", ".join("%s: %s" % (key, value) for key, value in list(m.items())[:3])
     return "—"
 
 
-def _external_stats_block(
-    results: List[PlatformStats], now: Optional[datetime] = None
-) -> str:
+def _external_stats_block(results: List[PlatformStats]) -> str:
     """Build the generated README section (no badge images)."""
     lines = [
         EXTERNAL_STATS_START,
         "### External Platform Statistics",
         "",
-        "| Platform | Profile | Status | Source | Freshness | Last verified | Key metrics |",
-        "| :--- | :--- | :---: | :---: | :---: | :--- | :--- |",
+        "| Platform | Profile | Status | Source | Last retrieved | Key metrics |",
+        "| :--- | :--- | :---: | :---: | :--- | :--- |",
     ]
     for s in results:
         lines.append(
-            "| **[%s](%s)** | `@%s` | %s | %s | `%s` | `%s` | %s |"
+            "| **[%s](%s)** | `@%s` | %s | %s | `%s` | %s |"
             % (
                 s.platform,
                 s.profile_url,
                 s.username,
                 _status_label(s.status),
                 _source_label(s.source_type),
-                s.freshness(now=now),
                 s.retrieved_at or "—",
                 _compact_metrics(s),
             )
@@ -530,8 +521,8 @@ def _external_stats_block(
     lines.extend(
         [
             "",
-            "`fresh` ≤ 48 h · `aging` ≤ 96 h · `stale` > 96 h. Non-live sources are "
-            "always shown as `snapshot` with their last verified time.",
+            "`live` and `snapshot` source types are shown with each platform's own "
+            "last-retrieved time.",
             "",
             "Full report: [docs/generated/external-stats.md](docs/generated/external-stats.md).",
             "",
@@ -581,7 +572,6 @@ def update_readme_external_stats(
     results: List[PlatformStats],
     readme_path: Path,
     badge_paths: Dict[str, str] = None,
-    now: Optional[datetime] = None,
 ):
     """
     Update only the marked External Platform Statistics section in README.md.
@@ -594,7 +584,7 @@ def update_readme_external_stats(
         return
 
     content = readme_path.read_text(encoding="utf-8")
-    block = _external_stats_block(results, now=now)
+    block = _external_stats_block(results)
     updated = _replace_external_stats_section(content, block)
 
     if updated != content:
@@ -605,7 +595,7 @@ def validate_generated_outputs(output_dir: Path) -> Dict[str, Any]:
     """
     Verify that external-statistics outputs exist and are structurally valid.
 
-    Raises ValueError instead of letting a stale or corrupt file be committed.
+    Raises ValueError instead of letting an outdated or corrupt file be committed.
     """
     output_dir = Path(output_dir)
     json_path = output_dir / "external-stats.json"
@@ -676,12 +666,8 @@ def main():
             key_summary = {k: v for k, v in list(stats.metrics.items())[:6]}
             print(f"      Sample Metrics: {key_summary}")
         print(
-            "      Source: %s | Freshness: %s | Last verified: %s"
-            % (
-                stats.source_type,
-                stats.freshness(now=run_now),
-                stats.retrieved_at or "unknown",
-            )
+            "      Source: %s | Last retrieved: %s"
+            % (stats.source_type, stats.retrieved_at or "unknown")
         )
 
     if not has_usable_results(results):
@@ -729,7 +715,7 @@ def main():
     # Update README (the canonical badge strip is authored separately and is
     # never generated here).
     readme_path = repo_root / "README.md"
-    update_readme_external_stats(results, readme_path, badge_paths, now=run_now)
+    update_readme_external_stats(results, readme_path, badge_paths)
     print(f"Updated README: {readme_path}")
 
     # Count results by status
@@ -739,15 +725,6 @@ def main():
     failed_count = sum(1 for s in results if s.status == RetrievalStatus.FAILED)
 
     print(f"\nSummary: {success_count} successful, {partial_count} partial, {unavailable_count} unavailable, {failed_count} failed")
-
-    freshness_counts = {}
-    for stats in results:
-        state = stats.freshness(now=run_now)
-        freshness_counts[state] = freshness_counts.get(state, 0) + 1
-    print(
-        "Freshness: "
-        + ", ".join("%s=%d" % item for item in sorted(freshness_counts.items()))
-    )
 
     # Exit with success when at least one platform produced usable data, even
     # if others failed. The workflow summary exposes per-platform statuses.

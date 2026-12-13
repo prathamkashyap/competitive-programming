@@ -52,17 +52,16 @@ Counts are generated, not hand-typed. See the
 <!-- START_EXTERNAL_STATS -->
 ### External Platform Statistics
 
-| Platform | Profile | Status | Source | Freshness | Last verified | Key metrics |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:20.199673+00:00` | **598** solved (187 E / 322 M / 89 H) |
-| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:22.785315+00:00` | Rating **815** (newbie), **477** solved |
-| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:23.358713+00:00` | Rating **922** (★ 1), **724** solved |
-| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:23.894748+00:00` | **26** stars, **472** solved |
-| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:25.757432+00:00` | **7880** pts, **319** solved |
-| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `fresh` | `2026-12-13T11:04:26.966240+00:00` | Score **958**, **242** solved |
-| **[AtCoder](https://atcoder.jp/users/prathamkashyap)** | `@prathamkashyap` | `failed` | `live` | `unavailable` | `2026-12-13T11:04:27.285377+00:00` | Rating **—** |
+| Platform | Profile | Status | Source | Last retrieved | Key metrics |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:20.199673+00:00` | **598** solved (187 E / 322 M / 89 H) |
+| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:22.785315+00:00` | Rating **815** (newbie), **477** solved |
+| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:23.358713+00:00` | Rating **922** (★ 1), **724** solved |
+| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:23.894748+00:00` | **26** stars, **472** solved |
+| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:25.757432+00:00` | **7880** pts, **319** solved |
+| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-13T11:04:26.966240+00:00` | Score **958**, **242** solved |
 
-`fresh` ≤ 48 h · `aging` ≤ 96 h · `stale` > 96 h. Non-live sources are always shown as `snapshot` with their last verified time.
+`live` and `snapshot` source types are shown with each platform's own last-retrieved time.
 
 Full report: [docs/generated/external-stats.md](docs/generated/external-stats.md).
 
@@ -79,7 +78,7 @@ Full report: [docs/generated/external-stats.md](docs/generated/external-stats.md
 | Path | Contents |
 | :--- | :--- |
 | [`codeforces/`](codeforces/) | Primary solution library, grouped by problem rating. |
-| [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/), [`atcoder/`](atcoder/), [`cses/`](cses/) | Platform folders mirroring the external profiles. |
+| [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/) | Platform folders mirroring the external profiles. |
 | `submissions/` | Cloud-imported source archive, added by a reviewed import pull request. |
 | [`templates/`](templates/) | Copy-paste C++, Python and Java contest templates. |
 | [`notes/`](notes/) | Theory, cheat sheets and [common pitfalls](notes/pitfalls/). |
@@ -114,8 +113,8 @@ Codeforces API
 - **Implemented connector:** Codeforces, using the official `user.status` API
   with `includeSources` and an authenticated API key.
 - **Not automatic source importers:** LeetCode, CodeChef, HackerRank,
-  HackerEarth, GeeksforGeeks, AtCoder and CSES remain subject to documented
-  export-permission, policy or account-configuration checks.
+  HackerEarth and GeeksforGeeks remain subject to documented export-permission
+  and policy checks.
 - The importer refuses real retrieval outside a GitHub-hosted Actions runner,
   including dry runs.
 - Dry runs retrieve and count in memory without writing source files, manifests,
@@ -153,7 +152,7 @@ The [dashboard](docs/dashboard/index.html) renders the latest saved generated
 data:
 
 - Platform statistic cards with source type, retrieval status, last verified
-  time and freshness.
+  time.
 - A searchable, filterable problem browser.
 - A random-problem picker.
 - Responsive layout for desktop and mobile.
@@ -171,9 +170,9 @@ It is a static snapshot viewer over generated files, not a real-time feed.
 | **Accepted Submission Import** | Manual-first; weekly schedule only when `CP_SUBMISSION_SYNC_ENABLED=true` | Imports accepted Codeforces submissions, validates supported sources, and opens a reviewed pull request. |
 
 A statistics run can succeed while individual platforms fail or while published
-data remains stale - each platform's own retrieval timestamp, source type and
-freshness are shown rather than the workflow execution time. A failed push is a
-workflow failure, not a silent success.
+data is outdated - each platform's own retrieval timestamp and source type are
+shown rather than the workflow execution time. A failed push is a workflow
+failure, not a silent success.
 
 ---
 
@@ -216,7 +215,7 @@ source locally.
 | [Scripts reference](scripts/README.md) | Repository automation and workflow details. |
 | [Repository statistics](docs/generated/stats.md) | Generated local counts. |
 | [Problem index](docs/generated/problem-index.md) | Complete solution index. |
-| [External platform report](docs/generated/external-stats.md) | Full per-platform statistics with status and freshness. |
+| [External platform report](docs/generated/external-stats.md) | Full per-platform statistics with status and retrieval time. |
 | [Algorithmic patterns](docs/patterns.md) / [Roadmap](docs/roadmap.md) | Study references. |
 
 ---

@@ -36,8 +36,7 @@ Retrieves statistics from external competitive programming platforms.
 - Fetches statistics from Codeforces, LeetCode, CodeChef, HackerRank, HackerEarth, GeeksforGeeks
 - Uses official APIs, public GraphQL, and structured profiles
 - Falls back to clearly labelled snapshots when live retrieval fails
-- Classifies freshness (fresh/aging/stale/snapshot/unavailable) from each
-  platform's own retrieval timestamp
+- Preserves each platform's own retrieval timestamp, source type and status
 - Generates badges and updates only the marked README statistics section
 
 **Usage:**

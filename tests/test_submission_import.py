@@ -611,9 +611,9 @@ class TestManifestStorage(unittest.TestCase):
 
 
 class TestCapabilities(unittest.TestCase):
-    def test_all_eight_platforms_registered(self):
+    def test_all_six_platforms_registered(self):
         capabilities = all_capabilities()
-        self.assertEqual(len(capabilities), 8)
+        self.assertEqual(len(capabilities), 6)
         self.assertEqual(
             {item.platform for item in capabilities},
             {
@@ -623,8 +623,6 @@ class TestCapabilities(unittest.TestCase):
                 "hackerrank",
                 "hackerearth",
                 "geeksforgeeks",
-                "atcoder",
-                "cses",
             },
         )
 
@@ -641,12 +639,6 @@ class TestCapabilities(unittest.TestCase):
                 get_capability(platform).status,
                 CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
             )
-        self.assertEqual(
-            get_capability("atcoder").status, CapabilityStatus.POLICY_REVIEW_REQUIRED
-        )
-        self.assertEqual(
-            get_capability("cses").status, CapabilityStatus.CONFIGURATION_REQUIRED
-        )
 
     def test_unknown_platform_reports_not_implemented(self):
         self.assertEqual(get_capability("unknown").report_label, "not implemented")
@@ -654,12 +646,12 @@ class TestCapabilities(unittest.TestCase):
     def test_require_supported_platform(self):
         self.assertTrue(require_source_import_supported("codeforces").implemented)
         with self.assertRaises(ValueError) as caught:
-            require_source_import_supported("atcoder")
-        self.assertIn("blocked pending policy review", str(caught.exception))
+            require_source_import_supported("leetcode")
+        self.assertIn("blocked pending verification", str(caught.exception))
 
     def test_capability_table_lists_all_platforms(self):
         table = "\n".join(render_capability_table())
-        for platform in ("codeforces", "leetcode", "atcoder", "cses"):
+        for platform in ("codeforces", "leetcode", "hackerrank", "geeksforgeeks"):
             self.assertIn(platform, table)
         self.assertIn("blocked pending verification", table)
 

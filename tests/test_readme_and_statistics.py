@@ -1,5 +1,5 @@
 """
-Synthetic tests for README generation, freshness classification and
+Synthetic tests for README generation, statistics presentation and
 external-statistics output validation.
 
 No network access and no external platform is contacted.
@@ -22,7 +22,6 @@ from scripts.external_stats.external_stats import (
     update_readme_external_stats,
     validate_generated_outputs,
 )
-from scripts.external_stats.freshness import classify_freshness
 from scripts.external_stats.models import PlatformStats, RetrievalStatus
 from scripts.external_stats.snapshot_loader import get_snapshot_stats
 
@@ -74,61 +73,12 @@ def sample_results():
             metrics={"solved": 522},
         ),
         make_stats(
-            platform="AtCoder",
+            platform="HackerEarth",
             status=RetrievalStatus.FAILED,
             metrics={},
             error="HTTP 404",
         ),
     ]
-
-
-class TestFreshnessClassification(unittest.TestCase):
-    def test_boundaries(self):
-        def at_hours(hours):
-            return (NOW - timedelta(hours=hours)).isoformat()
-
-        self.assertEqual(classify_freshness(at_hours(47), now=NOW), "fresh")
-        self.assertEqual(classify_freshness(at_hours(48), now=NOW), "fresh")
-        self.assertEqual(classify_freshness(at_hours(49), now=NOW), "aging")
-        self.assertEqual(classify_freshness(at_hours(96), now=NOW), "aging")
-        self.assertEqual(classify_freshness(at_hours(97), now=NOW), "stale")
-
-    def test_snapshot_is_never_reported_as_fresh(self):
-        self.assertEqual(
-            classify_freshness(
-                NOW.isoformat(),
-                source_type="screenshot_snapshot",
-                now=NOW,
-            ),
-            "snapshot",
-        )
-
-    def test_unavailable_states(self):
-        self.assertEqual(
-            classify_freshness(
-                NOW.isoformat(), status=RetrievalStatus.FAILED, now=NOW
-            ),
-            "unavailable",
-        )
-        self.assertEqual(
-            classify_freshness(NOW.isoformat(), has_metrics=False, now=NOW),
-            "unavailable",
-        )
-
-    def test_invalid_and_future_timestamps_are_stale(self):
-        self.assertEqual(classify_freshness("not-a-date", now=NOW), "stale")
-        self.assertEqual(
-            classify_freshness(
-                (NOW + timedelta(days=10)).isoformat(), now=NOW
-            ),
-            "stale",
-        )
-
-    def test_naive_timestamp_is_treated_as_utc(self):
-        self.assertEqual(
-            classify_freshness("2026-12-13T11:00:00", now=NOW),
-            "fresh",
-        )
 
 
 class TestSnapshotTimestamps(unittest.TestCase):
@@ -143,7 +93,6 @@ class TestSnapshotTimestamps(unittest.TestCase):
         self.assertEqual(first.retrieved_at, "2026-10-07")
         self.assertEqual(first.retrieved_at, second.retrieved_at)
         self.assertEqual(first.source_type, "screenshot_snapshot")
-        self.assertEqual(first.freshness(now=NOW), "snapshot")
 
 
 class TestMarkdownReport(unittest.TestCase):
@@ -158,9 +107,12 @@ class TestMarkdownReport(unittest.TestCase):
         for stats in results:
             if stats.retrieved_at:
                 self.assertIn(stats.retrieved_at, text)
-        self.assertIn("`stale`", text)
+        self.assertIn("`success`", text)
+        self.assertIn("`failed`", text)
         self.assertIn("`snapshot`", text)
-        self.assertIn("`unavailable`", text)
+        self.assertNotIn("`fresh`", text)
+        self.assertNotIn("`aging`", text)
+        self.assertNotIn("`stale`", text)
         self.assertNotIn("![", text)
         self.assertEqual(text.count(NOW.isoformat()), 1)
 
@@ -309,29 +261,29 @@ class TestReadmeUpdater(unittest.TestCase):
         return text[:start], text[end:]
 
     def test_each_badge_appears_once(self):
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         text = self.readme.read_text(encoding="utf-8")
         for badge in BADGES:
             self.assertEqual(text.count(badge), 1, badge)
         self.assertNotIn("[image]", text.lower())
 
     def test_repeated_updates_are_idempotent(self):
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         first = self.readme.read_text(encoding="utf-8")
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         second = self.readme.read_text(encoding="utf-8")
         self.assertEqual(first, second)
 
     def test_only_the_generated_section_changes(self):
         before = self.readme.read_text(encoding="utf-8")
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         after = self.readme.read_text(encoding="utf-8")
         self.assertEqual(self._outside(before), self._outside(after))
         self.assertNotEqual(self._outside(before)[1], "")
 
     def test_manual_sections_remain(self):
         before = self.readme.read_text(encoding="utf-8")
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         after = self.readme.read_text(encoding="utf-8")
         for heading in (
             "## Repository Overview",
@@ -343,7 +295,7 @@ class TestReadmeUpdater(unittest.TestCase):
             self.assertIn(heading, after)
 
     def test_generated_section_contains_no_badge_images(self):
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         text = self.readme.read_text(encoding="utf-8")
         start = text.index(EXTERNAL_STATS_START)
         end = text.index(EXTERNAL_STATS_END)
@@ -353,7 +305,7 @@ class TestReadmeUpdater(unittest.TestCase):
         original = "# Project\n\nNo markers here.\n"
         self.readme.write_text(original, encoding="utf-8")
         with self.assertRaises(ValueError):
-            update_readme_external_stats(sample_results(), self.readme, now=NOW)
+            update_readme_external_stats(sample_results(), self.readme)
         self.assertEqual(self.readme.read_text(encoding="utf-8"), original)
 
     def test_duplicate_markers_fail_without_writing(self):
@@ -368,7 +320,7 @@ class TestReadmeUpdater(unittest.TestCase):
         )
         self.readme.write_text(original, encoding="utf-8")
         with self.assertRaises(ValueError):
-            update_readme_external_stats(sample_results(), self.readme, now=NOW)
+            update_readme_external_stats(sample_results(), self.readme)
         self.assertEqual(self.readme.read_text(encoding="utf-8"), original)
 
     def test_legacy_layout_is_upgraded_with_markers(self):
@@ -376,11 +328,54 @@ class TestReadmeUpdater(unittest.TestCase):
             "### External Platform Statistics\n\nold\n\n## Automation\n",
             encoding="utf-8",
         )
-        update_readme_external_stats(sample_results(), self.readme, now=NOW)
+        update_readme_external_stats(sample_results(), self.readme)
         text = self.readme.read_text(encoding="utf-8")
         self.assertEqual(text.count(EXTERNAL_STATS_START), 1)
         self.assertEqual(text.count(EXTERNAL_STATS_END), 1)
         self.assertIn("## Automation", text)
+
+
+class TestPlatformRegistryCleanup(unittest.TestCase):
+    def test_registries_cover_exactly_the_six_platforms(self):
+        from scripts.external_stats.discovery import PLATFORM_PATTERNS
+        from scripts.external_stats.external_stats import PROVIDERS
+        from scripts.generate_stats import PLATFORM_DIRS as STATS_PLATFORM_DIRS
+        from scripts.import_submissions.platforms import PLATFORM_ORDER
+        from scripts.validation.discovery import (
+            PLATFORM_DIRS as VALIDATION_PLATFORM_DIRS,
+        )
+
+        expected = {
+            "leetcode",
+            "codeforces",
+            "codechef",
+            "hackerrank",
+            "hackerearth",
+            "geeksforgeeks",
+        }
+        self.assertEqual(set(PROVIDERS), expected)
+        self.assertEqual(set(PLATFORM_PATTERNS), expected)
+        self.assertEqual(set(PLATFORM_ORDER), expected)
+        self.assertEqual(STATS_PLATFORM_DIRS, expected)
+        self.assertEqual(VALIDATION_PLATFORM_DIRS, expected)
+
+
+class TestClassificationRemoval(unittest.TestCase):
+    def test_no_freshness_api_remains(self):
+        import importlib.util
+
+        from scripts.external_stats.models import PlatformStats
+
+        self.assertFalse(hasattr(PlatformStats, "freshness"))
+        self.assertIsNone(importlib.util.find_spec("scripts.external_stats.freshness"))
+
+    def test_generated_markdown_has_no_age_labels(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "external-stats.md"
+            generate_external_stats_markdown(sample_results(), path, now=NOW)
+            text = path.read_text(encoding="utf-8")
+        for label in ("`fresh`", "`aging`", "`stale`"):
+            self.assertNotIn(label, text)
 
 
 class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
@@ -394,13 +389,14 @@ class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
 
     def test_dashboard_stats_rendering_uses_safe_dom(self):
         text = (REPO_ROOT / "docs/dashboard/app.js").read_text(encoding="utf-8")
-        self.assertIn("function classifyFreshness", text)
+        self.assertNotIn("classifyFreshness", text)
+        self.assertNotIn("freshness-badge", text)
+        self.assertIn("retrieved_at", text)
         start = text.index("function renderStats()")
         end = text.index("function renderProblems()")
         stats_block = text[start:end]
         self.assertNotIn("innerHTML", stats_block)
         self.assertIn("appendText", stats_block)
-        self.assertIn("freshness-badge", stats_block)
         self.assertIn("element.textContent = text", text)
 
 

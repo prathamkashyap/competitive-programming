@@ -111,40 +111,6 @@ h2 {
     color: #856404;
 }
 
-.freshness-badge {
-    display: inline-block;
-    padding: 2px 8px;
-    border-radius: 12px;
-    font-size: 0.8em;
-    font-weight: 600;
-    text-transform: uppercase;
-}
-
-.freshness-fresh {
-    background: #d4edda;
-    color: #155724;
-}
-
-.freshness-aging {
-    background: #fff3cd;
-    color: #856404;
-}
-
-.freshness-stale {
-    background: #f8d7da;
-    color: #721c24;
-}
-
-.freshness-snapshot {
-    background: #e2d9f3;
-    color: #6f42c1;
-}
-
-.freshness-unavailable {
-    background: #e9ecef;
-    color: #495057;
-}
-
 .section-note {
     color: #666;
     font-size: 0.9em;
@@ -304,16 +270,6 @@ td a:hover {
 
 .platform-geeksforgeeks {
     background: #2F8D46;
-    color: white;
-}
-
-.platform-atcoder {
-    background: #000000;
-    color: white;
-}
-
-.platform-cses {
-    background: #2b2b2b;
     color: white;
 }
 
