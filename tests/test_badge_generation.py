@@ -12,6 +12,8 @@ from xml.etree import ElementTree
 from scripts.external_stats.badge_generator import (
     BADGE_ACCENTS,
     generate_all_badges,
+    generate_svg_badge,
+    validate_badge_svg,
 )
 from scripts.external_stats.platform_logos import LOGO_PATHS
 
@@ -115,6 +117,54 @@ class TestBadgeGeneration(unittest.TestCase):
                     if local == "href":
                         self.assertEqual(tag, "a")
                         self.assertFalse(value.startswith(("http", "//")))
+
+
+
+class TestBadgeValidation(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self._tmp.name)
+
+    def tearDown(self):
+        self._tmp.cleanup()
+
+    def _write(self, content):
+        path = self.root / "badge.svg"
+        path.write_text(content, encoding="utf-8")
+        return path
+
+    def test_generated_badge_passes(self):
+        path = self.root / "generated.svg"
+        generate_svg_badge("LeetCode", "598", filename=path)
+        self.assertTrue(validate_badge_svg(path))
+
+    def test_malformed_xml_is_rejected(self):
+        path = self._write("<svg><text>unclosed</svg>")
+        with self.assertRaises(ValueError):
+            validate_badge_svg(path)
+
+    def test_missing_viewbox_is_rejected(self):
+        path = self._write('<svg xmlns="http://www.w3.org/2000/svg"></svg>')
+        with self.assertRaises(ValueError):
+            validate_badge_svg(path)
+
+    def test_wrong_namespace_is_rejected(self):
+        path = self._write('<svg xmlns="https://example.test/not-svg" viewBox="0 0 10 10"></svg>')
+        with self.assertRaises(ValueError):
+            validate_badge_svg(path)
+
+    def test_forbidden_elements_are_rejected(self):
+        for tag in ("script", "image", "foreignObject"):
+            with self.subTest(tag=tag):
+                path = self._write(
+                    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><%s/></svg>' % tag
+                )
+                with self.assertRaises(ValueError):
+                    validate_badge_svg(path)
+
+    def test_missing_file_is_rejected(self):
+        with self.assertRaises(ValueError):
+            validate_badge_svg(self.root / "missing.svg")
 
 
 if __name__ == "__main__":

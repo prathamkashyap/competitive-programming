@@ -203,4 +203,33 @@ def generate_all_badges(
     )
     badge_paths["repo"] = str(repo_target)
 
+    for badge_path in badge_paths.values():
+        validate_badge_svg(Path(badge_path))
+
     return badge_paths
+
+
+def validate_badge_svg(path: Path) -> bool:
+    """
+    Validate one generated badge before it can be committed.
+
+    Raises ValueError for malformed XML, a missing SVG namespace/viewBox, or
+    unsafe elements.
+    """
+    from xml.etree import ElementTree
+
+    path = Path(path)
+    try:
+        root = ElementTree.fromstring(path.read_text(encoding="utf-8"))
+    except (OSError, ElementTree.ParseError) as error:
+        raise ValueError("Invalid badge SVG %s: %s" % (path.name, error)) from None
+
+    if root.tag != "{http://www.w3.org/2000/svg}svg":
+        raise ValueError("Badge %s is missing the SVG namespace" % path.name)
+    if not root.get("viewBox"):
+        raise ValueError("Badge %s is missing a viewBox" % path.name)
+    for element in root.iter():
+        tag = element.tag.rsplit("}", 1)[-1]
+        if tag in ("script", "image", "foreignObject"):
+            raise ValueError("Badge %s contains unsupported element %s" % (path.name, tag))
+    return True
