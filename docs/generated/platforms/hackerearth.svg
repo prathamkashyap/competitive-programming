@@ -35,7 +35,7 @@
 <text x="40" y="66" font-size="9.5" fill="#A4A1A0"><a href="https://www.hackerearth.com/@prathamkashyap/">@prathamkashyap · www.hackerearth.com/@prathamkashyap</a></text>
 <text x="680" y="44" font-size="8.5" fill="#D6B36A" font-weight="700" text-anchor="end" letter-spacing="1.6">SUCCESS</text>
 <text x="680" y="60" font-size="8.5" fill="#F0D9A2" font-weight="700" text-anchor="end" letter-spacing="1.6">LIVE</text>
-<text x="680" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 11:04 UTC</text>
+<text x="680" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 14:51 UTC</text>
 <line x1="40" y1="88" x2="680" y2="88" stroke="#303035" stroke-width="1" opacity="0.9"/>
 <circle cx="190" cy="220" r="104" fill="url(#he-panel)" stroke="#303035"/>
 <circle cx="190" cy="220" r="94" fill="none" opacity="0.7" stroke="#8A6F3D" stroke-width="0.8"/>
@@ -69,17 +69,17 @@
 <text x="350" y="290" font-size="8" fill="#A4A1A0" letter-spacing="1.6">BADGES</text>
 <text x="348" y="330" font-size="7.5" fill="#69696F" letter-spacing="1.6">EARNED BADGES</text>
 <path d="M344,342.6 L346.4,345 L344,347.4 L341.6,345 Z" fill="#D6B36A"></path>
-<text x="354" y="348" font-size="8.2" fill="#A4A1A0">Data Structures - 1 Star</text>
+<text x="354" y="348" font-size="8.2" fill="#A4A1A0">Math - 1 Star</text>
 <path d="M514,342.6 L516.4,345 L514,347.4 L511.6,345 Z" fill="#D6B36A"></path>
-<text x="524" y="348" font-size="8.2" fill="#A4A1A0">Data Structures - 2 Sta…</text>
+<text x="524" y="348" font-size="8.2" fill="#A4A1A0">Math - 2 Stars</text>
 <path d="M344,358.6 L346.4,361 L344,363.4 L341.6,361 Z" fill="#D6B36A"></path>
-<text x="354" y="364" font-size="8.2" fill="#A4A1A0">Data Structures - 3 Sta…</text>
+<text x="354" y="364" font-size="8.2" fill="#A4A1A0">Basic Programming - 1 S…</text>
 <path d="M514,358.6 L516.4,361 L514,363.4 L511.6,361 Z" fill="#D6B36A"></path>
-<text x="524" y="364" font-size="8.2" fill="#A4A1A0">Algorithms - 1 Star</text>
+<text x="524" y="364" font-size="8.2" fill="#A4A1A0">Basic Programming - 2 S…</text>
 <path d="M344,374.6 L346.4,377 L344,379.4 L341.6,377 Z" fill="#D6B36A"></path>
-<text x="354" y="380" font-size="8.2" fill="#A4A1A0">Algorithms - 2 Stars</text>
+<text x="354" y="380" font-size="8.2" fill="#A4A1A0">Basic Programming - 3 S…</text>
 <path d="M514,374.6 L516.4,377 L514,379.4 L511.6,377 Z" fill="#D6B36A"></path>
-<text x="524" y="380" font-size="8.2" fill="#A4A1A0">Algorithms - 3 Stars</text>
+<text x="524" y="380" font-size="8.2" fill="#A4A1A0">Basic Programming - 4 S…</text>
 <text x="348" y="402" font-size="8" fill="#69696F">+15 more</text>
 <line x1="40" y1="406" x2="680" y2="406" stroke="#303035" stroke-width="1" opacity="0.6"/>
 <text x="40" y="424" font-size="7.5" fill="#69696F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">prathamkashyap / competitive-programming</text>

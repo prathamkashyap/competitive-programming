@@ -44,6 +44,234 @@
         "Python3": 123,
         "Pandas": 15
       },
+      "topic_problem_counts": {
+        "advanced": [
+          {
+            "tagName": "Dynamic Programming",
+            "tagSlug": "dynamic-programming",
+            "problemsSolved": 99
+          },
+          {
+            "tagName": "Backtracking",
+            "tagSlug": "backtracking",
+            "problemsSolved": 24
+          },
+          {
+            "tagName": "Divide and Conquer",
+            "tagSlug": "divide-and-conquer",
+            "problemsSolved": 19
+          },
+          {
+            "tagName": "Union-Find",
+            "tagSlug": "union-find",
+            "problemsSolved": 19
+          },
+          {
+            "tagName": "Segment Tree",
+            "tagSlug": "segment-tree",
+            "problemsSolved": 12
+          },
+          {
+            "tagName": "Game Theory",
+            "tagSlug": "game-theory",
+            "problemsSolved": 10
+          },
+          {
+            "tagName": "Monotonic Stack",
+            "tagSlug": "monotonic-stack",
+            "problemsSolved": 9
+          },
+          {
+            "tagName": "Trie",
+            "tagSlug": "trie",
+            "problemsSolved": 9
+          },
+          {
+            "tagName": "Binary Indexed Tree",
+            "tagSlug": "binary-indexed-tree",
+            "problemsSolved": 5
+          },
+          {
+            "tagName": "Data Stream",
+            "tagSlug": "data-stream",
+            "problemsSolved": 4
+          },
+          {
+            "tagName": "Shortest Path",
+            "tagSlug": "shortest-path",
+            "problemsSolved": 4
+          },
+          {
+            "tagName": "Topological Sort",
+            "tagSlug": "topological-sort",
+            "problemsSolved": 4
+          },
+          {
+            "tagName": "Monotonic Queue",
+            "tagSlug": "monotonic-queue",
+            "problemsSolved": 3
+          },
+          {
+            "tagName": "Quickselect",
+            "tagSlug": "quickselect",
+            "problemsSolved": 2
+          },
+          {
+            "tagName": "Bitmask",
+            "tagSlug": "bitmask",
+            "problemsSolved": 1
+          },
+          {
+            "tagName": "Rolling Hash",
+            "tagSlug": "rolling-hash",
+            "problemsSolved": 1
+          },
+          {
+            "tagName": "Suffix Array",
+            "tagSlug": "suffix-array",
+            "problemsSolved": 1
+          }
+        ],
+        "intermediate": [
+          {
+            "tagName": "Math",
+            "tagSlug": "math",
+            "problemsSolved": 123
+          },
+          {
+            "tagName": "Hash Table",
+            "tagSlug": "hash-table",
+            "problemsSolved": 121
+          },
+          {
+            "tagName": "Greedy",
+            "tagSlug": "greedy",
+            "problemsSolved": 59
+          },
+          {
+            "tagName": "Depth-First Search",
+            "tagSlug": "depth-first-search",
+            "problemsSolved": 55
+          },
+          {
+            "tagName": "Binary Search",
+            "tagSlug": "binary-search",
+            "problemsSolved": 51
+          },
+          {
+            "tagName": "Breadth-First Search",
+            "tagSlug": "breadth-first-search",
+            "problemsSolved": 47
+          },
+          {
+            "tagName": "Bit Manipulation",
+            "tagSlug": "bit-manipulation",
+            "problemsSolved": 41
+          },
+          {
+            "tagName": "Tree",
+            "tagSlug": "tree",
+            "problemsSolved": 41
+          },
+          {
+            "tagName": "Binary Tree",
+            "tagSlug": "binary-tree",
+            "problemsSolved": 36
+          },
+          {
+            "tagName": "Sliding Window",
+            "tagSlug": "sliding-window",
+            "problemsSolved": 27
+          },
+          {
+            "tagName": "Recursion",
+            "tagSlug": "recursion",
+            "problemsSolved": 20
+          },
+          {
+            "tagName": "Graph Theory",
+            "tagSlug": "graph",
+            "problemsSolved": 19
+          },
+          {
+            "tagName": "Design",
+            "tagSlug": "design",
+            "problemsSolved": 18
+          },
+          {
+            "tagName": "Ordered Set",
+            "tagSlug": "ordered-set",
+            "problemsSolved": 12
+          },
+          {
+            "tagName": "Brainteaser",
+            "tagSlug": "brainteaser",
+            "problemsSolved": 4
+          },
+          {
+            "tagName": "Iterator",
+            "tagSlug": "iterator",
+            "problemsSolved": 1
+          },
+          {
+            "tagName": "Randomized",
+            "tagSlug": "randomized",
+            "problemsSolved": 1
+          }
+        ],
+        "fundamental": [
+          {
+            "tagName": "Array",
+            "tagSlug": "array",
+            "problemsSolved": 326
+          },
+          {
+            "tagName": "String",
+            "tagSlug": "string",
+            "problemsSolved": 145
+          },
+          {
+            "tagName": "Sorting",
+            "tagSlug": "sorting",
+            "problemsSolved": 71
+          },
+          {
+            "tagName": "Two Pointers",
+            "tagSlug": "two-pointers",
+            "problemsSolved": 58
+          },
+          {
+            "tagName": "Matrix",
+            "tagSlug": "matrix",
+            "problemsSolved": 40
+          },
+          {
+            "tagName": "Stack",
+            "tagSlug": "stack",
+            "problemsSolved": 39
+          },
+          {
+            "tagName": "Simulation",
+            "tagSlug": "simulation",
+            "problemsSolved": 37
+          },
+          {
+            "tagName": "Linked List",
+            "tagSlug": "linked-list",
+            "problemsSolved": 28
+          },
+          {
+            "tagName": "Enumeration",
+            "tagSlug": "enumeration",
+            "problemsSolved": 21
+          },
+          {
+            "tagName": "Queue",
+            "tagSlug": "queue",
+            "problemsSolved": 7
+          }
+        ]
+      },
       "recent_ac": [
         "Replace All Digits with Characters",
         "Maximum Product of Three Elements After One Replacement",
@@ -55,7 +283,7 @@
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-13T11:04:20.199673+00:00",
+    "retrieved_at": "2026-12-13T14:51:15.659780+00:00",
     "status": "success",
     "error": null
   },
@@ -74,7 +302,7 @@
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-13T11:04:22.785315+00:00",
+    "retrieved_at": "2026-12-13T14:51:18.421135+00:00",
     "status": "success",
     "error": null
   },
@@ -100,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-13T11:04:23.358713+00:00",
+    "retrieved_at": "2026-12-13T14:51:18.917998+00:00",
     "status": "success",
     "error": null
   },
@@ -125,19 +353,19 @@
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66312
+          "rank": 66313
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234527
+          "rank": 234532
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357081
+          "rank": 357092
         },
         "Sql": {
           "stars": 5,
@@ -175,15 +403,15 @@
           "score": 14709.000000000002
         },
         "Python": {
-          "rank": 357081,
+          "rank": 357092,
           "score": 405.0
         },
         "C++": {
-          "rank": 66312,
+          "rank": 66313,
           "score": 425.0
         },
         "Java": {
-          "rank": 234527,
+          "rank": 234532,
           "score": 258.0
         },
         "Data Structures": {
@@ -195,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211174,
+          "rank": 1211177,
           "score": 60.0
         }
       },
@@ -206,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-13T11:04:23.894748+00:00",
+    "retrieved_at": "2026-12-13T14:51:19.679075+00:00",
     "status": "success",
     "error": null
   },
@@ -220,34 +448,34 @@
       "submissions": 390,
       "contest_rating": 0,
       "badges": [
-        "Data Structures - 1 Star",
-        "Data Structures - 2 Stars",
-        "Data Structures - 3 Stars",
-        "Algorithms - 1 Star",
-        "Algorithms - 2 Stars",
-        "Algorithms - 3 Stars",
-        "Algorithms - 4 Stars",
+        "Math - 1 Star",
+        "Math - 2 Stars",
         "Basic Programming - 1 Star",
         "Basic Programming - 2 Stars",
         "Basic Programming - 3 Stars",
         "Basic Programming - 4 Stars",
         "Basic Programming - 5 Stars",
         "Basic Programming - 6 Stars",
-        "Math - 1 Star",
-        "Math - 2 Stars",
         "Novice",
         "Amateur",
         "Explorer",
         "Elite",
         "Master",
-        "C++ language"
+        "Algorithms - 1 Star",
+        "Algorithms - 2 Stars",
+        "Algorithms - 3 Stars",
+        "Algorithms - 4 Stars",
+        "C++ language",
+        "Data Structures - 1 Star",
+        "Data Structures - 2 Stars",
+        "Data Structures - 3 Stars"
       ],
       "badges_count": 21
     },
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-13T11:04:25.757432+00:00",
+    "retrieved_at": "2026-12-13T14:51:21.574474+00:00",
     "status": "success",
     "error": null
   },
@@ -272,7 +500,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-13T11:04:26.966240+00:00",
+    "retrieved_at": "2026-12-13T14:51:22.596586+00:00",
     "status": "success",
     "error": null
   }

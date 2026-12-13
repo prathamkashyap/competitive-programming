@@ -35,13 +35,90 @@
 <text x="40" y="66" font-size="9.5" fill="#A4A1A0"><a href="https://leetcode.com/u/prathamkashyap">@prathamkashyap · leetcode.com/u/prathamkashyap</a></text>
 <text x="860" y="44" font-size="8.5" fill="#D6B36A" font-weight="700" text-anchor="end" letter-spacing="1.6">SUCCESS</text>
 <text x="860" y="60" font-size="8.5" fill="#F0D9A2" font-weight="700" text-anchor="end" letter-spacing="1.6">LIVE</text>
-<text x="860" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 11:04 UTC</text>
+<text x="860" y="76" font-size="8.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">2026-12-13 14:51 UTC</text>
 <line x1="40" y1="88" x2="860" y2="88" stroke="#303035" stroke-width="1" opacity="0.9"/>
-<circle cx="450" cy="350" r="194" fill="none" stroke="#303035" stroke-width="1"/>
-<circle cx="450" cy="350" r="126" fill="none" stroke="#303035" stroke-width="1"/>
-<text x="450" y="344" font-size="20" fill="#A4A1A0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">Topic data unavailable</text>
-<text x="450" y="368" font-size="9" fill="#69696F" text-anchor="middle">This run returned no tag problem counts.</text>
-<text x="450" y="384" font-size="9" fill="#69696F" text-anchor="middle">No stale or fabricated segments are shown.</text>
+<path d="M450,156 A194,194 0 0 1 550.6,515.88 L539.2,497.06 A172,172 0 0 0 450,178 Z" fill="#5FA88A" opacity="1"><title>Advanced · Dynamic Programming · 99</title></path>
+<path d="M547.11,517.95 A194,194 0 0 1 429.63,542.93 L431.94,521.05 A172,172 0 0 0 536.1,498.9 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Backtracking · 24</title></path>
+<path d="M425.6,542.46 A194,194 0 0 1 336.58,507.39 L349.44,489.54 A172,172 0 0 0 428.36,520.63 Z" fill="#5FA88A" opacity="0.66"><title>Advanced · Divide and Conquer · 19</title></path>
+<path d="M333.31,504.98 A194,194 0 0 1 273.43,430.37 L293.45,421.25 A172,172 0 0 0 346.54,487.41 Z" fill="#5FA88A" opacity="1"><title>Advanced · Union-Find · 19</title></path>
+<path d="M271.78,426.65 A194,194 0 0 1 256.81,367.72 L278.72,365.71 A172,172 0 0 0 291.99,417.96 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Segment Tree · 12</title></path>
+<path d="M256.48,363.67 A194,194 0 0 1 259.56,313.03 L281.15,317.22 A172,172 0 0 0 278.43,362.12 Z" fill="#5FA88A" opacity="0.66"><title>Advanced · Game Theory · 10</title></path>
+<path d="M260.37,309.05 A194,194 0 0 1 275.21,265.84 L295.03,275.38 A172,172 0 0 0 281.88,313.69 Z" fill="#5FA88A" opacity="1"><title>Advanced · Monotonic Stack · 9</title></path>
+<path d="M277.01,262.2 A194,194 0 0 1 302.34,224.18 L319.08,238.45 A172,172 0 0 0 296.62,272.16 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Trie · 9</title></path>
+<path d="M305,221.11 A194,194 0 0 1 323.1,203.26 L337.49,219.9 A172,172 0 0 0 321.45,235.73 Z" fill="#5FA88A" opacity="0.66"><title>Advanced · Binary Indexed Tree · 5</title></path>
+<path d="M326.2,200.64 A194,194 0 0 1 342.52,188.49 L354.71,206.81 A172,172 0 0 0 340.24,217.57 Z" fill="#5FA88A" opacity="1"><title>Advanced · Data Stream · 4</title></path>
+<path d="M345.93,186.28 A194,194 0 0 1 363.64,176.28 L373.44,195.98 A172,172 0 0 0 357.73,204.84 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Shortest Path · 4</title></path>
+<path d="M367.3,174.51 A194,194 0 0 1 386.13,166.81 L393.37,187.59 A172,172 0 0 0 376.68,194.41 Z" fill="#5FA88A" opacity="0.66"><title>Advanced · Topological Sort · 4</title></path>
+<path d="M389.98,165.52 A194,194 0 0 1 404.67,161.37 L409.81,182.76 A172,172 0 0 0 396.79,186.44 Z" fill="#5FA88A" opacity="1"><title>Advanced · Monotonic Queue · 3</title></path>
+<path d="M408.63,160.46 A194,194 0 0 1 418.62,158.55 L422.18,180.26 A172,172 0 0 0 413.32,181.96 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Quickselect · 2</title></path>
+<path d="M422.64,157.94 A194,194 0 0 1 427.68,157.29 L430.21,179.14 A172,172 0 0 0 425.74,179.72 Z" fill="#5FA88A" opacity="0.66"><title>Advanced · Bitmask · 1</title></path>
+<path d="M431.73,156.86 A194,194 0 0 1 436.8,156.45 L438.29,178.4 A172,172 0 0 0 433.8,178.76 Z" fill="#5FA88A" opacity="1"><title>Advanced · Rolling Hash · 1</title></path>
+<path d="M440.85,156.22 A194,194 0 0 1 445.94,156.04 L446.4,178.04 A172,172 0 0 0 441.89,178.19 Z" fill="#5FA88A" opacity="0.82"><title>Advanced · Suffix Array · 1</title></path>
+<path d="M450,190 A160,160 0 0 1 591,274.37 L571.61,284.77 A138,138 0 0 0 450,212 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Math · 123</title></path>
+<path d="M592.55,277.34 A160,160 0 0 1 582.99,438.96 L564.71,426.72 A138,138 0 0 0 572.95,287.33 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Hash Table · 121</title></path>
+<path d="M581.1,441.72 A160,160 0 0 1 518.59,494.55 L509.16,474.68 A138,138 0 0 0 563.07,429.11 Z" fill="#8E7CC3" opacity="0.66"><title>Intermediate · Greedy · 59</title></path>
+<path d="M515.54,495.96 A160,160 0 0 1 440.38,509.71 L441.7,487.75 A138,138 0 0 0 506.53,475.89 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Depth-First Search · 55</title></path>
+<path d="M437.04,509.47 A160,160 0 0 1 369.35,488.19 L380.44,469.19 A138,138 0 0 0 438.82,487.55 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Binary Search · 51</title></path>
+<path d="M366.48,486.47 A160,160 0 0 1 318.81,441.59 L336.85,429 A138,138 0 0 0 377.96,467.7 Z" fill="#8E7CC3" opacity="0.66"><title>Intermediate · Breadth-First Search · 47</title></path>
+<path d="M316.92,438.82 A160,160 0 0 1 294.18,386.33 L315.6,381.33 A138,138 0 0 0 335.22,426.61 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Bit Manipulation · 41</title></path>
+<path d="M293.45,383.06 A160,160 0 0 1 291.83,325.87 L313.58,329.19 A138,138 0 0 0 314.98,378.51 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Tree · 41</title></path>
+<path d="M292.37,322.56 A160,160 0 0 1 308.67,274.99 L328.11,285.3 A138,138 0 0 0 314.04,326.34 Z" fill="#8E7CC3" opacity="0.66"><title>Intermediate · Binary Tree · 36</title></path>
+<path d="M310.28,272.04 A160,160 0 0 1 332.46,241.45 L348.62,256.37 A138,138 0 0 0 329.49,282.76 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Sliding Window · 27</title></path>
+<path d="M334.76,239.01 A160,160 0 0 1 355.89,220.61 L368.83,238.4 A138,138 0 0 0 350.6,254.27 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Recursion · 20</title></path>
+<path d="M358.62,218.66 A160,160 0 0 1 381.66,205.33 L391.06,225.22 A138,138 0 0 0 371.18,236.72 Z" fill="#8E7CC3" opacity="0.66"><title>Intermediate · Graph Theory · 19</title></path>
+<path d="M384.7,203.93 A160,160 0 0 1 408.47,195.48 L414.18,216.73 A138,138 0 0 0 393.68,224.01 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Design · 18</title></path>
+<path d="M411.72,194.65 A160,160 0 0 1 428.25,191.49 L431.24,213.28 A138,138 0 0 0 416.98,216.01 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Ordered Set · 12</title></path>
+<path d="M431.57,191.06 A160,160 0 0 1 437.15,190.52 L438.92,212.45 A138,138 0 0 0 434.1,212.92 Z" fill="#8E7CC3" opacity="0.66"><title>Intermediate · Brainteaser · 4</title></path>
+<path d="M440.5,190.28 A160,160 0 0 1 441.9,190.21 L443.01,212.18 A138,138 0 0 0 441.8,212.24 Z" fill="#8E7CC3" opacity="1"><title>Intermediate · Iterator · 1</title></path>
+<path d="M445.25,190.07 A160,160 0 0 1 446.65,190.04 L447.11,212.03 A138,138 0 0 0 445.9,212.06 Z" fill="#8E7CC3" opacity="0.82"><title>Intermediate · Randomized · 1</title></path>
+<path d="M450,224 A126,126 0 0 1 518.71,455.62 L506.71,437.18 A104,104 0 0 0 450,246 Z" fill="#C99A4B" opacity="1"><title>Fundamental · Array · 326</title></path>
+<path d="M516.48,457.03 A126,126 0 0 1 380.43,455.05 L392.57,436.71 A104,104 0 0 0 504.88,438.34 Z" fill="#C99A4B" opacity="0.82"><title>Fundamental · String · 145</title></path>
+<path d="M378.24,453.57 A126,126 0 0 1 334.26,399.8 L354.47,391.1 A104,104 0 0 0 390.77,435.49 Z" fill="#C99A4B" opacity="0.66"><title>Fundamental · Sorting · 71</title></path>
+<path d="M333.24,397.36 A126,126 0 0 1 324.32,341.07 L346.26,342.63 A104,104 0 0 0 353.63,389.09 Z" fill="#C99A4B" opacity="1"><title>Fundamental · Two Pointers · 58</title></path>
+<path d="M324.53,338.44 A126,126 0 0 1 334.27,300.17 L354.48,308.87 A104,104 0 0 0 346.44,340.45 Z" fill="#C99A4B" opacity="0.82"><title>Fundamental · Matrix · 40</title></path>
+<path d="M335.34,297.75 A126,126 0 0 1 356.48,265.56 L372.81,280.31 A104,104 0 0 0 355.36,306.88 Z" fill="#C99A4B" opacity="0.66"><title>Fundamental · Stack · 39</title></path>
+<path d="M358.27,263.62 A126,126 0 0 1 386.92,240.93 L397.93,259.97 A104,104 0 0 0 374.28,278.7 Z" fill="#C99A4B" opacity="1"><title>Fundamental · Simulation · 37</title></path>
+<path d="M389.22,239.63 A126,126 0 0 1 414.8,229.02 L420.95,250.14 A104,104 0 0 0 399.83,258.9 Z" fill="#C99A4B" opacity="0.82"><title>Fundamental · Linked List · 28</title></path>
+<path d="M417.34,228.31 A126,126 0 0 1 437.8,224.59 L439.93,246.49 A104,104 0 0 0 423.04,249.55 Z" fill="#C99A4B" opacity="0.66"><title>Fundamental · Enumeration · 21</title></path>
+<path d="M440.43,224.36 A126,126 0 0 1 447.36,224.03 L447.82,246.02 A104,104 0 0 0 442.1,246.3 Z" fill="#C99A4B" opacity="1"><title>Fundamental · Queue · 7</title></path>
+<text x="450" y="320" font-size="8" fill="#D6B36A" text-anchor="middle" letter-spacing="2.4">LEETCODE</text>
+<text x="450" y="356" font-size="48" fill="#F5F2EC" font-weight="700" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif">1,674</text>
+<text x="450" y="376" font-size="8" fill="#A4A1A0" text-anchor="middle" letter-spacing="1.6">TOPIC-TAGGED SOLVES</text>
+<text x="450" y="392" font-size="7.5" fill="#69696F" text-anchor="middle">not unique problems</text>
+<circle cx="70" cy="557" r="4" fill="#5FA88A"/>
+<text x="82" y="560" font-size="8.5" fill="#A4A1A0" letter-spacing="1.4">ADVANCED</text>
+<circle cx="350" cy="557" r="4" fill="#8E7CC3"/>
+<text x="362" y="560" font-size="8.5" fill="#A4A1A0" letter-spacing="1.4">INTERMEDIATE</text>
+<circle cx="630" cy="557" r="4" fill="#C99A4B"/>
+<text x="642" y="560" font-size="8.5" fill="#A4A1A0" letter-spacing="1.4">FUNDAMENTAL</text>
+<text x="70" y="596" font-size="26" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">226</text>
+<text x="70" y="614" font-size="7.5" fill="#69696F" letter-spacing="1.2">17 TOPICS</text>
+<text x="70" y="634" font-size="8.5" fill="#A4A1A0">Dynamic Programming · 99</text>
+<text x="350" y="596" font-size="26" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">676</text>
+<text x="350" y="614" font-size="7.5" fill="#69696F" letter-spacing="1.2">17 TOPICS</text>
+<text x="350" y="634" font-size="8.5" fill="#A4A1A0">Math · 123</text>
+<text x="630" y="596" font-size="26" fill="#F5F2EC" font-weight="700" font-family="Georgia, 'Times New Roman', serif">772</text>
+<text x="630" y="614" font-size="7.5" fill="#69696F" letter-spacing="1.2">10 TOPICS</text>
+<text x="630" y="634" font-size="8.5" fill="#A4A1A0">Array · 326</text>
+<text x="70" y="690" font-size="8.5" fill="#D6B36A" font-weight="700" letter-spacing="2">TOP 3 TOPICS</text>
+<text x="70" y="720" font-size="16" fill="#D6B36A" font-family="Georgia, 'Times New Roman', serif">01</text>
+<text x="112" y="720" font-size="12" fill="#F5F2EC">Array</text>
+<text x="420" y="720" font-size="8" fill="#69696F" letter-spacing="1">Fundamental</text>
+<text x="828" y="720" font-size="11" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">326 · 19.5%</text>
+<line x1="112" y1="730" x2="828" y2="730" stroke="#303035" stroke-width="1" opacity="0.6"/>
+<line x1="112" y1="730" x2="251.44" y2="730" stroke="#C99A4B" stroke-width="1.6" opacity="0.9"/>
+<text x="70" y="766" font-size="16" fill="#D6B36A" font-family="Georgia, 'Times New Roman', serif">02</text>
+<text x="112" y="766" font-size="12" fill="#F5F2EC">String</text>
+<text x="420" y="766" font-size="8" fill="#69696F" letter-spacing="1">Fundamental</text>
+<text x="828" y="766" font-size="11" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">145 · 8.7%</text>
+<line x1="112" y1="776" x2="828" y2="776" stroke="#303035" stroke-width="1" opacity="0.6"/>
+<line x1="112" y1="776" x2="174.02" y2="776" stroke="#C99A4B" stroke-width="1.6" opacity="0.9"/>
+<text x="70" y="812" font-size="16" fill="#D6B36A" font-family="Georgia, 'Times New Roman', serif">03</text>
+<text x="112" y="812" font-size="12" fill="#F5F2EC">Math</text>
+<text x="420" y="812" font-size="8" fill="#69696F" letter-spacing="1">Intermediate</text>
+<text x="828" y="812" font-size="11" fill="#F5F2EC" text-anchor="end" font-family="Georgia, 'Times New Roman', serif">123 · 7.3%</text>
+<line x1="112" y1="822" x2="828" y2="822" stroke="#303035" stroke-width="1" opacity="0.6"/>
+<line x1="112" y1="822" x2="164.61" y2="822" stroke="#8E7CC3" stroke-width="1.6" opacity="0.9"/>
 <line x1="40" y1="926" x2="860" y2="926" stroke="#303035" stroke-width="1" opacity="0.6"/>
 <text x="40" y="944" font-size="7.5" fill="#69696F" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">prathamkashyap / competitive-programming</text>
 <text x="860" y="944" font-size="7.5" fill="#69696F" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">independent platform figures · counts never combined</text>
