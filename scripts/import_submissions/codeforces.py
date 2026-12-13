@@ -247,14 +247,19 @@ class CodeforcesClient:
         count: int = CODEFORCES_DEFAULT_PAGE_SIZE,
         include_sources: bool = True,
     ) -> List[Dict[str, Any]]:
-        """Fetch one page of submissions for the configured handle."""
+        """
+        Fetch one page of submissions for the configured handle.
+
+        ``from_index`` stays zero-based internally; the Codeforces API requires
+        a one-based ``from`` offset, so the translation happens here.
+        """
         if from_index < 0:
             raise ValueError("from_index must be non-negative")
         if count <= 0:
             raise ValueError("count must be positive")
         params: Dict[str, Any] = {
             "handle": self.handle,
-            "from": from_index,
+            "from": from_index + 1,
             "count": count,
         }
         if include_sources:
