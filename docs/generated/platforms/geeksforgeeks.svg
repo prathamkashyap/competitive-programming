@@ -19,37 +19,37 @@
 <line x1="252.12" y1="195.88" x2="246.47" y2="201.53" stroke="#2F8D46" stroke-width="1" opacity="0.5"/>
 <line x1="274.24" y1="228.97" x2="266.84" y2="232.03" stroke="#2F8D46" stroke-width="1" opacity="0.5"/>
 <line x1="282" y1="268" x2="274" y2="268" stroke="#2F8D46" stroke-width="1" opacity="0.5"/>
-<text x="180" y="248" font-size="68" fill="#16261B" font-weight="700" text-anchor="middle">958</text>
+<text x="180" y="248" font-size="68" fill="#16261B" font-weight="700" text-anchor="middle">974</text>
 <text x="180" y="272" font-size="8.5" fill="#2F8D46" text-anchor="middle" letter-spacing="2">CODING SCORE</text>
-<text x="180" y="294" font-size="9.5" fill="#5F7065" text-anchor="middle">242 problems solved</text>
+<text x="180" y="294" font-size="9.5" fill="#5F7065" text-anchor="middle">246 problems solved</text>
 <text x="392" y="138" font-size="7.5" fill="#5F7065" letter-spacing="1.6">DIFFICULTY DISTRIBUTION</text>
 <rect x="400" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="400" y="270.85" width="42" height="11.15" fill="#9DBFA6" rx="3"/>
+<rect x="400" y="270.92" width="42" height="11.08" fill="#9DBFA6" rx="3"/>
 <text x="421" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">BASIC</text>
 <text x="421" y="314" font-size="10" fill="#16261B" text-anchor="middle">12</text>
 <rect x="474" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="474" y="230.87" width="42" height="51.13" fill="#7CB98A" rx="3"/>
+<rect x="474" y="229.38" width="42" height="52.62" fill="#7CB98A" rx="3"/>
 <text x="495" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">EASY</text>
-<text x="495" y="314" font-size="10" fill="#16261B" text-anchor="middle">55</text>
+<text x="495" y="314" font-size="10" fill="#16261B" text-anchor="middle">57</text>
 <rect x="548" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
 <rect x="548" y="150" width="42" height="132" fill="#2F8D46" rx="3"/>
 <text x="569" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">MEDIUM</text>
-<text x="569" y="314" font-size="10" fill="#16261B" text-anchor="middle">142</text>
+<text x="569" y="314" font-size="10" fill="#16261B" text-anchor="middle">143</text>
 <rect x="622" y="150" width="42" height="132" fill="#EAF3EC" rx="3" stroke="#D8E2DA" stroke-width="1"/>
-<rect x="622" y="251.32" width="42" height="30.68" fill="#1F6B33" rx="3"/>
+<rect x="622" y="250.62" width="42" height="31.38" fill="#1F6B33" rx="3"/>
 <text x="643" y="298" font-size="7" fill="#5F7065" text-anchor="middle" letter-spacing="0.8">HARD</text>
-<text x="643" y="314" font-size="10" fill="#16261B" text-anchor="middle">33</text>
+<text x="643" y="314" font-size="10" fill="#16261B" text-anchor="middle">34</text>
 <line x1="36" y1="330" x2="684" y2="330" stroke="#D8E2DA" stroke-width="1"/>
 <text x="36" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">ACTIVE DAYS</text>
-<text x="36" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="36" y="372" font-size="14" fill="#16261B" font-weight="700">96</text>
 <text x="148" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">CURRENT STREAK</text>
-<text x="148" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="148" y="372" font-size="14" fill="#16261B" font-weight="700">96</text>
 <text x="260" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">LONGEST STREAK</text>
-<text x="260" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="260" y="372" font-size="14" fill="#16261B" font-weight="700">96</text>
 <text x="372" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">POTD SOLVED</text>
-<text x="372" y="372" font-size="14" fill="#16261B" font-weight="700">95</text>
+<text x="372" y="372" font-size="14" fill="#16261B" font-weight="700">96</text>
 <text x="484" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">MONTHLY SCORE</text>
-<text x="484" y="372" font-size="14" fill="#16261B" font-weight="700">78</text>
+<text x="484" y="372" font-size="14" fill="#16261B" font-weight="700">94</text>
 <text x="596" y="352" font-size="6.8" fill="#5F7065" letter-spacing="0.8">2026 SUBMISSIONS</text>
-<text x="596" y="372" font-size="14" fill="#16261B" font-weight="700">240</text>
+<text x="596" y="372" font-size="14" fill="#16261B" font-weight="700">243</text>
 </svg>

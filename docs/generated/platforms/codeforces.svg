@@ -28,6 +28,6 @@
 <text x="680" y="170" font-size="8" fill="#7E93A8" text-anchor="end" letter-spacing="1.6">MAXIMUM RATING</text>
 <text x="680" y="190" font-size="7.5" fill="#7E93A8" text-anchor="end" letter-spacing="1">MAX RANK NEWBIE</text>
 <line x1="520" y1="250" x2="680" y2="250" stroke="#22374B" stroke-width="1"/>
-<text x="680" y="330" font-size="52" fill="#F5F2EC" font-weight="700" text-anchor="end">477</text>
+<text x="680" y="330" font-size="52" fill="#F5F2EC" font-weight="700" text-anchor="end">479</text>
 <text x="680" y="350" font-size="8" fill="#1F8ACB" text-anchor="end" letter-spacing="1.8">PROBLEMS SOLVED</text>
 </svg>
