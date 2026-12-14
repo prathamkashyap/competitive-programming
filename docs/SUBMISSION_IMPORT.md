@@ -38,6 +38,24 @@ account export, respect authentication and platform restrictions, and never
 bypass anti-bot protections, paywalls, or access controls. Browser cookies,
 session tokens, and passwords must never be committed.
 
+### Local LeetCode session export (`scripts/import_leetcode.py`)
+
+LeetCode does not provide an official developer API key or bulk submission
+download, so it remains `blocked pending verification` for automated GitHub
+Actions runs. To archive your own accepted LeetCode submissions from your Mac
+into `submissions/leetcode/` and `data/submissions/leetcode.json` without
+storing cookies in GitHub Actions or git:
+
+```bash
+export LEETCODE_SESSION="<from browser DevTools>"
+export LEETCODE_CSRF_TOKEN="<optional csrftoken from browser DevTools>"
+python3 scripts/import_leetcode.py --dry-run --max-pages 1
+python3 scripts/import_leetcode.py
+```
+
+Cookies are held in memory only and never written to disk. Subsequent runs are
+incremental against `data/submissions/leetcode.json`.
+
 ---
 
 ## Codeforces connector

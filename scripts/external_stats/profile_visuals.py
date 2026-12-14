@@ -36,9 +36,14 @@ MONO = "ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"
 SANS = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 
 TIER_COLORS = {
-    "advanced": "#FFA116",
-    "intermediate": "#9A7BFF",
-    "fundamental": "#46B3A4",
+    "advanced": "#4ADE80",
+    "intermediate": "#8B7BFF",
+    "fundamental": "#FFA116",
+}
+TIER_ALT_COLORS = {
+    "advanced": "#22C55E",
+    "intermediate": "#705CF6",
+    "fundamental": "#F07C0A",
 }
 TIER_ORDER = ("advanced", "intermediate", "fundamental")
 
@@ -1017,86 +1022,284 @@ def top_topics(topics: Dict[str, List[Dict[str, Any]]], limit: int = 3) -> List[
     return ranked[:limit]
 
 
+def _ring_arc_path(
+    cx: float,
+    cy: float,
+    r_out: float,
+    r_in: float,
+    start_deg: float,
+    end_deg: float,
+) -> str:
+    a0 = math.radians(start_deg)
+    a1 = math.radians(end_deg)
+    x1_out = cx + r_out * math.cos(a0)
+    y1_out = cy + r_out * math.sin(a0)
+    x2_out = cx + r_out * math.cos(a1)
+    y2_out = cy + r_out * math.sin(a1)
+    x2_in = cx + r_in * math.cos(a1)
+    y2_in = cy + r_in * math.sin(a1)
+    x1_in = cx + r_in * math.cos(a0)
+    y1_in = cy + r_in * math.sin(a0)
+    large = 1 if (end_deg - start_deg) > 180.0 else 0
+    return (
+        "M%.2f %.2fA%s %s 0 %d 1 %.2f %.2fL%.2f %.2fA%s %s 0 %d 0 %.2f %.2fZ"
+        % (
+            x1_out, y1_out, _n(r_out), _n(r_out), large, x2_out, y2_out,
+            x2_in, y2_in, _n(r_in), _n(r_in), large, x1_in, y1_in,
+        )
+    )
+
+
+def _wrap_topic_name(name: str) -> List[str]:
+    if len(name) <= 16 or " " not in name:
+        return [name]
+    mid = len(name) / 2.0
+    spaces = [idx for idx, ch in enumerate(name) if ch == " "]
+    split_idx = min(spaces, key=lambda idx: abs(idx - mid))
+    left = name[:split_idx].strip()
+    right = name[split_idx + 1:].strip()
+    if not left or not right:
+        return [name]
+    return [left, right]
+
+
 def _render_mastery(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
     W, H = 1120, 660
     BG = "#0B0908"
     ORANGE, CREAM, MUTED_M = "#FFA116", "#F5F2EC", "#8A7A63"
-
-    body = [
-        _r(0, 0, W, H, BG, rx=20),
-        _r(0.5, 0.5, W - 1, H - 1, "none", rx=20, stroke="#2A2118", stroke_width=1),
-        _logo("leetcode", 40, 34, 24, ORANGE),
-        _t(70, 54, "Topic & Skill Mastery", size=24, fill=CREAM, weight=700),
-    ]
-    body += _identity(entry, 40, 80)
+    TIER_SHORT = {"advanced": "adv", "intermediate": "int", "fundamental": "fun"}
+    RING_RADII = {
+        "advanced": (206.0, 180.0),
+        "intermediate": (168.0, 142.0),
+        "fundamental": (130.0, 104.0),
+    }
+    CX, CY = 610.0, 350.0
 
     topics = _normalize_topics(_metrics(entry))
     all_entries = [(tier, topic) for tier in TIER_ORDER for topic in topics.get(tier, [])]
     total = sum(topic["count"] for _, topic in all_entries)
-    maximum = max((topic["count"] for _, topic in all_entries), default=0)
 
     if total <= 0:
+        body = [
+            _r(0, 0, W, H, BG, rx=20),
+            _r(0.5, 0.5, W - 1, H - 1, "none", rx=20, stroke="#2A2118", stroke_width=1),
+            _logo("leetcode", 40, 34, 24, ORANGE),
+            _t(70, 54, "Topic & Skill Mastery", size=24, fill=CREAM, weight=700),
+        ]
+        body += _identity(entry, 40, 80)
         body.append(_t(40, 300, "Topic data unavailable", size=28, fill=MUTED_M))
         body.append(_t(40, 328, "This run returned no tag problem counts.", size=11, fill=MUTED_M))
         body.append(_t(40, 350, "No stale or fabricated topics are shown.", size=11, fill=MUTED_M))
         return W, H, _doc(W, H, "Topic and skill mastery", "LeetCode topic data unavailable.", body)
 
-    body.append(_t(1080, 62, "{:,}".format(total), size=36, fill=CREAM, anchor="end", weight=700))
-    body.append(_t(1080, 84, "TOPIC-TAGGED SOLVES", size=8.5, fill=ORANGE, anchor="end", spacing=1.8))
-    body.append(_t(1080, 100, "not unique problems", size=8, fill=MUTED_M, anchor="end"))
-    body.append(_l(40, 116, 1080, 116, "#2A2118", 1))
-
     summary = tier_summary(topics)
-    for column, tier in enumerate(TIER_ORDER):
-        x = 40 + column * 350
+    style = (
+        "<style>\n"
+        ".seg path{transition:opacity .18s ease, transform .18s ease;transform-origin:610px 350px;cursor:pointer}\n"
+        ".lbl{opacity:0;transition:opacity .15s ease;pointer-events:none}\n"
+        ".rings:hover .seg path{opacity:.22}\n"
+        ".rings .seg:hover path{opacity:1;transform:scale(1.025)}\n"
+        ".rings .seg:hover .lbl{opacity:1}\n"
+        ".rings:hover .def{opacity:0}\n"
+        ".def{transition:opacity .15s ease;pointer-events:none}\n"
+        "svg:has(.card-adv:hover) .seg:not(.adv) path,"
+        "svg:has(.card-int:hover) .seg:not(.int) path,"
+        "svg:has(.card-fun:hover) .seg:not(.fun) path{opacity:.18}\n"
+        "svg:has(.card-adv:hover) .def, svg:has(.card-int:hover) .def, svg:has(.card-fun:hover) .def{opacity:0}\n"
+        "svg:has(.card-adv:hover) .tl-adv, svg:has(.card-int:hover) .tl-int, svg:has(.card-fun:hover) .tl-fun{opacity:1}\n"
+        ".card{cursor:default}\n"
+        ".card rect.bgc{transition:fill .15s ease, stroke .15s ease}\n"
+        ".card:hover rect.bgc{fill:#1A1510}\n"
+        ".card-adv:hover rect.bgc{stroke:#4ADE80} .card-int:hover rect.bgc{stroke:#8B7BFF} .card-fun:hover rect.bgc{stroke:#FFA116}\n"
+        ".top:hover .bar{filter:brightness(1.25)}\n"
+        "</style>"
+    )
+    defs = (
+        style
+        + "\n<defs>\n"
+        '<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFA116" stop-opacity=".10"/><stop offset="1" stop-color="#FFA116" stop-opacity="0"/></radialGradient>\n'
+        '<radialGradient id="core" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#1C1610"/><stop offset="1" stop-color="#100D0A"/></radialGradient>\n'
+        "</defs>"
+    )
+
+    body = [
+        _r(0, 0, W, H, BG, rx=20),
+        _c(CX, CY, 300, "url(#glow)"),
+        _r(0.5, 0.5, W - 1, H - 1, "none", rx=20, stroke="#2A2118", stroke_width=1),
+        _logo("leetcode", 40, 34, 24, ORANGE),
+        _t(70, 54, "Topic & Skill Mastery", size=24, fill=CREAM, weight=700),
+    ]
+    body += _identity(entry, 40, 80)
+    body.append(_t(1080, 56, "HOVER A RING SEGMENT FOR EXACT COUNTS", size=9, fill=MUTED_M, anchor="end", spacing=1.2))
+    body.append(_t(1080, 72, "counts are topic associations, not unique problems", size=8, fill="#5E5244", anchor="end"))
+    body.append(_l(40, 100, 1080, 100, "#2A2118", 1))
+
+    for idx, tier in enumerate(TIER_ORDER):
+        short = TIER_SHORT[tier]
         color = TIER_COLORS[tier]
         info = summary[tier]
         entries = topics.get(tier, [])
-
-        body.append(_t(x, 146, tier.upper(), size=11, fill=color, weight=700, spacing=2.2))
-        body.append(_t(x, 180, "{:,}".format(info["total"]), size=30, fill=CREAM, weight=700))
-        top_text = (
-            "%d topics · top %s (%d)" % (info["topics"], info["top"]["name"], info["top"]["count"])
-            if info["top"]
-            else "0 topics"
+        card_y = 128 + idx * 152
+        tier_total = info["total"]
+        tier_pct = 100.0 * tier_total / total if total else 0.0
+        body.append('<g class="card card-%s"><rect class="bgc" x="40" y="%d" width="300" height="140" rx="14" fill="#14100C" stroke="#2A2118"/>' % (short, card_y))
+        body.append(_t(60, card_y + 28, tier.upper(), size=10, fill=color, weight=700, spacing=2))
+        body.append(_t(320, card_y + 28, "%.1f%% of total" % tier_pct, size=9, fill=MUTED_M, anchor="end"))
+        body.append(
+            '<text x="60" y="%d" font-size="32" font-weight="800" fill="%s">%s'
+            '<tspan font-size="10" font-weight="500" fill="#A8998A" dx="8">skill points · %d topics</tspan></text>'
+            % (card_y + 66, CREAM, "{:,}".format(tier_total), info["topics"])
         )
-        body.append(_t(x, 198, _truncate(top_text, 46), size=8, fill=MUTED_M))
+        if info["top"]:
+            top_name = escape(_truncate(info["top"]["name"], 22))
+            top_count = "{:,}".format(info["top"]["count"])
+            body.append(
+                '<text x="60" y="%d" font-size="9.5" fill="%s">Top skill '
+                '<tspan fill="#E9E1D6" font-weight="600" dx="4">%s</tspan>'
+                '<tspan fill="%s" font-weight="700" dx="6">%s</tspan></text>'
+                % (card_y + 90, MUTED_M, top_name, color, top_count)
+            )
+        else:
+            body.append(_t(60, card_y + 90, "No topics recorded", size=9.5, fill=MUTED_M))
 
-        tier_total = info["total"] or 1
-        cursor = x
-        for index, topic in enumerate(entries):
-            segment = 340 * topic["count"] / tier_total
-            body.append(_r(cursor, 212, segment, 7, color, opacity=(1.0, 0.8, 0.62)[index % 3]))
-            cursor += segment
+        nonzero = [t for t in entries if t["count"] > 0]
+        if nonzero and tier_total > 0:
+            n_bars = len(nonzero)
+            usable = max(10.0, 260.0 - max(0, n_bars - 1) * 1.0)
+            raw_widths = [max(0.60, usable * t["count"] / tier_total) for t in nonzero]
+            scale = usable / sum(raw_widths) if sum(raw_widths) > usable else 1.0
+            cursor = 60.0
+            for bar_idx, topic in enumerate(nonzero):
+                w = raw_widths[bar_idx] * scale
+                op = 1.0 - (0.52 * bar_idx / max(1, n_bars - 1)) if n_bars > 1 else 1.0
+                body.append(
+                    '<rect x="%.2f" y="%d" width="%.2f" height="8" rx="1.5" fill="%s" opacity="%.2f"><title>%s: %s</title></rect>'
+                    % (cursor, card_y + 106, w, color, op, escape(topic["name"]), "{:,}".format(topic["count"]))
+                )
+                cursor += w + 1.0
+        body.append(_t(60, card_y + 128, "topic split · hover card to isolate ring", size=7.5, fill="#5E5244", spacing=0.4))
+        body.append("</g>")
 
-        for index, topic in enumerate(entries):
-            row = 244 + index * 18
-            width = proportional_width(topic["count"], maximum, 340)
-            if width > 0:
-                body.append(_r(x, row - 10, width, 15, color, rx=3, opacity=0.14))
-            body.append(_t(x + 2, row, "%02d" % (index + 1), size=7, fill=MUTED_M))
-            body.append(_t(x + 24, row, topic["name"], size=9.5, fill=CREAM))
-            body.append(_t(x + 338, row, str(topic["count"]), size=9.5, fill=color, anchor="end"))
+    body.append('<g class="rings">')
+    body.append('<circle cx="610" cy="350" r="94" fill="url(#core)" stroke="#2A2118" pointer-events="none"/>')
+    for tier in TIER_ORDER:
+        r_out, r_in = RING_RADII[tier]
+        r_mid = (r_out + r_in) / 2.0
+        body.append('<circle cx="610" cy="350" r="%.1f" fill="none" stroke="#17120D" stroke-width="26"/>' % r_mid)
+
+    for tier in TIER_ORDER:
+        short = TIER_SHORT[tier]
+        r_out, r_in = RING_RADII[tier]
+        entries = [t for t in topics.get(tier, []) if t["count"] > 0]
+        tier_total = sum(t["count"] for t in entries)
+        if not entries or tier_total <= 0:
+            continue
+        n_seg = len(entries)
+        gap_deg = min(0.9, 120.0 / n_seg)
+        avail_deg = 360.0 - n_seg * gap_deg
+        cursor_deg = -90.0
+        for seg_idx, topic in enumerate(entries):
+            sweep_deg = avail_deg * topic["count"] / tier_total
+            start_deg = cursor_deg + gap_deg / 2.0
+            end_deg = start_deg + sweep_deg
+            cursor_deg += gap_deg + sweep_deg
+            fill = TIER_COLORS[tier] if seg_idx % 2 == 0 else TIER_ALT_COLORS[tier]
+            path_d = _ring_arc_path(CX, CY, r_out, r_in, start_deg, end_deg)
+            rank_num = seg_idx + 1
+            tier_pct = 100.0 * topic["count"] / tier_total
+            title_txt = "%s · %s: %s pts (#%d of %d)" % (
+                tier.title(), topic["name"], "{:,}".format(topic["count"]), rank_num, n_seg,
+            )
+            body.append('<g class="seg %s"><path d="%s" fill="%s"><title>%s</title></path>' % (
+                short, path_d, fill, escape(title_txt),
+            ))
+            lines = _wrap_topic_name(topic["name"])
+            body.append('<g class="lbl" text-anchor="middle">')
+            if len(lines) == 2:
+                body.append('<text x="610" y="312" font-size="9" font-weight="700" fill="%s" letter-spacing="2">%s</text>' % (TIER_COLORS[tier], tier.upper()))
+                body.append('<text x="610" y="338" font-size="17" font-weight="700" fill="%s">%s</text>' % (CREAM, escape(lines[0])))
+                body.append('<text x="610" y="358" font-size="17" font-weight="700" fill="%s">%s</text>' % (CREAM, escape(lines[1])))
+                body.append('<text x="610" y="390" font-size="22" font-weight="800" fill="%s">%s<tspan font-size="10" font-weight="500" fill="#A8998A" dx="4">pts</tspan></text>' % (TIER_COLORS[tier], "{:,}".format(topic["count"])))
+                body.append('<text x="610" y="408" font-size="8.5" fill="%s">#%d of %d · %.1f%% of tier</text>' % (MUTED_M, rank_num, n_seg, tier_pct))
+            else:
+                body.append('<text x="610" y="321" font-size="9" font-weight="700" fill="%s" letter-spacing="2">%s</text>' % (TIER_COLORS[tier], tier.upper()))
+                body.append('<text x="610" y="347" font-size="17" font-weight="700" fill="%s">%s</text>' % (CREAM, escape(lines[0])))
+                body.append('<text x="610" y="379" font-size="22" font-weight="800" fill="%s">%s<tspan font-size="10" font-weight="500" fill="#A8998A" dx="4">pts</tspan></text>' % (TIER_COLORS[tier], "{:,}".format(topic["count"])))
+                body.append('<text x="610" y="397" font-size="8.5" fill="%s">#%d of %d · %.1f%% of tier</text>' % (MUTED_M, rank_num, n_seg, tier_pct))
+            body.append("</g></g>")
+
+    body.append(
+        '<g class="def" text-anchor="middle">'
+        '<text x="610" y="354" font-size="38" font-weight="800" fill="%s">%s</text>'
+        '<text x="610" y="374" font-size="9" fill="%s" letter-spacing="1.8">TOTAL SKILL POINTS</text>'
+        "</g>" % (CREAM, "{:,}".format(total), ORANGE)
+    )
+    for tier in TIER_ORDER:
+        short = TIER_SHORT[tier]
+        info = summary[tier]
+        tier_pct = 100.0 * info["total"] / total if total else 0.0
+        body.append(
+            '<g class="lbl tl-%s" text-anchor="middle">'
+            '<text x="610" y="334" font-size="9" font-weight="700" fill="%s" letter-spacing="2">%s</text>'
+            '<text x="610" y="368" font-size="34" font-weight="800" fill="%s">%s</text>'
+            '<text x="610" y="386" font-size="8.5" fill="%s">%d topics · %.1f%% of total</text>'
+            "</g>" % (short, TIER_COLORS[tier], tier.upper(), CREAM, "{:,}".format(info["total"]), MUTED_M, info["topics"], tier_pct)
+        )
+    body.append("</g>")
+
+    for lx, tier in ((460, "advanced"), (570, "intermediate"), (680, "fundamental")):
+        body.append(_c(lx, 600, 5, TIER_COLORS[tier]))
+        body.append(_t(lx + 12, 603.5, tier.title(), size=10, fill="#A8998A"))
 
     ranked = top_topics(topics)
-    maximum_ranked = ranked[0]["count"] if ranked else 1
-    body.append(_t(40, 548, "TOP ASSOCIATIONS", size=8, fill=MUTED_M, spacing=1.6))
-    for index, item in enumerate(ranked):
-        x = 40 + index * 350
+    max_ranked = ranked[0]["count"] if ranked else 1
+    medals = ("#FFD36A", "#C9CED6", "#E8A36A")
+    body.append(_t(860, 150, "TOP 3 SKILLS", size=10, fill=MUTED_M, weight=700, spacing=2))
+    for idx, item in enumerate(ranked):
+        ry = 166 + idx * 74
         color = TIER_COLORS[item["tier"]]
-        body.append(_r(x, 560, 340, 58, "#141110", rx=8, stroke="#D6B36A" if index == 0 else "#2A2118", stroke_width=1))
-        body.append(_c(x + 24, 588, 13, "none", stroke=color, stroke_width=1.2))
-        body.append(_t(x + 24, 592, str(index + 1), size=12, fill=color, anchor="middle", weight=700))
-        body.append(_t(x + 46, 581, _truncate(item["name"], 30), size=10.5, fill=CREAM, weight=700))
-        body.append(_t(x + 46, 596, item["tier"].upper(), size=6.6, fill=MUTED_M, spacing=1.1))
-        body.append(_t(x + 328, 586, str(item["count"]), size=16, fill=color, anchor="end", weight=700))
-        width = 278 * item["count"] / maximum_ranked if maximum_ranked else 0
-        body.append(_r(x + 46, 604, 282, 3, "#2A2118", rx=1.5))
-        body.append(_r(x + 46, 604, width, 3, color, rx=1.5))
+        medal = medals[idx]
+        bar_w = 186.0 * item["count"] / max_ranked if max_ranked else 0.0
+        body.append(
+            '<g class="top"><title>%s: %s pts (%s)</title><rect x="852" y="%d" width="236" height="60" fill="transparent"/>'
+            % (escape(item["name"]), "{:,}".format(item["count"]), item["tier"].title(), ry)
+        )
+        body.append(
+            '<circle cx="872" cy="%d" r="12" fill="%s" fill-opacity=".16" stroke="%s" stroke-opacity=".6"/>'
+            '<text x="872" y="%d" font-size="10" font-weight="800" fill="%s" text-anchor="middle">%d</text>'
+            % (ry + 20, medal, medal, ry + 23.5, medal, idx + 1)
+        )
+        body.append(_t(894, ry + 24, _truncate(item["name"], 18), size=14, fill=CREAM, weight=700))
+        body.append(_t(1080, ry + 24, "{:,}".format(item["count"]), size=14, fill=color, weight=800, anchor="end"))
+        body.append(_t(894, ry + 38, item["tier"].upper(), size=8, fill=MUTED_M, spacing=1))
+        body.append(_r(894, ry + 45, 186, 5, "#211A12", rx=2.5))
+        body.append('<rect class="bar" x="894" y="%d" width="%.1f" height="5" rx="2.5" fill="%s"/>' % (ry + 45, bar_w, color))
+        body.append("</g>")
 
-    body.append(_t(40, 634, "Counts are topic associations; one problem can belong to several topics and may be counted more than once.", size=8, fill=MUTED_M))
+    total_topics = sum(summary[t]["topics"] for t in TIER_ORDER)
+    fun_pct = 100.0 * summary["fundamental"]["total"] / total if total else 0.0
+    top1_pct = 100.0 * ranked[0]["count"] / total if ranked and total else 0.0
+    top1_name = _truncate(ranked[0]["name"], 15) if ranked else "Top skill"
 
-    return W, H, _doc(W, H, "Topic and skill mastery", "Ranked LeetCode topics by tier with proportional bars; counts are associations, not unique problems.", body)
+    body.append(_l(860, 420, 1080, 420, "#2A2118", 1))
+    body.append(_t(860, 452, str(total_topics), size=18, fill=CREAM, weight=800))
+    body.append(_t(940, 451, "topics practised", size=9.5, fill="#A8998A"))
+    body.append(_t(860, 486, "%.0f%%" % fun_pct, size=18, fill=CREAM, weight=800))
+    body.append(_t(940, 485, "from Fundamental", size=9.5, fill="#A8998A"))
+    body.append(_t(860, 520, "%.1f%%" % top1_pct, size=18, fill=CREAM, weight=800))
+    body.append(_t(940, 519, "%s share of all" % top1_name, size=9.5, fill="#A8998A"))
+
+    desc = (
+        "Three-ring chart of %s LeetCode topic-tagged solves: Advanced %s across %d topics, "
+        "Intermediate %s across %d topics, Fundamental %s across %d topics. Hover a segment to see its exact count."
+        % (
+            "{:,}".format(total),
+            "{:,}".format(summary["advanced"]["total"]), summary["advanced"]["topics"],
+            "{:,}".format(summary["intermediate"]["total"]), summary["intermediate"]["topics"],
+            "{:,}".format(summary["fundamental"]["total"]), summary["fundamental"]["topics"],
+        )
+    )
+    return W, H, _doc(W, H, "Topic and skill mastery", desc, body, defs)
 
 
 # ---------------------------------------------------------------------------

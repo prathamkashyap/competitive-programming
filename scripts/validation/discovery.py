@@ -36,6 +36,8 @@ EXTENSION_LANGUAGES = {
     ".bef": "befunge",
     ".go": "go",
     ".cs": "csharp",
+    ".ts": "typescript",
+    ".sql": "sql",
     ".d": "d",
     ".r": "r",
 }

@@ -142,8 +142,18 @@ def first_fill(svg):
 
 def text_boxes(svg):
     root = ElementTree.fromstring(svg)
+    parents = {child: parent for parent in root.iter() for child in parent}
     boxes = []
     for element in root.iter(SVG_NS + "text"):
+        ancestor = parents.get(element)
+        hidden = False
+        while ancestor is not None:
+            if "lbl" in (ancestor.get("class") or "").split():
+                hidden = True
+                break
+            ancestor = parents.get(ancestor)
+        if hidden:
+            continue
         content = "".join(element.itertext())
         if not content.strip():
             continue
@@ -468,39 +478,45 @@ class TestMasteryLedger(unittest.TestCase):
         self.assertEqual([item["name"] for item in ranked], ["Array", "String", "Hash Table"])
         self.assertEqual([item["count"] for item in ranked], [120, 64, 55])
 
-    def test_all_topic_names_are_visible_without_hover(self):
+    def test_all_topic_names_are_present_in_rings_and_tooltips(self):
         svg = generate_all_visuals(full_data())[MASTERY_FILENAME]
+        root = ElementTree.fromstring(svg)
         text = visible_text(svg)
+        titles = " ".join("".join(el.itertext()) for el in root.iter(SVG_NS + "title"))
         for tier in TIER_ORDER:
             for topic in TOPICS[tier]:
-                self.assertIn(topic["tagName"], text)
+                self.assertIn(topic["tagName"], titles)
+                self.assertIn(str(topic["problemsSolved"]), titles)
                 self.assertIn(str(topic["problemsSolved"]), text)
             self.assertIn(tier.upper(), text)
+        self.assertEqual(len([el for el in root.iter(SVG_NS + "g") if "seg" in (el.get("class") or "").split()]), 9)
 
     def test_overlapping_counts_are_labelled(self):
         svg = generate_all_visuals(full_data())[MASTERY_FILENAME]
-        self.assertIn("TOPIC-TAGGED SOLVES", svg)
-        self.assertIn("not unique problems", svg)
-        self.assertIn("topic associations", svg)
+        self.assertIn("TOTAL SKILL POINTS", svg)
+        self.assertIn("counts are topic associations, not unique problems", svg)
 
     def test_top_associations_are_visually_ranked(self):
         svg = generate_all_visuals(full_data())[MASTERY_FILENAME]
         root = ElementTree.fromstring(svg)
-        text = " ".join("".join(el.itertext()) for el in root.iter(SVG_NS + "text"))
-        self.assertIn("TOP ASSOCIATIONS", text)
+        text = visible_text(svg)
+        self.assertIn("TOP 3 SKILLS", text)
         for name, count in (("Array", "120"), ("String", "64"), ("Hash Table", "55")):
             self.assertIn(name, text)
             self.assertIn(count, text)
-        panels = [
-            el for el in root.iter(SVG_NS + "rect")
-            if el.get("rx") == "8" and el.get("height") == "58"
+        top_groups = [
+            el for el in root.iter(SVG_NS + "g")
+            if "top" in (el.get("class") or "").split()
         ]
-        self.assertEqual(len(panels), 3)
+        self.assertEqual(len(top_groups), 3)
+        self.assertIn("topics practised", text)
+        self.assertIn("from Fundamental", text)
+        self.assertIn("share of all", text)
 
     def test_missing_topics_render_unavailable(self):
         svg = generate_all_visuals([])[MASTERY_FILENAME]
         self.assertIn("Topic data unavailable", svg)
-        self.assertNotIn("TOPIC-TAGGED SOLVES", svg)
+        self.assertNotIn("TOTAL SKILL POINTS", svg)
 
     def test_deterministic(self):
         self.assertEqual(
