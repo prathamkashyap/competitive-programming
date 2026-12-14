@@ -357,6 +357,27 @@
       "validation_profile": "c76ec74faa1843714e19054dc216fb5fc14417939c69bcb747cfbdb745cdf3b9",
       "validator_version": "2.1.0"
     },
+    "codeforces/1000/1876A_HelmetsinNightLight.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/1876A_HelmetsinNightLight.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "2bdbff0c199afb8fcdfbf5cadaa1588aaef560cfd70be7a755667bf327f19a23",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-14T05:27:33.278885+00:00",
+      "validation_profile": "c76ec74faa1843714e19054dc216fb5fc14417939c69bcb747cfbdb745cdf3b9",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1000/1883C_Raspberries.cpp": {
       "language": "cpp",
       "path": "codeforces/1000/1883C_Raspberries.cpp",
@@ -8750,6 +8771,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-13T12:58:14.397748+00:00",
+      "validation_profile": "c76ec74faa1843714e19054dc216fb5fc14417939c69bcb747cfbdb745cdf3b9",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/900/1742C_Stripes.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/1742C_Stripes.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "3fc5868059a870e8059d5c98094bc88deee2455f9877971d22669474cce2c833",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-14T05:27:33.278885+00:00",
       "validation_profile": "c76ec74faa1843714e19054dc216fb5fc14417939c69bcb747cfbdb745cdf3b9",
       "validator_version": "2.1.0"
     },
