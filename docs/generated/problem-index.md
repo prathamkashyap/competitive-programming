@@ -27,6 +27,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1000/1840C_SkiResort.cpp` | 1840C_SkiResort.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1849B_Monsters.cpp` | 1849B_Monsters.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1859B_OlyaandGamewithArrays.cpp` | 1859B_OlyaandGamewithArrays.cpp | cpp | 1000 |
+| Codeforces | `codeforces/1000/1876A_HelmetsinNightLight.cpp` | 1876A_HelmetsinNightLight.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1883C_Raspberries.cpp` | 1883C_Raspberries.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1913B_SwapandDelete.cpp` | 1913B_SwapandDelete.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1970A_1BalancedShuffle(Easy).cpp` | 1970A_1BalancedShuffle(Easy).cpp | cpp | 1000 |
@@ -427,6 +428,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/900/1679A_AvtoBus.cpp` | 1679A_AvtoBus.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1696B_NITDestroystheUniverse.cpp` | 1696B_NITDestroystheUniverse.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1726A_MainakandArray.cpp` | 1726A_MainakandArray.cpp | cpp | 900 |
+| Codeforces | `codeforces/900/1742C_Stripes.cpp` | 1742C_Stripes.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1794B_NotDividing.cpp` | 1794B_NotDividing.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1807D_OddQueries.cpp` | 1807D_OddQueries.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1828B_PermutationSwap.cpp` | 1828B_PermutationSwap.cpp | cpp | 900 |

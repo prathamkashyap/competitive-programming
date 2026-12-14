@@ -13,11 +13,11 @@
 <g transform="translate(36 26) scale(1.08)"><path d="M18.447 20.936H5.553V19.66h12.894zM20.973 0H9.511v6.51h.104c.986-1.276 2.206-1.4 3.538-1.306 1.967.117 3.89 1.346 4.017 5.169v7.322c0 .089-.05.177-.138.177h-2.29c-.09 0-.253-.082-.253-.177V10.6c0-1.783-.58-3.115-2.341-3.115-1.282 0-2.637.892-2.637 2.77v7.417c0 .089-.008.072-.102.072h-2.29c-.09 0-.29.022-.29-.072V0H3.178c-.843 0-1.581.673-1.581 1.515v20.996c0 .843.738 1.489 1.58 1.489h17.797c.843 0 1.431-.646 1.431-1.489V1.515c0-.842-.588-1.515-1.43-1.515" fill="#9AA6FF"/></g>
 <text x="70" y="47" font-size="18" fill="#F5F2EC" font-weight="700">HackerEarth</text>
 <text x="36" y="72" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://www.hackerearth.com/@prathamkashyap/">@prathamkashyap</a></text>
-<text x="40" y="160" font-size="56" fill="#F5F2EC" font-weight="700">7,880</text>
+<text x="40" y="160" font-size="56" fill="#F5F2EC" font-weight="700">7,920</text>
 <text x="44" y="182" font-size="8.5" fill="#9AA6FF" font-weight="700" letter-spacing="2.2">POINTS</text>
-<text x="40" y="228" font-size="24" fill="#F5F2EC" font-weight="700">319</text>
+<text x="40" y="228" font-size="24" fill="#F5F2EC" font-weight="700">321</text>
 <text x="40" y="246" font-size="7.2" fill="#8890B8" letter-spacing="1.4">SOLVED</text>
-<text x="160" y="228" font-size="24" fill="#F5F2EC" font-weight="700">390</text>
+<text x="160" y="228" font-size="24" fill="#F5F2EC" font-weight="700">392</text>
 <text x="160" y="246" font-size="7.2" fill="#8890B8" letter-spacing="1.4">SUBMISSIONS</text>
 <text x="280" y="228" font-size="24" fill="#F5F2EC" font-weight="700">21</text>
 <text x="280" y="246" font-size="7.2" fill="#8890B8" letter-spacing="1.4">BADGES</text>

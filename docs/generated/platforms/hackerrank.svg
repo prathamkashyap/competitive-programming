@@ -25,7 +25,7 @@
 <g transform="translate(41 29) scale(1.08)"><path d="M0 0v24h24V0zm9.95 8.002h1.805c.061 0 .111.05.111.111v7.767c0 .061-.05.111-.11.111H9.95c-.061 0-.111-.05-.111-.11v-2.87H7.894v2.87c0 .06-.05.11-.11.11H5.976a.11.11 0 01-.11-.11V8.112c0-.06.05-.11.11-.11h1.806c.061 0 .11.05.11.11v2.869H9.84v-2.87c0-.06.05-.11.11-.11zm2.999 0h5.778c.061 0 .111.05.111.11v7.767a.11.11 0 01-.11.112h-5.78a.11.11 0 01-.11-.11V8.111c0-.06.05-.11.11-.11z" fill="#00EA64"/></g>
 <text x="84" y="48" font-size="18" fill="#F5F2EC" font-weight="700">HackerRank</text>
 <text x="36" y="80" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://www.hackerrank.com/profile/prathamkashyap">@prathamkashyap</a></text>
-<text x="36" y="164" font-size="54" fill="#F5F2EC" font-weight="700">472</text>
+<text x="36" y="164" font-size="54" fill="#F5F2EC" font-weight="700">475</text>
 <text x="40" y="184" font-size="8" fill="#00EA64" font-weight="700" letter-spacing="2">CHALLENGES SOLVED</text>
 <path d="M256,140 L257.97,145.28 L263.61,145.53 L259.2,149.04 L260.7,154.47 L256,151.36 L251.3,154.47 L252.8,149.04 L248.39,145.53 L254.03,145.28 Z" fill="#D9A93F"/>
 <text x="272" y="164" font-size="30" fill="#F5F2EC" font-weight="700">26</text>
@@ -46,7 +46,7 @@
 <path d="M109.5,293.4 L110.39,295.78 L112.92,295.89 L110.94,297.47 L111.62,299.91 L109.5,298.51 L107.38,299.91 L108.06,297.47 L106.08,295.89 L108.61,295.78 Z" fill="#263344"/>
 <path d="M118.5,293.4 L119.39,295.78 L121.92,295.89 L119.94,297.47 L120.62,299.91 L118.5,298.51 L116.38,299.91 L117.06,297.47 L115.08,295.89 L117.61,295.78 Z" fill="#263344"/>
 <text x="96" y="313" font-size="6.5" fill="#6B4E1F" text-anchor="middle">6 stars</text>
-<text x="96" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">347 solved · #828</text>
+<text x="96" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">350 solved · #817</text>
 <g transform="translate(168 196) scale(0.44)">
 <title>C++: 5 stars</title>
 <path d="M150 9 C160 9 169 13 179 19 L267 71 C282 80 291 95 291 112 L291 188 C291 205 282 220 267 229 L179 281 C161 292 139 292 121 281 L33 229 C18 220 9 205 9 188 L9 112 C9 95 18 80 33 71 L121 19 C131 13 140 9 150 9 Z" fill="url(#hr-gold)" stroke="#B9850A" stroke-width="3.5"/>
@@ -62,7 +62,7 @@
 <path d="M243,293.4 L243.89,295.78 L246.42,295.89 L244.44,297.47 L245.12,299.91 L243,298.51 L240.88,299.91 L241.56,297.47 L239.58,295.89 L242.11,295.78 Z" fill="#263344"/>
 <path d="M252,293.4 L252.89,295.78 L255.42,295.89 L253.44,297.47 L254.12,299.91 L252,298.51 L249.88,299.91 L250.56,297.47 L248.58,295.89 L251.11,295.78 Z" fill="#263344"/>
 <text x="234" y="313" font-size="6.5" fill="#6B4E1F" text-anchor="middle">5 stars</text>
-<text x="234" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">18 solved · #66,313</text>
+<text x="234" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">18 solved · #66,318</text>
 <g transform="translate(306 196) scale(0.44)">
 <title>Java: 5 stars</title>
 <path d="M150 9 C160 9 169 13 179 19 L267 71 C282 80 291 95 291 112 L291 188 C291 205 282 220 267 229 L179 281 C161 292 139 292 121 281 L33 229 C18 220 9 205 9 188 L9 112 C9 95 18 80 33 71 L121 19 C131 13 140 9 150 9 Z" fill="url(#hr-gold)" stroke="#B9850A" stroke-width="3.5"/>
@@ -78,7 +78,7 @@
 <path d="M381,293.4 L381.89,295.78 L384.42,295.89 L382.44,297.47 L383.12,299.91 L381,298.51 L378.88,299.91 L379.56,297.47 L377.58,295.89 L380.11,295.78 Z" fill="#263344"/>
 <path d="M390,293.4 L390.89,295.78 L393.42,295.89 L391.44,297.47 L392.12,299.91 L390,298.51 L387.88,299.91 L388.56,297.47 L386.58,295.89 L389.11,295.78 Z" fill="#263344"/>
 <text x="372" y="313" font-size="6.5" fill="#6B4E1F" text-anchor="middle">5 stars</text>
-<text x="372" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">22 solved · #234,532</text>
+<text x="372" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">22 solved · #234,544</text>
 <g transform="translate(444 196) scale(0.44)">
 <title>Python: 5 stars</title>
 <path d="M150 9 C160 9 169 13 179 19 L267 71 C282 80 291 95 291 112 L291 188 C291 205 282 220 267 229 L179 281 C161 292 139 292 121 281 L33 229 C18 220 9 205 9 188 L9 112 C9 95 18 80 33 71 L121 19 C131 13 140 9 150 9 Z" fill="url(#hr-gold)" stroke="#B9850A" stroke-width="3.5"/>
@@ -94,7 +94,7 @@
 <path d="M519,293.4 L519.89,295.78 L522.42,295.89 L520.44,297.47 L521.12,299.91 L519,298.51 L516.88,299.91 L517.56,297.47 L515.58,295.89 L518.11,295.78 Z" fill="#263344"/>
 <path d="M528,293.4 L528.89,295.78 L531.42,295.89 L529.44,297.47 L530.12,299.91 L528,298.51 L525.88,299.91 L526.56,297.47 L524.58,295.89 L527.11,295.78 Z" fill="#263344"/>
 <text x="510" y="313" font-size="6.5" fill="#6B4E1F" text-anchor="middle">5 stars</text>
-<text x="510" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">26 solved · #357,092</text>
+<text x="510" y="341" font-size="6.4" fill="#7C9A88" text-anchor="middle">26 solved · #357,123</text>
 <g transform="translate(582 196) scale(0.44)">
 <title>SQL: 5 stars</title>
 <path d="M150 9 C160 9 169 13 179 19 L267 71 C282 80 291 95 291 112 L291 188 C291 205 282 220 267 229 L179 281 C161 292 139 292 121 281 L33 229 C18 220 9 205 9 188 L9 112 C9 95 18 80 33 71 L121 19 C131 13 140 9 150 9 Z" fill="url(#hr-gold)" stroke="#B9850A" stroke-width="3.5"/>

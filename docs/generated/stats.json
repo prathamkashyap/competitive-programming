@@ -1,30 +1,30 @@
 {
-  "total_files": 513,
+  "total_files": 515,
   "by_language": {
-    "C++": 509,
+    "Java": 2,
     "Python": 2,
-    "Java": 2
+    "C++": 511
   },
   "by_platform": {
     "hackerrank": 2,
-    "codeforces": 494
+    "codeforces": 496
   },
   "by_category": {
-    "solution": 496,
-    "template": 17
+    "template": 17,
+    "solution": 498
   },
   "by_extension": {
-    ".cpp": 509,
+    ".java": 2,
     ".py": 2,
-    ".java": 2
+    ".cpp": 511
   },
   "codeforces_by_rating": {
-    "1000-1199": 83,
-    "800-999": 153,
     "1200-1399": 119,
     "1600-1799": 27,
-    "1400-1599": 63,
+    "1000-1199": 84,
     "1800-1999": 18,
+    "1400-1599": 63,
+    "800-999": 154,
     "2000+": 1
   },
   "solutions": [
@@ -110,6 +110,11 @@
     },
     {
       "path": "codeforces/1000/1859B_OlyaandGamewithArrays.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1000/1876A_HelmetsinNightLight.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2114,6 +2119,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/900/1742C_Stripes.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/900/1794B_NotDividing.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2597,5 +2607,5 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-13T14:51:14.323607+00:00"
+  "generated_at": "2026-12-14T08:06:42.415411+00:00"
 }
