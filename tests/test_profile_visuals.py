@@ -5,6 +5,7 @@ and LeetCode topic-count enrichment.
 No network access, screenshots or real platform data are used.
 """
 
+import re
 import unittest
 from unittest.mock import patch
 from xml.etree import ElementTree
@@ -47,7 +48,7 @@ EXPECTED_BOXES = {
     "platforms/hackerrank.svg": (720, 420),
     "platforms/hackerearth.svg": (720, 420),
     "platforms/geeksforgeeks.svg": (720, 420),
-    "topic-skill-mastery.svg": (1120, 660),
+    "topic-skill-mastery.svg": (1600, 560),
 }
 
 TOPICS = {
@@ -147,18 +148,24 @@ def text_boxes(svg):
     for element in root.iter(SVG_NS + "text"):
         ancestor = parents.get(element)
         hidden = False
+        dx, dy = 0.0, 0.0
         while ancestor is not None:
             if "lbl" in (ancestor.get("class") or "").split():
                 hidden = True
                 break
+            transform = ancestor.get("transform") or ""
+            m = re.search(r"translate\(([-0-9.]+)[,\s]+([-0-9.]+)\)", transform)
+            if m:
+                dx += float(m.group(1))
+                dy += float(m.group(2))
             ancestor = parents.get(ancestor)
-        if hidden:
+        if hidden or element.find(SVG_NS + "textPath") is not None:
             continue
         content = "".join(element.itertext())
         if not content.strip():
             continue
-        x = float(element.get("x", 0))
-        y = float(element.get("y", 0))
+        x = float(element.get("x", 0)) + dx
+        y = float(element.get("y", 0)) + dy
         size = float(element.get("font-size", 10))
         anchor = element.get("text-anchor", "start")
         estimate = len(content) * size * 0.58
@@ -189,7 +196,12 @@ class TestPlatformFigures(unittest.TestCase):
         visuals = generate_all_visuals(full_data())
         for slug in PLATFORM_NAMES:
             svg = visuals["platforms/%s.svg" % slug]
-            self.assertIn(LOGO_PATHS[slug][:24], svg, slug)
+            if slug == "codeforces":
+                self.assertIn('rx="1.65" fill="#F5C33B"', svg, slug)
+                self.assertIn('rx="1.65" fill="#1F8ACB"', svg, slug)
+                self.assertIn('rx="1.65" fill="#C1272D"', svg, slug)
+            else:
+                self.assertIn(LOGO_PATHS[slug][:24], svg, slug)
             for other in PLATFORM_NAMES:
                 if other != slug:
                     self.assertNotIn(LOGO_PATHS[other][:24], svg, "%s logo in %s" % (other, slug))
@@ -218,9 +230,9 @@ class TestPlatformFigures(unittest.TestCase):
     def test_metric_mapping(self):
         visuals = generate_all_visuals(full_data())
         expected = {
-            "leetcode": ["598", "187", "322", "89", "#150,946", "90.7%", "STREAK 168d", "ACTIVE 172d", "C++ 577", "100 Days Badge 2026"],
-            "codeforces": ["815", "477", "NEWBIE", "MAXIMUM RATING"],
-            "codechef": ["922", "1,067", "#2,341", "#17,165", "724", "ROOKIE LEAGUE", "Daily Streak - Diamond Badge"],
+            "leetcode": ["598", "187", "322", "89", "Rank 150,946", "90.7%", "168 days", "172", "C++", "577", "100 Days"],
+            "codeforces": ["815", "477", "NEWBIE", "Next:", "Pupil"],
+            "codechef": ["922", "1,067", "#2,341", "#17,165", "724", "DSA MONDAY", "Rookie League", "Diamond Badge"],
             "hackerrank": ["472", "26", "347 solved", "#828", "#1", "Problem Solving", "SQL"],
             "hackerearth": ["7,880", "319", "390", "21", "Data Structures"],
             "geeksforgeeks": ["958", "242", "55", "142", "33", "12", "95", "78", "240"],
@@ -248,7 +260,7 @@ class TestPlatformFigures(unittest.TestCase):
     def test_codechef_overall_and_dsa_are_separate(self):
         svg = generate_all_visuals(full_data())["platforms/codechef.svg"]
         self.assertIn("OVERALL RATING", svg)
-        self.assertIn("DSA RATING", svg)
+        self.assertIn("DSA MONDAY", svg)
         self.assertIn("922", svg)
         self.assertIn("1,067", svg)
         self.assertIn("#2,341", svg)
@@ -287,8 +299,9 @@ class TestPlatformFigures(unittest.TestCase):
             self.assertNotIn(invalid, text)
 
     def test_xml_escaping(self):
-        data = [platform("LeetCode", {"solved": 1, "active_badge": '<script>&"</script>'})]
-        svg = generate_all_visuals(data)["platforms/leetcode.svg"]
+        entry = platform("LeetCode", {"solved": 1})
+        entry["username"] = '<script>&"</script>'
+        svg = generate_all_visuals([entry])["platforms/leetcode.svg"]
         self.assertIn("&lt;script&gt;", svg)
         self.assertNotIn("<script>", svg)
         self.assertTrue(validate_visual_svg(svg))
@@ -325,7 +338,10 @@ class TestPlatformFigures(unittest.TestCase):
             root = ElementTree.fromstring(svg)
             for element in root.iter():
                 tag = element.tag.rsplit("}", 1)[-1]
-                self.assertNotIn(tag, ("script", "foreignObject", "image"))
+                self.assertNotIn(tag, ("script", "foreignObject"))
+                if tag == "image":
+                    href = next((v for k, v in element.attrib.items() if k.rsplit("}", 1)[-1] == "href"), "")
+                    self.assertTrue(href.startswith("data:image/"))
                 for attribute, value in element.attrib.items():
                     local = attribute.rsplit("}", 1)[-1]
                     self.assertFalse(local.startswith("on"))
@@ -368,9 +384,9 @@ class TestAchievementPresentation(unittest.TestCase):
 
     def test_codechef_dsa_square_is_warm_and_separate(self):
         svg = generate_all_visuals(full_data())["platforms/codechef.svg"]
-        self.assertIn('stroke="#E8B04B"', svg)
+        self.assertIn('fill="#5B4638"', svg)
+        self.assertIn('fill="#FFBF00"', svg)
         self.assertIn("DSA MONDAY", svg)
-        self.assertIn("DSA RATING", svg)
         self.assertIn("1,067", svg)
         self.assertIn("#2,341", svg)
         self.assertIn("OVERALL RATING", svg)
@@ -381,8 +397,8 @@ class TestAchievementPresentation(unittest.TestCase):
     def test_codeforces_rank_emblem_is_data_bound(self):
         newbie = generate_all_visuals(full_data())["platforms/codeforces.svg"]
         self.assertIn("NEWBIE", newbie)
-        self.assertIn("#808080", newbie)
-        self.assertIn(_hexagon_path(360.0, 205.0, 78.0), newbie)
+        self.assertIn("#A0A0A0", newbie)
+        self.assertIn('fill="url(#metal)"', newbie)
         self.assertIn("815", newbie)
         self.assertIn("477", newbie)
         for fabricated in ("GRANDMASTER", "EXPERT", "PUPIL"):
@@ -393,7 +409,7 @@ class TestAchievementPresentation(unittest.TestCase):
         pupil_data[1]["metrics"]["max_rank"] = "pupil"
         pupil = generate_all_visuals(pupil_data)["platforms/codeforces.svg"]
         self.assertIn("PUPIL", pupil)
-        self.assertIn("#008000", pupil)
+        self.assertIn("#2E9E2E", pupil)
 
     def test_hackerearth_master_is_featured_and_prioritized(self):
         badges = [
@@ -493,30 +509,31 @@ class TestMasteryLedger(unittest.TestCase):
 
     def test_overlapping_counts_are_labelled(self):
         svg = generate_all_visuals(full_data())[MASTERY_FILENAME]
-        self.assertIn("TOTAL SKILL POINTS", svg)
-        self.assertIn("counts are topic associations, not unique problems", svg)
+        self.assertIn("SKILL POINTS", svg)
+        self.assertIn("skill points", svg)
 
     def test_top_associations_are_visually_ranked(self):
         svg = generate_all_visuals(full_data())[MASTERY_FILENAME]
         root = ElementTree.fromstring(svg)
         text = visible_text(svg)
-        self.assertIn("TOP 3 SKILLS", text)
+        self.assertIn("TOP 10 TOPICS", text)
         for name, count in (("Array", "120"), ("String", "64"), ("Hash Table", "55")):
             self.assertIn(name, text)
             self.assertIn(count, text)
         top_groups = [
             el for el in root.iter(SVG_NS + "g")
-            if "top" in (el.get("class") or "").split()
+            if "row" in (el.get("class") or "").split()
         ]
-        self.assertEqual(len(top_groups), 3)
+        self.assertEqual(len(top_groups), 9)
+        self.assertIn("INSIGHTS", text)
+        self.assertIn("GROWTH EDGE", text)
         self.assertIn("topics practised", text)
-        self.assertIn("from Fundamental", text)
         self.assertIn("share of all", text)
 
     def test_missing_topics_render_unavailable(self):
         svg = generate_all_visuals([])[MASTERY_FILENAME]
         self.assertIn("Topic data unavailable", svg)
-        self.assertNotIn("TOTAL SKILL POINTS", svg)
+        self.assertNotIn("SKILL POINTS", svg)
 
     def test_deterministic(self):
         self.assertEqual(
