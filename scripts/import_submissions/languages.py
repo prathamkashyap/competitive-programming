@@ -20,13 +20,17 @@ def extension_for_language(language: Optional[str]) -> Optional[str]:
 
     name = str(language).strip().lower()
 
-    # C++ variants: GNU C++17, Clang++17, MS C++ 2017, GNU G++20, ...
-    if "++" in name:
+    # C++ variants: GNU C++17, Clang++17, MS C++ 2017, GNU G++20, LeetCode "cpp"
+    if "++" in name or name == "cpp":
         return ".cpp"
 
     # C# must be checked before plain C.
-    if "c#" in name or name.startswith("mono c#"):
+    if "c#" in name or name == "csharp" or name.startswith("mono c#"):
         return ".cs"
+
+    # TypeScript (LeetCode "typescript")
+    if "typescript" in name or name == "ts":
+        return ".ts"
 
     # JavaScript must be checked before Java.
     if "javascript" in name or "node.js" in name or name == "js":
@@ -82,6 +86,9 @@ def extension_for_language(language: Optional[str]) -> Optional[str]:
 
     if "befunge" in name:
         return ".bef"
+
+    if name in ("mysql", "mssql", "oraclesql", "postgresql", "sql"):
+        return ".sql"
 
     if "go" == name or name.startswith("go ") or name.startswith("golang"):
         return ".go"
