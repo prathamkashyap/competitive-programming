@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" width="1120" height="660" role="img" aria-labelledby="t d">
+<title id="t">Topic and skill mastery</title>
+<desc id="d">Ranked LeetCode topics by tier with proportional bars; counts are associations, not unique problems.</desc>
+
+<rect x="0" y="0" width="1120" height="660" fill="#0B0908" rx="20"/>
+<rect x="0.5" y="0.5" width="1119" height="659" fill="none" rx="20" stroke="#2A2118" stroke-width="1"/>
+<g transform="translate(40 34) scale(1)"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z" fill="#FFA116"/></g>
+<text x="70" y="54" font-size="24" fill="#F5F2EC" font-weight="700">Topic &amp; Skill Mastery</text>
+<text x="40" y="80" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace"><a href="https://leetcode.com/u/prathamkashyap">@prathamkashyap</a></text>
+<text x="1080" y="62" font-size="36" fill="#F5F2EC" font-weight="700" text-anchor="end">1,674</text>
+<text x="1080" y="84" font-size="8.5" fill="#FFA116" text-anchor="end" letter-spacing="1.8">TOPIC-TAGGED SOLVES</text>
+<text x="1080" y="100" font-size="8" fill="#8A7A63" text-anchor="end">not unique problems</text>
+<line x1="40" y1="116" x2="1080" y2="116" stroke="#2A2118" stroke-width="1"/>
+<text x="40" y="146" font-size="11" fill="#FFA116" font-weight="700" letter-spacing="2.2">ADVANCED</text>
+<text x="40" y="180" font-size="30" fill="#F5F2EC" font-weight="700">226</text>
+<text x="40" y="198" font-size="8" fill="#8A7A63">17 topics · top Dynamic Programming (99)</text>
+<rect x="40" y="212" width="148.94" height="7" fill="#FFA116" opacity="1"/>
+<rect x="188.94" y="212" width="36.11" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="225.04" y="212" width="28.58" height="7" fill="#FFA116" opacity="0.62"/>
+<rect x="253.63" y="212" width="28.58" height="7" fill="#FFA116" opacity="1"/>
+<rect x="282.21" y="212" width="18.05" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="300.27" y="212" width="15.04" height="7" fill="#FFA116" opacity="0.62"/>
+<rect x="315.31" y="212" width="13.54" height="7" fill="#FFA116" opacity="1"/>
+<rect x="328.85" y="212" width="13.54" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="342.39" y="212" width="7.52" height="7" fill="#FFA116" opacity="0.62"/>
+<rect x="349.91" y="212" width="6.02" height="7" fill="#FFA116" opacity="1"/>
+<rect x="355.93" y="212" width="6.02" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="361.95" y="212" width="6.02" height="7" fill="#FFA116" opacity="0.62"/>
+<rect x="367.96" y="212" width="4.51" height="7" fill="#FFA116" opacity="1"/>
+<rect x="372.48" y="212" width="3.01" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="375.49" y="212" width="1.5" height="7" fill="#FFA116" opacity="0.62"/>
+<rect x="376.99" y="212" width="1.5" height="7" fill="#FFA116" opacity="1"/>
+<rect x="378.5" y="212" width="1.5" height="7" fill="#FFA116" opacity="0.8"/>
+<rect x="40" y="234" width="103.25" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="244" font-size="7" fill="#8A7A63">01</text>
+<text x="64" y="244" font-size="9.5" fill="#F5F2EC">Dynamic Programming</text>
+<text x="378" y="244" font-size="9.5" fill="#FFA116" text-anchor="end">99</text>
+<rect x="40" y="252" width="25.03" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="262" font-size="7" fill="#8A7A63">02</text>
+<text x="64" y="262" font-size="9.5" fill="#F5F2EC">Backtracking</text>
+<text x="378" y="262" font-size="9.5" fill="#FFA116" text-anchor="end">24</text>
+<rect x="40" y="270" width="19.82" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="280" font-size="7" fill="#8A7A63">03</text>
+<text x="64" y="280" font-size="9.5" fill="#F5F2EC">Divide and Conquer</text>
+<text x="378" y="280" font-size="9.5" fill="#FFA116" text-anchor="end">19</text>
+<rect x="40" y="288" width="19.82" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="298" font-size="7" fill="#8A7A63">04</text>
+<text x="64" y="298" font-size="9.5" fill="#F5F2EC">Union-Find</text>
+<text x="378" y="298" font-size="9.5" fill="#FFA116" text-anchor="end">19</text>
+<rect x="40" y="306" width="12.52" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="316" font-size="7" fill="#8A7A63">05</text>
+<text x="64" y="316" font-size="9.5" fill="#F5F2EC">Segment Tree</text>
+<text x="378" y="316" font-size="9.5" fill="#FFA116" text-anchor="end">12</text>
+<rect x="40" y="324" width="10.43" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="334" font-size="7" fill="#8A7A63">06</text>
+<text x="64" y="334" font-size="9.5" fill="#F5F2EC">Game Theory</text>
+<text x="378" y="334" font-size="9.5" fill="#FFA116" text-anchor="end">10</text>
+<rect x="40" y="342" width="9.39" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="352" font-size="7" fill="#8A7A63">07</text>
+<text x="64" y="352" font-size="9.5" fill="#F5F2EC">Monotonic Stack</text>
+<text x="378" y="352" font-size="9.5" fill="#FFA116" text-anchor="end">9</text>
+<rect x="40" y="360" width="9.39" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="370" font-size="7" fill="#8A7A63">08</text>
+<text x="64" y="370" font-size="9.5" fill="#F5F2EC">Trie</text>
+<text x="378" y="370" font-size="9.5" fill="#FFA116" text-anchor="end">9</text>
+<rect x="40" y="378" width="5.21" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="388" font-size="7" fill="#8A7A63">09</text>
+<text x="64" y="388" font-size="9.5" fill="#F5F2EC">Binary Indexed Tree</text>
+<text x="378" y="388" font-size="9.5" fill="#FFA116" text-anchor="end">5</text>
+<rect x="40" y="396" width="4.17" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="406" font-size="7" fill="#8A7A63">10</text>
+<text x="64" y="406" font-size="9.5" fill="#F5F2EC">Data Stream</text>
+<text x="378" y="406" font-size="9.5" fill="#FFA116" text-anchor="end">4</text>
+<rect x="40" y="414" width="4.17" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="424" font-size="7" fill="#8A7A63">11</text>
+<text x="64" y="424" font-size="9.5" fill="#F5F2EC">Shortest Path</text>
+<text x="378" y="424" font-size="9.5" fill="#FFA116" text-anchor="end">4</text>
+<rect x="40" y="432" width="4.17" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="442" font-size="7" fill="#8A7A63">12</text>
+<text x="64" y="442" font-size="9.5" fill="#F5F2EC">Topological Sort</text>
+<text x="378" y="442" font-size="9.5" fill="#FFA116" text-anchor="end">4</text>
+<rect x="40" y="450" width="3.13" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="460" font-size="7" fill="#8A7A63">13</text>
+<text x="64" y="460" font-size="9.5" fill="#F5F2EC">Monotonic Queue</text>
+<text x="378" y="460" font-size="9.5" fill="#FFA116" text-anchor="end">3</text>
+<rect x="40" y="468" width="2.09" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="478" font-size="7" fill="#8A7A63">14</text>
+<text x="64" y="478" font-size="9.5" fill="#F5F2EC">Quickselect</text>
+<text x="378" y="478" font-size="9.5" fill="#FFA116" text-anchor="end">2</text>
+<rect x="40" y="486" width="1.04" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="496" font-size="7" fill="#8A7A63">15</text>
+<text x="64" y="496" font-size="9.5" fill="#F5F2EC">Bitmask</text>
+<text x="378" y="496" font-size="9.5" fill="#FFA116" text-anchor="end">1</text>
+<rect x="40" y="504" width="1.04" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="514" font-size="7" fill="#8A7A63">16</text>
+<text x="64" y="514" font-size="9.5" fill="#F5F2EC">Rolling Hash</text>
+<text x="378" y="514" font-size="9.5" fill="#FFA116" text-anchor="end">1</text>
+<rect x="40" y="522" width="1.04" height="15" fill="#FFA116" rx="3" opacity="0.14"/>
+<text x="42" y="532" font-size="7" fill="#8A7A63">17</text>
+<text x="64" y="532" font-size="9.5" fill="#F5F2EC">Suffix Array</text>
+<text x="378" y="532" font-size="9.5" fill="#FFA116" text-anchor="end">1</text>
+<text x="390" y="146" font-size="11" fill="#9A7BFF" font-weight="700" letter-spacing="2.2">INTERMEDIATE</text>
+<text x="390" y="180" font-size="30" fill="#F5F2EC" font-weight="700">676</text>
+<text x="390" y="198" font-size="8" fill="#8A7A63">17 topics · top Math (123)</text>
+<rect x="390" y="212" width="61.86" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="451.86" y="212" width="60.86" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="512.72" y="212" width="29.67" height="7" fill="#9A7BFF" opacity="0.62"/>
+<rect x="542.4" y="212" width="27.66" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="570.06" y="212" width="25.65" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="595.71" y="212" width="23.64" height="7" fill="#9A7BFF" opacity="0.62"/>
+<rect x="619.35" y="212" width="20.62" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="639.97" y="212" width="20.62" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="660.59" y="212" width="18.11" height="7" fill="#9A7BFF" opacity="0.62"/>
+<rect x="678.7" y="212" width="13.58" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="692.28" y="212" width="10.06" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="702.34" y="212" width="9.56" height="7" fill="#9A7BFF" opacity="0.62"/>
+<rect x="711.89" y="212" width="9.05" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="720.95" y="212" width="6.04" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="726.98" y="212" width="2.01" height="7" fill="#9A7BFF" opacity="0.62"/>
+<rect x="728.99" y="212" width="0.5" height="7" fill="#9A7BFF" opacity="1"/>
+<rect x="729.5" y="212" width="0.5" height="7" fill="#9A7BFF" opacity="0.8"/>
+<rect x="390" y="234" width="128.28" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="244" font-size="7" fill="#8A7A63">01</text>
+<text x="414" y="244" font-size="9.5" fill="#F5F2EC">Math</text>
+<text x="728" y="244" font-size="9.5" fill="#9A7BFF" text-anchor="end">123</text>
+<rect x="390" y="252" width="126.2" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="262" font-size="7" fill="#8A7A63">02</text>
+<text x="414" y="262" font-size="9.5" fill="#F5F2EC">Hash Table</text>
+<text x="728" y="262" font-size="9.5" fill="#9A7BFF" text-anchor="end">121</text>
+<rect x="390" y="270" width="61.53" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="280" font-size="7" fill="#8A7A63">03</text>
+<text x="414" y="280" font-size="9.5" fill="#F5F2EC">Greedy</text>
+<text x="728" y="280" font-size="9.5" fill="#9A7BFF" text-anchor="end">59</text>
+<rect x="390" y="288" width="57.36" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="298" font-size="7" fill="#8A7A63">04</text>
+<text x="414" y="298" font-size="9.5" fill="#F5F2EC">Depth-First Search</text>
+<text x="728" y="298" font-size="9.5" fill="#9A7BFF" text-anchor="end">55</text>
+<rect x="390" y="306" width="53.19" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="316" font-size="7" fill="#8A7A63">05</text>
+<text x="414" y="316" font-size="9.5" fill="#F5F2EC">Binary Search</text>
+<text x="728" y="316" font-size="9.5" fill="#9A7BFF" text-anchor="end">51</text>
+<rect x="390" y="324" width="49.02" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="334" font-size="7" fill="#8A7A63">06</text>
+<text x="414" y="334" font-size="9.5" fill="#F5F2EC">Breadth-First Search</text>
+<text x="728" y="334" font-size="9.5" fill="#9A7BFF" text-anchor="end">47</text>
+<rect x="390" y="342" width="42.76" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="352" font-size="7" fill="#8A7A63">07</text>
+<text x="414" y="352" font-size="9.5" fill="#F5F2EC">Bit Manipulation</text>
+<text x="728" y="352" font-size="9.5" fill="#9A7BFF" text-anchor="end">41</text>
+<rect x="390" y="360" width="42.76" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="370" font-size="7" fill="#8A7A63">08</text>
+<text x="414" y="370" font-size="9.5" fill="#F5F2EC">Tree</text>
+<text x="728" y="370" font-size="9.5" fill="#9A7BFF" text-anchor="end">41</text>
+<rect x="390" y="378" width="37.55" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="388" font-size="7" fill="#8A7A63">09</text>
+<text x="414" y="388" font-size="9.5" fill="#F5F2EC">Binary Tree</text>
+<text x="728" y="388" font-size="9.5" fill="#9A7BFF" text-anchor="end">36</text>
+<rect x="390" y="396" width="28.16" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="406" font-size="7" fill="#8A7A63">10</text>
+<text x="414" y="406" font-size="9.5" fill="#F5F2EC">Sliding Window</text>
+<text x="728" y="406" font-size="9.5" fill="#9A7BFF" text-anchor="end">27</text>
+<rect x="390" y="414" width="20.86" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="424" font-size="7" fill="#8A7A63">11</text>
+<text x="414" y="424" font-size="9.5" fill="#F5F2EC">Recursion</text>
+<text x="728" y="424" font-size="9.5" fill="#9A7BFF" text-anchor="end">20</text>
+<rect x="390" y="432" width="19.82" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="442" font-size="7" fill="#8A7A63">12</text>
+<text x="414" y="442" font-size="9.5" fill="#F5F2EC">Graph Theory</text>
+<text x="728" y="442" font-size="9.5" fill="#9A7BFF" text-anchor="end">19</text>
+<rect x="390" y="450" width="18.77" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="460" font-size="7" fill="#8A7A63">13</text>
+<text x="414" y="460" font-size="9.5" fill="#F5F2EC">Design</text>
+<text x="728" y="460" font-size="9.5" fill="#9A7BFF" text-anchor="end">18</text>
+<rect x="390" y="468" width="12.52" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="478" font-size="7" fill="#8A7A63">14</text>
+<text x="414" y="478" font-size="9.5" fill="#F5F2EC">Ordered Set</text>
+<text x="728" y="478" font-size="9.5" fill="#9A7BFF" text-anchor="end">12</text>
+<rect x="390" y="486" width="4.17" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="496" font-size="7" fill="#8A7A63">15</text>
+<text x="414" y="496" font-size="9.5" fill="#F5F2EC">Brainteaser</text>
+<text x="728" y="496" font-size="9.5" fill="#9A7BFF" text-anchor="end">4</text>
+<rect x="390" y="504" width="1.04" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="514" font-size="7" fill="#8A7A63">16</text>
+<text x="414" y="514" font-size="9.5" fill="#F5F2EC">Iterator</text>
+<text x="728" y="514" font-size="9.5" fill="#9A7BFF" text-anchor="end">1</text>
+<rect x="390" y="522" width="1.04" height="15" fill="#9A7BFF" rx="3" opacity="0.14"/>
+<text x="392" y="532" font-size="7" fill="#8A7A63">17</text>
+<text x="414" y="532" font-size="9.5" fill="#F5F2EC">Randomized</text>
+<text x="728" y="532" font-size="9.5" fill="#9A7BFF" text-anchor="end">1</text>
+<text x="740" y="146" font-size="11" fill="#46B3A4" font-weight="700" letter-spacing="2.2">FUNDAMENTAL</text>
+<text x="740" y="180" font-size="30" fill="#F5F2EC" font-weight="700">772</text>
+<text x="740" y="198" font-size="8" fill="#8A7A63">10 topics · top Array (326)</text>
+<rect x="740" y="212" width="143.58" height="7" fill="#46B3A4" opacity="1"/>
+<rect x="883.58" y="212" width="63.86" height="7" fill="#46B3A4" opacity="0.8"/>
+<rect x="947.44" y="212" width="31.27" height="7" fill="#46B3A4" opacity="0.62"/>
+<rect x="978.7" y="212" width="25.54" height="7" fill="#46B3A4" opacity="1"/>
+<rect x="1004.25" y="212" width="17.62" height="7" fill="#46B3A4" opacity="0.8"/>
+<rect x="1021.87" y="212" width="17.18" height="7" fill="#46B3A4" opacity="0.62"/>
+<rect x="1039.04" y="212" width="16.3" height="7" fill="#46B3A4" opacity="1"/>
+<rect x="1055.34" y="212" width="12.33" height="7" fill="#46B3A4" opacity="0.8"/>
+<rect x="1067.67" y="212" width="9.25" height="7" fill="#46B3A4" opacity="0.62"/>
+<rect x="1076.92" y="212" width="3.08" height="7" fill="#46B3A4" opacity="1"/>
+<rect x="740" y="234" width="340" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="244" font-size="7" fill="#8A7A63">01</text>
+<text x="764" y="244" font-size="9.5" fill="#F5F2EC">Array</text>
+<text x="1078" y="244" font-size="9.5" fill="#46B3A4" text-anchor="end">326</text>
+<rect x="740" y="252" width="151.23" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="262" font-size="7" fill="#8A7A63">02</text>
+<text x="764" y="262" font-size="9.5" fill="#F5F2EC">String</text>
+<text x="1078" y="262" font-size="9.5" fill="#46B3A4" text-anchor="end">145</text>
+<rect x="740" y="270" width="74.05" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="280" font-size="7" fill="#8A7A63">03</text>
+<text x="764" y="280" font-size="9.5" fill="#F5F2EC">Sorting</text>
+<text x="1078" y="280" font-size="9.5" fill="#46B3A4" text-anchor="end">71</text>
+<rect x="740" y="288" width="60.49" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="298" font-size="7" fill="#8A7A63">04</text>
+<text x="764" y="298" font-size="9.5" fill="#F5F2EC">Two Pointers</text>
+<text x="1078" y="298" font-size="9.5" fill="#46B3A4" text-anchor="end">58</text>
+<rect x="740" y="306" width="41.72" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="316" font-size="7" fill="#8A7A63">05</text>
+<text x="764" y="316" font-size="9.5" fill="#F5F2EC">Matrix</text>
+<text x="1078" y="316" font-size="9.5" fill="#46B3A4" text-anchor="end">40</text>
+<rect x="740" y="324" width="40.67" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="334" font-size="7" fill="#8A7A63">06</text>
+<text x="764" y="334" font-size="9.5" fill="#F5F2EC">Stack</text>
+<text x="1078" y="334" font-size="9.5" fill="#46B3A4" text-anchor="end">39</text>
+<rect x="740" y="342" width="38.59" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="352" font-size="7" fill="#8A7A63">07</text>
+<text x="764" y="352" font-size="9.5" fill="#F5F2EC">Simulation</text>
+<text x="1078" y="352" font-size="9.5" fill="#46B3A4" text-anchor="end">37</text>
+<rect x="740" y="360" width="29.2" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="370" font-size="7" fill="#8A7A63">08</text>
+<text x="764" y="370" font-size="9.5" fill="#F5F2EC">Linked List</text>
+<text x="1078" y="370" font-size="9.5" fill="#46B3A4" text-anchor="end">28</text>
+<rect x="740" y="378" width="21.9" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="388" font-size="7" fill="#8A7A63">09</text>
+<text x="764" y="388" font-size="9.5" fill="#F5F2EC">Enumeration</text>
+<text x="1078" y="388" font-size="9.5" fill="#46B3A4" text-anchor="end">21</text>
+<rect x="740" y="396" width="7.3" height="15" fill="#46B3A4" rx="3" opacity="0.14"/>
+<text x="742" y="406" font-size="7" fill="#8A7A63">10</text>
+<text x="764" y="406" font-size="9.5" fill="#F5F2EC">Queue</text>
+<text x="1078" y="406" font-size="9.5" fill="#46B3A4" text-anchor="end">7</text>
+<text x="40" y="548" font-size="8" fill="#8A7A63" letter-spacing="1.6">TOP ASSOCIATIONS</text>
+<rect x="40" y="560" width="340" height="58" fill="#141110" rx="8" stroke="#D6B36A" stroke-width="1"/>
+<circle cx="64" cy="588" r="13" fill="none" stroke="#46B3A4" stroke-width="1.2"/>
+<text x="64" y="592" font-size="12" fill="#46B3A4" font-weight="700" text-anchor="middle">1</text>
+<text x="86" y="581" font-size="10.5" fill="#F5F2EC" font-weight="700">Array</text>
+<text x="86" y="596" font-size="6.6" fill="#8A7A63" letter-spacing="1.1">FUNDAMENTAL</text>
+<text x="368" y="586" font-size="16" fill="#46B3A4" font-weight="700" text-anchor="end">326</text>
+<rect x="86" y="604" width="282" height="3" fill="#2A2118" rx="1.5"/>
+<rect x="86" y="604" width="278" height="3" fill="#46B3A4" rx="1.5"/>
+<rect x="390" y="560" width="340" height="58" fill="#141110" rx="8" stroke="#2A2118" stroke-width="1"/>
+<circle cx="414" cy="588" r="13" fill="none" stroke="#46B3A4" stroke-width="1.2"/>
+<text x="414" y="592" font-size="12" fill="#46B3A4" font-weight="700" text-anchor="middle">2</text>
+<text x="436" y="581" font-size="10.5" fill="#F5F2EC" font-weight="700">String</text>
+<text x="436" y="596" font-size="6.6" fill="#8A7A63" letter-spacing="1.1">FUNDAMENTAL</text>
+<text x="718" y="586" font-size="16" fill="#46B3A4" font-weight="700" text-anchor="end">145</text>
+<rect x="436" y="604" width="282" height="3" fill="#2A2118" rx="1.5"/>
+<rect x="436" y="604" width="123.65" height="3" fill="#46B3A4" rx="1.5"/>
+<rect x="740" y="560" width="340" height="58" fill="#141110" rx="8" stroke="#2A2118" stroke-width="1"/>
+<circle cx="764" cy="588" r="13" fill="none" stroke="#9A7BFF" stroke-width="1.2"/>
+<text x="764" y="592" font-size="12" fill="#9A7BFF" font-weight="700" text-anchor="middle">3</text>
+<text x="786" y="581" font-size="10.5" fill="#F5F2EC" font-weight="700">Math</text>
+<text x="786" y="596" font-size="6.6" fill="#8A7A63" letter-spacing="1.1">INTERMEDIATE</text>
+<text x="1068" y="586" font-size="16" fill="#9A7BFF" font-weight="700" text-anchor="end">123</text>
+<rect x="786" y="604" width="282" height="3" fill="#2A2118" rx="1.5"/>
+<rect x="786" y="604" width="104.89" height="3" fill="#9A7BFF" rx="1.5"/>
+<text x="40" y="634" font-size="8" fill="#8A7A63">Counts are topic associations; one problem can belong to several topics and may be counted more than once.</text>
+</svg>
