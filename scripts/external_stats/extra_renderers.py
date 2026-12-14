@@ -1,10 +1,15 @@
-"""Updated renderers for CodeChef and GeeksforGeeks profile figures."""
+"""Updated renderers for CodeChef, GeeksforGeeks, and HackerEarth profile figures."""
 
 import math
-from typing import Any, Dict, Optional, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 from xml.sax.saxutils import escape, quoteattr
 
-from .badge_assets import CODECHEF_BADGE_IMAGES, CODECHEF_DAILY_STREAK_GEM
+from .badge_assets import (
+    CODECHEF_BADGE_IMAGES,
+    CODECHEF_DAILY_STREAK_GEM,
+    HACKEREARTH_BADGE_IMAGES,
+    HACKERRANK_BADGE_IMAGES,
+)
 
 
 def render_codechef_card(
@@ -348,3 +353,317 @@ def render_geeksforgeeks_card(
         )
     )
     return W, H, _doc(W, H, "GeeksforGeeks profile figure", desc, body, defs, font_family=FONT)
+
+
+def render_hackerearth_card(
+    entry: Optional[Dict[str, Any]],
+    helpers: Dict[str, Any],
+) -> Tuple[int, int, str]:
+    _metrics = helpers["metrics"]
+    _has_data = helpers["has_data"]
+    _display_int = helpers["display_int"]
+    _integer = helpers["integer"]
+    _logo = helpers["logo"]
+    _unavailable = helpers["unavailable"]
+    _doc = helpers["doc"]
+    _prioritize_badges = helpers["prioritize_badges"]
+
+    W, H = 720, 420
+    CREAM = "#F5F2EC"
+    MUTED_HE = "#8890B8"
+    GOLD = "#E8B04B"
+    FONT = "Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif"
+    username = str((entry or {}).get("username") or "prathamkashyap")
+    profile_url = (entry or {}).get("profile_url")
+
+    defs = """<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#121633"/><stop offset="1" stop-color="#0B0E22"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#E8B04B" stop-opacity="0.28"/><stop offset="1" stop-color="#E8B04B" stop-opacity="0"/></radialGradient>
+  <radialGradient id="cellglow" cx="0.5" cy="0.35" r="0.6"><stop offset="0" stop-color="#9AA6FF" stop-opacity="0.10"/><stop offset="1" stop-color="#9AA6FF" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#000" flood-opacity="0.45"/></filter>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.7" fill="#9AA6FF" opacity="0.07"/></pattern>
+</defs>"""
+
+    body: List[str] = [
+        '<rect width="720" height="420" rx="18" fill="url(#bg)"/>',
+        '<rect width="720" height="420" rx="18" fill="url(#dots)"/>',
+        '<rect x="0.5" y="0.5" width="719" height="419" rx="18" fill="none" stroke="#232A52"/>',
+        _logo("hackerearth", 36, 28, 25.92, "#9AA6FF"),
+        '<text x="70" y="47" font-size="18" fill="%s" font-weight="700">HackerEarth</text>' % CREAM,
+    ]
+    if isinstance(profile_url, str) and profile_url:
+        body.append(
+            '<a href=%s><text x="70" y="62" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, \'SFMono-Regular\', Menlo, Consolas, monospace">@%s</text></a>'
+            % (quoteattr(profile_url), escape(username))
+        )
+    else:
+        body.append(
+            '<text x="70" y="62" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, \'SFMono-Regular\', Menlo, Consolas, monospace">@%s</text>'
+            % escape(username)
+        )
+
+    metrics = _metrics(entry)
+    if not _has_data(entry):
+        body += _unavailable(entry, "HackerEarth", 36, 200)
+        return W, H, _doc(W, H, "HackerEarth profile figure", "HackerEarth statistics unavailable.", body, defs, font_family=FONT, xmlns_xlink=True)
+
+    points = _display_int(metrics.get("points"))
+    solved = _display_int(metrics.get("solved"))
+    submissions = _display_int(metrics.get("submissions"))
+    badge_count = _integer(metrics.get("badges_count"))
+    badges = metrics.get("badges") if isinstance(metrics.get("badges"), list) else []
+    priority = _prioritize_badges(badges)
+    featured = priority["featured"]
+    listed = priority["listed"][:5]
+
+    tier_label = ("%s TIER" % featured["name"].upper()) if featured else "NO MILESTONE"
+    body.append(
+        '<g transform="translate(560 30)">'
+        '<rect width="124" height="24" rx="12" fill="#1A1F44" stroke="%s" stroke-opacity="0.55"/>'
+        '<circle cx="14" cy="12" r="3.2" fill="%s"/>'
+        '<text x="24" y="15.6" font-size="9" fill="%s" font-weight="700" letter-spacing="1.6">%s</text>'
+        '</g>' % (GOLD, GOLD, GOLD, escape(tier_label))
+    )
+    body.append('<line x1="36" y1="84" x2="684" y2="84" stroke="#232A52"/>')
+
+    body.append('<text x="36" y="148" font-size="54" fill="%s" font-weight="700" letter-spacing="-1">%s</text>' % (CREAM, points or "n/a"))
+    body.append('<text x="38" y="168" font-size="8.5" fill="#9AA6FF" font-weight="700" letter-spacing="2.4">POINTS</text>')
+
+    for idx, (label, val) in enumerate((
+        ("SOLVED", solved),
+        ("SUBMISSIONS", submissions),
+        ("BADGES", str(badge_count) if badge_count is not None else None),
+    )):
+        rx = 36 + idx * 86
+        body.append('<rect x="%d" y="186" width="78" height="50" rx="9" fill="#151A3C" stroke="#232A52"/>' % rx)
+        body.append('<text x="%d" y="212" font-size="20" fill="%s" font-weight="700">%s</text>' % (rx + 11, CREAM, val or "n/a"))
+        body.append('<text x="%d" y="226" font-size="6.8" fill="%s" letter-spacing="1.3">%s</text>' % (rx + 11, MUTED_HE, label))
+
+    body.append('<rect x="36" y="250" width="250" height="136" rx="12" fill="#151A3C" stroke="%s" stroke-opacity="0.35"/>' % GOLD)
+    body.append('<clipPath id="mc"><rect x="36" y="250" width="250" height="136" rx="12"/></clipPath><circle cx="94" cy="318" r="62" fill="url(#glow)" clip-path="url(#mc)"/>')
+    m_uri = HACKEREARTH_BADGE_IMAGES.get("milestone_master", "")
+    if m_uri:
+        body.append('<image x="54" y="274" width="80" height="88" xlink:href="%s" href="%s" filter="url(#sh)"/>' % (m_uri, m_uri))
+    body.append('<text x="150" y="292" font-size="7" fill="%s" letter-spacing="1.6">MILESTONE</text>' % MUTED_HE)
+    m_name = featured["name"].upper() if featured else "NO MILESTONE"
+    body.append('<text x="150" y="318" font-size="22" fill="%s" font-weight="700" letter-spacing="1.5">%s</text>' % (GOLD, escape(m_name)))
+    body.append('<text x="150" y="336" font-size="8.5" fill="#C9CCE6">HackerEarth global badge</text>')
+    body.append('<rect x="150" y="350" width="106" height="3" rx="1.5" fill="%s" opacity="0.8"/>' % GOLD)
+    body.append('<text x="150" y="370" font-size="6.8" fill="%s" letter-spacing="0.6">%s POINTS EARNED</text>' % (MUTED_HE, points or "0"))
+
+    body.append('<line x1="310" y1="104" x2="310" y2="386" stroke="#232A52"/>')
+    body.append('<text x="330" y="112" font-size="8" fill="%s" letter-spacing="1.8">BADGES</text>' % MUTED_HE)
+    body.append('<text x="684" y="112" font-size="8" fill="%s" letter-spacing="1" text-anchor="end">HIGHEST PER TRACK</text>' % MUTED_HE)
+
+    track_styles = {
+        "basic programming": ("#F7B955", "basic_programming", 18.7, 10.0, 74.5, 84.0),
+        "algorithms": ("#C9CBD3", "algorithms", 18.7, 10.0, 74.5, 84.0),
+        "data structures": ("#F2A285", "data_structures", 18.7, 10.0, 74.5, 84.0),
+        "math": ("#2CC9BC", "math", 18.7, 10.0, 74.5, 84.0),
+        "language": ("#9FD8F0", "cpp_language", 19.7, 10.0, 72.7, 88.0),
+    }
+    positions = (
+        (330.0, 124),
+        (451.0, 124),
+        (572.0, 124),
+        (390.5, 265),
+        (511.5, 265),
+    )
+    for idx, item in enumerate(listed):
+        tx, ty = positions[idx]
+        fam_key = item["family"].strip().lower()
+        col, img_key, ix, iy, iw, ih = track_styles.get(
+            fam_key, ("#9AA6FF", "basic_programming", 18.7, 10.0, 74.5, 84.0),
+        )
+        uri = HACKEREARTH_BADGE_IMAGES.get(img_key, "")
+        title_txt = item["family"] if item["stars"] is not None else item["name"]
+        sub_txt = ("%d ★" % item["stars"]) if item["stars"] is not None else "Language badge"
+        card = [
+            '<g transform="translate(%.1f %d)">' % (tx, ty),
+            '<rect width="112" height="132" rx="11" fill="#151A3C" stroke="#232A52"/><rect width="112" height="132" rx="11" fill="url(#cellglow)"/>',
+            '<rect x="42.0" y="0" width="28" height="2.5" rx="1.2" fill="%s"/>' % col,
+        ]
+        if uri:
+            card.append('<image x="%.1f" y="%d" width="%.1f" height="%d" xlink:href="%s" href="%s" filter="url(#sh)"/>' % (ix, int(iy), iw, int(ih), uri, uri))
+        card.append('<text x="56.0" y="112" font-size="9.2" fill="%s" font-weight="600" text-anchor="middle">%s</text>' % (CREAM, escape(title_txt)))
+        card.append('<text x="56.0" y="125" font-size="8" fill="%s" font-weight="700" text-anchor="middle" letter-spacing="0.6">%s</text>' % (col, escape(sub_txt)))
+        card.append("</g>")
+        body.append("\n".join(card))
+
+    if not listed:
+        body.append('<text x="330" y="150" font-size="10" fill="%s">No earned achievements listed</text>' % MUTED_HE)
+
+    body.append('<text x="36" y="404" font-size="7" fill="#5F6690">All values from saved HackerEarth profile data</text>')
+
+    desc = (
+        "HackerEarth: %s points, %s solved, %s submissions, %s badges. %s milestone."
+        % (
+            points or "n/a",
+            solved or "n/a",
+            submissions or "n/a",
+            badge_count if badge_count is not None else "n/a",
+            featured["name"] if featured else "No",
+        )
+    )
+    return W, H, _doc(W, H, "HackerEarth profile figure", desc, body, defs, font_family=FONT, xmlns_xlink=True)
+
+
+def render_hackerrank_card(
+    entry: Optional[Dict[str, Any]],
+    helpers: Dict[str, Any],
+) -> Tuple[int, int, str]:
+    _metrics = helpers["metrics"]
+    _has_data = helpers["has_data"]
+    _display_int = helpers["display_int"]
+    _integer = helpers["integer"]
+    _logo = helpers["logo"]
+    _unavailable = helpers["unavailable"]
+    _doc = helpers["doc"]
+    _skill = helpers["skill"]
+
+    W, H = 720, 420
+    CREAM = "#F5F2EC"
+    GREEN = "#00EA64"
+    MUTED_HR = "#7C9A88"
+    FONT = "Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif"
+    username = str((entry or {}).get("username") or "prathamkashyap")
+    profile_url = (entry or {}).get("profile_url")
+
+    defs = """<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08170F"/><stop offset="1" stop-color="#040C08"/></linearGradient>
+  <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#00EA64" stop-opacity="0.13"/><stop offset="1" stop-color="#00EA64" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7DC65"/><stop offset="0.55" stop-color="#F2CF5B"/><stop offset="1" stop-color="#EDB954"/></linearGradient>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+  <radialGradient id="bglow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#F2CF5B" stop-opacity="0.18"/><stop offset="1" stop-color="#F2CF5B" stop-opacity="0"/></radialGradient>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.55"/></filter>
+  <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="0.7" fill="#00EA64" opacity="0.06"/></pattern>
+  <clipPath id="lg"><rect x="36" y="26" width="30" height="30" rx="7"/></clipPath>
+</defs>"""
+
+    def _star_poly(cx: float, cy: float, r_out: float, r_in: float, fill: str) -> str:
+        pts = []
+        for k in range(10):
+            rad = r_out if k % 2 == 0 else r_in
+            ang = math.radians(-90 + k * 36)
+            pts.append("%.2f,%.2f" % (cx + rad * math.cos(ang), cy + rad * math.sin(ang)))
+        return '<polygon points="%s" fill="%s"/>' % (" ".join(pts), fill)
+
+    body: List[str] = [
+        '<rect width="720" height="420" rx="18" fill="url(#bg)"/>',
+        '<rect width="720" height="420" rx="18" fill="url(#dots)"/>',
+        '<circle cx="150" cy="140" r="120" fill="url(#glow)"/>',
+        '<rect x="0.5" y="0.5" width="719" height="419" rx="18" fill="none" stroke="#15321F"/>',
+        '<g clip-path="url(#lg)">%s</g>' % _logo("hackerrank", 36, 26, 30.0, GREEN),
+        '<text x="76" y="47" font-size="18" fill="%s" font-weight="700">HackerRank</text>' % CREAM,
+    ]
+    if isinstance(profile_url, str) and profile_url:
+        body.append(
+            '<a href=%s><text x="76" y="62" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, \'SFMono-Regular\', Menlo, Consolas, monospace">@%s</text></a>'
+            % (quoteattr(profile_url), escape(username))
+        )
+    else:
+        body.append(
+            '<text x="76" y="62" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, \'SFMono-Regular\', Menlo, Consolas, monospace">@%s</text>'
+            % escape(username)
+        )
+
+    metrics = _metrics(entry)
+    if not _has_data(entry):
+        body += _unavailable(entry, "HackerRank", 36, 200)
+        return W, H, _doc(W, H, "HackerRank profile figure", "HackerRank statistics unavailable.", body, defs, font_family=FONT, xmlns_xlink=True)
+
+    challenges = _display_int(metrics.get("total_challenges_solved"))
+    total_stars = _display_int(metrics.get("total_stars"))
+    skill_badges = metrics.get("skill_badges") if isinstance(metrics.get("skill_badges"), dict) else {}
+
+    skills = (
+        ("Problem Solving", "problem_solving_stars", 100.8, 9.6, -14.5, -37.0, 29.0, 30.0),
+        ("C++", "cpp_stars", 230.4, 11.0, -20.0, -33.3, 40.0, 22.5),
+        ("Java", "java_stars", 360.0, 11.0, -11.1, -37.0, 22.3, 30.0),
+        ("Python", "python_stars", 489.6, 11.0, -14.9, -37.0, 29.9, 30.0),
+        ("SQL", "sql_stars", 619.2, 11.0, -14.5, -37.0, 29.0, 30.0),
+    )
+    parsed_skills = []
+    gold_count = 0
+    top_name, top_stars = "n/a", -1
+    best_name, best_rank_num = "n/a", None
+    for name, fallback, cx, title_sz, ix, iy, iw, ih in skills:
+        record = _skill(skill_badges, name) or {}
+        stars = _integer(record.get("stars"))
+        if stars is None:
+            stars = _integer(metrics.get(fallback))
+        if stars is not None and not 0 <= stars <= 6:
+            stars = None
+        if stars is not None and stars > 0:
+            gold_count += 1
+            if stars > top_stars:
+                top_stars = stars
+                top_name = name
+        solved_val = _display_int(record.get("solved"))
+        rank_num = _integer(record.get("rank"), minimum=1)
+        rank_val = _display_int(record.get("rank"), minimum=1)
+        if rank_num is not None and (best_rank_num is None or rank_num < best_rank_num):
+            best_rank_num = rank_num
+            best_name = name
+        parsed_skills.append((name, stars, solved_val, rank_val, cx, title_sz, ix, iy, iw, ih))
+
+    body.append(
+        '<g transform="translate(560 30)">'
+        '<rect width="124" height="24" rx="12" fill="#0D2618" stroke="%s" stroke-opacity="0.5"/>'
+        '%s'
+        '<text x="26" y="15.6" font-size="9" fill="%s" font-weight="700" letter-spacing="1.4">%d GOLD BADGES</text>'
+        '</g>' % (GREEN, _star_poly(15.0, 11.6, 5.0, 2.1, "#F2CF5B"), GREEN, gold_count)
+    )
+    body.append('<line x1="36" y1="84" x2="684" y2="84" stroke="#15321F"/>')
+    body.append('<text x="34" y="160" font-size="66" fill="%s" font-weight="700" letter-spacing="-1.5">%s</text>' % (CREAM, challenges or "n/a"))
+    body.append('<text x="38" y="180" font-size="8.5" fill="%s" font-weight="700" letter-spacing="2.4">CHALLENGES SOLVED</text>' % GREEN)
+
+    body.append('<rect x="330" y="106" width="110" height="76" rx="11" fill="#0B1D13" stroke="#15321F"/>')
+    body.append('<text x="344" y="126" font-size="6.8" fill="%s" letter-spacing="1.3">TOTAL STARS</text>' % MUTED_HR)
+    body.append(_star_poly(351.0, 151.0, 8.0, 3.4, "#F2CF5B"))
+    body.append('<text x="364" y="159" font-size="24" fill="%s" font-weight="700">%s</text>' % (CREAM, total_stars or "n/a"))
+
+    body.append('<rect x="452" y="106" width="110" height="76" rx="11" fill="#0B1D13" stroke="#15321F"/>')
+    body.append('<text x="466" y="126" font-size="6.8" fill="%s" letter-spacing="1.3">TOP BADGE</text>' % MUTED_HR)
+    body.append('<text x="466" y="159" font-size="24" fill="%s" font-weight="700">%s</text>' % (CREAM, ("%d★" % top_stars) if top_stars >= 0 else "n/a"))
+    body.append('<text x="466" y="173" font-size="7.2" fill="%s">%s</text>' % (MUTED_HR, escape(top_name)))
+
+    body.append('<rect x="574" y="106" width="110" height="76" rx="11" fill="#0B1D13" stroke="#15321F"/>')
+    body.append('<text x="588" y="126" font-size="6.8" fill="%s" letter-spacing="1.3">BEST RANK</text>' % MUTED_HR)
+    body.append('<text x="588" y="159" font-size="24" fill="%s" font-weight="700">%s</text>' % (GREEN, ("#%s" % _display_int(best_rank_num)) if best_rank_num is not None else "n/a"))
+    body.append('<text x="588" y="173" font-size="7.2" fill="%s">%s</text>' % (MUTED_HR, escape(best_name)))
+
+    body.append('<text x="36" y="214" font-size="8" fill="%s" letter-spacing="1.8">MY BADGES</text>' % MUTED_HR)
+    body.append('<line x1="104" y1="211" x2="684" y2="211" stroke="#15321F"/>')
+
+    outer_hex = "M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z"
+    inner_hex = "M-6.93,-51.50 Q0.00,-55.50 6.93,-51.50 L41.07,-31.75 Q48.00,-27.75 48.00,-19.75 L48.00,19.75 Q48.00,27.75 41.07,31.75 L6.93,51.50 Q0.00,55.50 -6.93,51.50 L-41.07,31.75 Q-48.00,27.75 -48.00,19.75 L-48.00,-19.75 Q-48.00,-27.75 -41.07,-31.75 Z"
+    for name, stars, solved_val, rank_val, cx, title_sz, ix, iy, iw, ih in parsed_skills:
+        uri = HACKERRANK_BADGE_IMAGES.get(name, "")
+        title_str = "%s: %s" % (escape(name), ("%d stars" % stars) if stars is not None else "unrated")
+        badge_lines = [
+            '<g transform="translate(%.1f 288)"><title>%s</title>' % (cx, title_str),
+            '<circle r="70" fill="url(#bglow)"/>',
+            '<path d="%s" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>' % outer_hex,
+            '<path d="%s" fill="url(#sheen)" stroke="#FFF1A8" stroke-opacity="0.55" stroke-width="0.8"/>' % inner_hex,
+        ]
+        if uri:
+            badge_lines.append('<image x="%.1f" y="%.1f" width="%.1f" height="%.1f" href="%s" xlink:href="%s"/>' % (ix, iy, iw, ih, uri, uri))
+        badge_lines.append('<text x="0" y="13" font-size="%s" fill="#39424E" font-weight="700" text-anchor="middle">%s</text>' % (title_sz, escape(name)))
+        if stars is not None and stars > 0:
+            spacing = 9.2
+            start_x = -(stars - 1) * spacing / 2.0
+            for s_idx in range(stars):
+                badge_lines.append(_star_poly(start_x + s_idx * spacing, 25.8, 3.8, 1.6, "#39424E"))
+        badge_lines.append("</g>")
+        body.append("\n".join(badge_lines))
+        if solved_val:
+            body.append('<text x="%.1f" y="372" font-size="9" fill="%s" font-weight="600" text-anchor="middle">%s solved</text>' % (cx, CREAM, solved_val))
+        if rank_val:
+            body.append('<text x="%.1f" y="386" font-size="8" fill="%s" font-weight="400" text-anchor="middle">rank #%s</text>' % (cx, MUTED_HR, rank_val))
+
+    desc = (
+        "HackerRank: %s challenges solved, %s total stars, %d gold badges."
+        % (challenges or "n/a", total_stars or "n/a", gold_count)
+    )
+    return W, H, _doc(W, H, "HackerRank profile figure", desc, body, defs, font_family=FONT, xmlns_xlink=True)
