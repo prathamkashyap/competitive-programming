@@ -14,7 +14,7 @@ from scripts.external_stats.leetcode import (
     _fetch_leetcode_graphql,
     _parse_topic_counts,
 )
-from scripts.external_stats.hackerrank_skill_icons import SKILL_ICONS
+from scripts.external_stats.badge_assets import HACKERRANK_BADGE_IMAGES
 from scripts.external_stats.platform_logos import LOGO_PATHS
 from scripts.external_stats.profile_visuals import (
     MASTERY_FILENAME,
@@ -364,9 +364,9 @@ class TestAchievementPresentation(unittest.TestCase):
         }
         for name, stars in expected.items():
             self.assertIn("<title>%s: %d stars</title>" % (name, stars), svg)
-        self.assertEqual(svg.count(HACKERRANK_HEX_PATH), 5)
-        self.assertEqual(svg.count("url(#hr-gold)"), 5)
-        self.assertEqual(svg.count("#FFFFFF"), 1)
+        self.assertEqual(svg.count("M-8.67,-56.01 Q0.00,-61.00"), 5)
+        self.assertEqual(svg.count("url(#gold)"), 5)
+        self.assertIn("5 GOLD BADGES", svg)
         self.assertIn('fill="#00EA64"', svg)
         self.assertIn("472", svg)
         self.assertIn(">26<", svg)
@@ -374,7 +374,7 @@ class TestAchievementPresentation(unittest.TestCase):
     def test_hackerrank_uses_supplied_icons(self):
         svg = generate_all_visuals(full_data())["platforms/hackerrank.svg"]
         for name in ("Problem Solving", "C++", "Java", "Python", "SQL"):
-            self.assertIn(SKILL_ICONS[name]["content"][:60], svg)
+            self.assertIn(HACKERRANK_BADGE_IMAGES[name][:60], svg)
 
     def test_hackerrank_display_size_legibility(self):
         cell_width = 430

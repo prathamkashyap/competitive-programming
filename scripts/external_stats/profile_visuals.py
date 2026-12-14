@@ -25,7 +25,12 @@ from xml.etree import ElementTree
 from xml.sax.saxutils import escape, quoteattr
 
 from .badge_assets import CODECHEF_BADGE_IMAGES, CODECHEF_DAILY_STREAK_GEM, LEETCODE_BADGE_IMAGES
-from .extra_renderers import render_codechef_card, render_geeksforgeeks_card
+from .extra_renderers import (
+    render_codechef_card,
+    render_geeksforgeeks_card,
+    render_hackerearth_card,
+    render_hackerrank_card,
+)
 from .hackerrank_skill_icons import SKILL_ICONS
 from .mastery_renderer import render_mastery_card
 from .platform_art import CODECHEF_DIAMOND
@@ -807,74 +812,19 @@ def _earned_badge(
 
 
 def _render_hackerrank(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 720, 420
-    BG, PANEL = "#06120C", "#0B1B12"
-    GREEN, CREAM, MUTED_HR = "#00EA64", "#F5F2EC", "#7C9A88"
-
-    defs = """<defs>
-  <linearGradient id="hr-gold" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFE45C"/>
-    <stop offset="0.48" stop-color="#FFD43B"/>
-    <stop offset="1" stop-color="#F5C52D"/>
-  </linearGradient>
-  <linearGradient id="hr-inner" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="#FFF3A0" stop-opacity="0.35"/>
-    <stop offset="1" stop-color="#FFF3A0" stop-opacity="0"/>
-  </linearGradient>
-  <radialGradient id="hr-glow" cx="0.5" cy="0.5" r="0.5">
-    <stop offset="0" stop-color="#00EA64" stop-opacity="0.16"/>
-    <stop offset="1" stop-color="#00EA64" stop-opacity="0"/>
-  </radialGradient>
-</defs>"""
-
-    body = [
-        _r(0, 0, W, H, BG, rx=16),
-        _c(180, 90, 220, "url(#hr-glow)"),
-        _r(0.5, 0.5, W - 1, H - 1, "none", rx=16, stroke="#15321F", stroke_width=1),
-        # Brand-green square with the HackerRank mark in white: a white plate
-        # sits under the green logo path, so only the letter cut-outs stay white.
-        _r(36, 24, 36, 36, GREEN, rx=8),
-        _r(41, 29, 26, 26, "#FFFFFF"),
-        _logo("hackerrank", 41, 29, 26, GREEN),
-        _t(84, 48, "HackerRank", size=18, fill=CREAM, weight=700),
-    ]
-    body += _identity(entry, 36, 80)
-
-    metrics = _metrics(entry)
-    if not _has_data(entry):
-        body += _unavailable(entry, "HackerRank", 36, 200)
-        return W, H, _doc(W, H, "HackerRank profile figure", "HackerRank statistics unavailable.", body, defs)
-
-    challenges = _display_int(metrics.get("total_challenges_solved"))
-    total_stars = _display_int(metrics.get("total_stars"))
-    skill_badges = metrics.get("skill_badges") if isinstance(metrics.get("skill_badges"), dict) else {}
-
-    body.append(_t(36, 164, challenges or "n/a", size=54, fill=CREAM, weight=700))
-    body.append(_t(40, 184, "CHALLENGES SOLVED", size=8, fill=GREEN, spacing=2.0, weight=700))
-
-    body.append(_star(256, 148, 8, "#D9A93F"))
-    body.append(_t(272, 164, total_stars or "n/a", size=30, fill=CREAM, weight=700))
-    body.append(_t(274, 184, "TOTAL STARS", size=8, fill=GREEN, spacing=1.8))
-
-    skills = (
-        ("Problem Solving", "problem_solving_stars"),
-        ("C++", "cpp_stars"),
-        ("Java", "java_stars"),
-        ("Python", "python_stars"),
-        ("SQL", "sql_stars"),
+    return render_hackerrank_card(
+        entry,
+        {
+            "metrics": _metrics,
+            "has_data": _has_data,
+            "display_int": _display_int,
+            "integer": _integer,
+            "logo": _logo,
+            "unavailable": _unavailable,
+            "doc": _doc,
+            "skill": _skill,
+        },
     )
-    for index, (name, fallback) in enumerate(skills):
-        record = _skill(skill_badges, name) or {}
-        stars = _integer(record.get("stars"))
-        if stars is None:
-            stars = _integer(metrics.get(fallback))
-        if stars is not None and not 0 <= stars <= 6:
-            stars = None
-        solved = _display_int(record.get("solved"))
-        rank = _display_int(record.get("rank"))
-        body += _earned_badge(name, stars, solved, rank, 30 + index * 138, 196)
-
-    return W, H, _doc(W, H, "HackerRank profile figure", "HackerRank challenge totals and five earned skill badges.", body, defs)
 
 
 def _skill(badges: Dict[str, Any], name: str) -> Optional[Dict[str, Any]]:
@@ -938,89 +888,19 @@ def prioritize_badges(badges: Any, limit: int = 6) -> Dict[str, Any]:
 
 
 def _render_hackerearth(entry: Optional[Dict[str, Any]]) -> Tuple[int, int, str]:
-    W, H = 720, 420
-    BG, PANEL = "#0E1128", "#151A38"
-    BLUE, LIGHT, GOLD = "#5C6BFF", "#9AA6FF", "#E8B04B"
-    CREAM, MUTED_HE = "#F5F2EC", "#8890B8"
-
-    defs = """<defs>
-  <radialGradient id="he-medal" cx="0.4" cy="0.3" r="0.8">
-    <stop offset="0" stop-color="#3B4AA8"/>
-    <stop offset="1" stop-color="#141A3A"/>
-  </radialGradient>
-</defs>"""
-
-    body = [
-        _r(0, 0, W, H, BG, rx=18),
-        _r(0.5, 0.5, W - 1, H - 1, "none", rx=18, stroke="#232A52", stroke_width=1),
-        _logo("hackerearth", 36, 26, 26, LIGHT),
-        _t(70, 47, "HackerEarth", size=18, fill=CREAM, weight=700),
-    ]
-    body += _identity(entry, 36, 72)
-
-    metrics = _metrics(entry)
-    if not _has_data(entry):
-        body += _unavailable(entry, "HackerEarth", 36, 200)
-        return W, H, _doc(W, H, "HackerEarth profile figure", "HackerEarth statistics unavailable.", body, defs)
-
-    points = _display_int(metrics.get("points"))
-    solved = _display_int(metrics.get("solved"))
-    submissions = _display_int(metrics.get("submissions"))
-    badge_count = _integer(metrics.get("badges_count"))
-    badges = metrics.get("badges") if isinstance(metrics.get("badges"), list) else []
-    priority = prioritize_badges(badges)
-    featured = priority["featured"]
-
-    body.append(_t(40, 160, points or "n/a", size=56, fill=CREAM, weight=700))
-    body.append(_t(44, 182, "POINTS", size=8.5, fill=LIGHT, spacing=2.2, weight=700))
-
-    for index, (label, value) in enumerate((
-        ("SOLVED", solved),
-        ("SUBMISSIONS", submissions),
-        ("BADGES", badge_count if badge_count is not None else None),
-    )):
-        x = 40 + index * 120
-        body.append(_t(x, 228, value or "n/a", size=24, fill=CREAM, weight=700))
-        body.append(_t(x, 246, label, size=7.2, fill=MUTED_HE, spacing=1.4))
-
-    body.append(_l(310, 120, 310, 388, "#232A52", 1, 0.8))
-
-    medal_x, medal_y = 175.0, 335.0
-    body.append(_c(medal_x, medal_y, 66, "none", stroke=GOLD, stroke_width=0.8, opacity=0.45))
-    body.append(_c(medal_x, medal_y, 58, "url(#he-medal)", stroke=GOLD, stroke_width=1.4))
-    body.append(_c(medal_x, medal_y, 46, "none", stroke=GOLD, stroke_width=0.8, opacity=0.8))
-    body.append(_p(
-        "M%s 322 Q%s 352 %s 352 Q%s 352 %s 322"
-        % (_n(medal_x - 34), _n(medal_x - 18), _n(medal_x), _n(medal_x + 18), _n(medal_x + 34)),
-        "none", stroke=GOLD, stroke_width=1, opacity=0.8,
-    ))
-    if featured:
-        body.append(_t(medal_x, medal_y - 2, featured["name"].upper(), size=15, fill=GOLD, anchor="middle", weight=700, spacing=1.6))
-        body.append(_t(medal_x, medal_y + 16, "HACKEREARTH MILESTONE", size=5.8, fill=MUTED_HE, anchor="middle", spacing=0.8))
-    else:
-        body.append(_t(medal_x, medal_y + 4, "NO MILESTONE", size=11, fill=MUTED_HE, anchor="middle", spacing=1.0))
-
-    body.append(_t(330, 132, "ACHIEVEMENTS", size=8, fill=MUTED_HE, spacing=1.8))
-    listed = priority["listed"]
-    for index, item in enumerate(listed):
-        row = 160 + index * 42
-        body.append(_l(330, row - 16, 684, row - 16, "#232A52", 1, 0.8))
-        body.append(_p(_hexagon_path(342, row - 3, 11), "#1D2448", stroke=GOLD, stroke_width=1))
-        if item["stars"]:
-            body.append(_t(342, row, str(item["stars"]), size=7.5, fill=GOLD, anchor="middle", weight=700))
-        else:
-            body.append(_star(342, row - 4, 3.4, GOLD))
-        body.append(_t(362, row + 3, item["name"], size=9.5, fill=CREAM))
-        suffix = ("%d★" % item["stars"]) if item["stars"] is not None else ""
-        if suffix:
-            body.append(_t(684, row + 3, suffix, size=9, fill=GOLD, anchor="end", weight=700))
-
-    if not listed:
-        body.append(_t(330, 170, "No earned achievements listed", size=10, fill=MUTED_HE))
-
-    body.append(_t(330, 384, "Highest achievement per track · all values from saved profile data", size=7.2, fill=MUTED_HE))
-
-    return W, H, _doc(W, H, "HackerEarth profile figure", "HackerEarth points, solved, submissions, Master milestone and prioritized achievements.", body, defs)
+    return render_hackerearth_card(
+        entry,
+        {
+            "metrics": _metrics,
+            "has_data": _has_data,
+            "display_int": _display_int,
+            "integer": _integer,
+            "logo": _logo,
+            "unavailable": _unavailable,
+            "doc": _doc,
+            "prioritize_badges": prioritize_badges,
+        },
+    )
 
 
 # ---------------------------------------------------------------------------
