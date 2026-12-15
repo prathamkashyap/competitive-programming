@@ -1,6 +1,9 @@
 # LeetCode Solutions
 
-My LeetCode problem solutions.
+Curated and annotated LeetCode solutions.
+
+> [!NOTE]
+> All **1,071** accepted LeetCode submissions (**599** unique problems) imported from your submission export are archived under [`submissions/leetcode/`](../submissions/leetcode/) with metadata tracked in [`data/submissions/leetcode.json`](../data/submissions/leetcode.json). This directory is reserved for manually curated or annotated write-ups.
 
 ---
 

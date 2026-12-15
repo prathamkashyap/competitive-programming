@@ -8,10 +8,11 @@ GitHub-hosted Actions runner, preserves the original submitted source text, and
 opens a reviewed pull request. Source code is never downloaded into the local
 developer checkout by the workflows in this repository.
 
-> [!IMPORTANT]
-> No accepted submission has been imported yet. The foundation, tests, and
-> workflow are implemented, but the archive becomes populated only after a real
-> GitHub Actions execution and a reviewed pull request are merged.
+> [!NOTE]
+> `submissions/leetcode/` and `data/submissions/leetcode.json` are populated
+> with **1,071** accepted LeetCode submissions across **599** unique problems
+> imported via `scripts/import_leetcode.py`. Automated cloud-only Codeforces
+> synchronization runs via GitHub Actions once enabled.
 
 ---
 
@@ -25,7 +26,7 @@ not treated as evidence of source-export capability.
 | Platform | Source Import | Current state |
 | :--- | :--- | :--- |
 | Codeforces | `implemented` | Official API `user.status` with `includeSources=true`. |
-| LeetCode | `blocked pending verification` | Permitted source export/API must be verified first. |
+| LeetCode | `local export` | Local import via `scripts/import_leetcode.py` (`--from-file` or session cookies). |
 | CodeChef | `blocked pending verification` | Permitted source export/API must be verified first. |
 | HackerRank | `blocked pending verification` | Personal practice-source export/API must be verified first. |
 | HackerEarth | `blocked pending verification` | Permitted source export/API must be verified first. |
@@ -38,15 +39,21 @@ account export, respect authentication and platform restrictions, and never
 bypass anti-bot protections, paywalls, or access controls. Browser cookies,
 session tokens, and passwords must never be committed.
 
-### Local LeetCode session export (`scripts/import_leetcode.py`)
+### Local LeetCode session & file export (`scripts/import_leetcode.py`)
 
 LeetCode does not provide an official developer API key or bulk submission
-download, so it remains `blocked pending verification` for automated GitHub
-Actions runs. To archive your own accepted LeetCode submissions from your Mac
-into `submissions/leetcode/` and `data/submissions/leetcode.json` without
-storing cookies in GitHub Actions or git:
+download, so it remains excluded from automated GitHub Actions runs. To archive
+your own accepted LeetCode submissions from your Mac into `submissions/leetcode/`
+and `data/submissions/leetcode.json` without storing cookies in GitHub Actions or
+git, you can import either from a browser-exported JSON file or using live
+session cookies:
 
 ```bash
+# Option 1: Import from a browser-exported JSON file
+python3 scripts/import_leetcode.py --from-file ~/Downloads/leetcode-submissions.json --dry-run
+python3 scripts/import_leetcode.py --from-file ~/Downloads/leetcode-submissions.json
+
+# Option 2: Fetch directly using session cookies (held in memory only)
 export LEETCODE_SESSION="<from browser DevTools>"
 export LEETCODE_CSRF_TOKEN="<optional csrftoken from browser DevTools>"
 python3 scripts/import_leetcode.py --dry-run --max-pages 1

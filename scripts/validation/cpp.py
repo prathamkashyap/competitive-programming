@@ -5,8 +5,10 @@ Compilation is syntax-only where possible to avoid linker conflicts between
 files that each define ``main``. Nothing here executes a solution.
 """
 
+import re
 import shutil
 import subprocess
+import tempfile
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
@@ -66,6 +68,124 @@ def toolchain_info(compiler: str, flags: List[str]) -> Dict[str, object]:
     }
 
 
+_LEETCODE_PRELUDE = """#include <algorithm>
+#include <array>
+#include <bitset>
+#include <cassert>
+#include <cctype>
+#include <climits>
+#include <cmath>
+#include <cstdint>
+#include <cstring>
+#include <deque>
+#include <functional>
+#include <iomanip>
+#include <iostream>
+#include <iterator>
+#include <limits>
+#include <list>
+#include <map>
+#include <memory>
+#include <numeric>
+#include <queue>
+#include <random>
+#include <set>
+#include <sstream>
+#include <stack>
+#include <string>
+#include <tuple>
+#include <unordered_map>
+#include <unordered_set>
+#include <utility>
+#include <vector>
+using namespace std;
+#if !defined(__GLIBCXX__)
+template <typename T>
+inline T __gcd(T a, T b) { return std::gcd(a, b); }
+#endif
+"""
+
+_LEETCODE_LIST_NODE = """
+struct ListNode {
+    int val;
+    ListNode *next;
+    ListNode() : val(0), next(nullptr) {}
+    ListNode(int x) : val(x), next(nullptr) {}
+    ListNode(int x, ListNode *next) : val(x), next(next) {}
+};
+"""
+
+_LEETCODE_TREE_NODE = """
+struct TreeNode {
+    int val;
+    TreeNode *left;
+    TreeNode *right;
+    TreeNode() : val(0), left(nullptr), right(nullptr) {}
+    TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+    TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+};
+"""
+
+_LEETCODE_NODE = """
+class Node {
+public:
+    int val = 0;
+    bool isLeaf = false;
+    vector<Node*> neighbors;
+    vector<Node*> children;
+    Node* left = nullptr;
+    Node* right = nullptr;
+    Node* next = nullptr;
+    Node* random = nullptr;
+    Node* topLeft = nullptr;
+    Node* topRight = nullptr;
+    Node* bottomLeft = nullptr;
+    Node* bottomRight = nullptr;
+    Node() = default;
+    Node(int _val) : val(_val) {}
+    Node(int _val, vector<Node*> _neighbors) : val(_val), neighbors(_neighbors) {}
+    Node(int _val, Node* _left, Node* _right, Node* _next)
+        : val(_val), left(_left), right(_right), next(_next) {}
+    Node(bool _val, bool _isLeaf) : val(_val), isLeaf(_isLeaf) {}
+    Node(bool _val, bool _isLeaf, Node* _topLeft, Node* _topRight, Node* _bottomLeft, Node* _bottomRight)
+        : val(_val), isLeaf(_isLeaf), topLeft(_topLeft), topRight(_topRight),
+          bottomLeft(_bottomLeft), bottomRight(_bottomRight) {}
+};
+"""
+
+
+def _strip_cpp_comments(source: str) -> str:
+    stripped = re.sub(r"/\*.*?\*/", "", source, flags=re.DOTALL)
+    return re.sub(r"//.*", "", stripped)
+
+
+def _build_leetcode_wrapper(filepath: Path) -> Optional[str]:
+    if "leetcode" not in filepath.parts:
+        return None
+    try:
+        source = filepath.read_text(encoding="utf-8")
+    except (OSError, UnicodeDecodeError):
+        return None
+
+    code = _strip_cpp_comments(source)
+    if re.search(r"^\s*#\s*include\b", code, flags=re.MULTILINE):
+        return None
+
+    parts = [_LEETCODE_PRELUDE]
+    if re.search(r"\bListNode\b", code) and not re.search(r"\b(?:struct|class)\s+ListNode\b", code):
+        parts.append(_LEETCODE_LIST_NODE)
+    if re.search(r"\bTreeNode\b", code) and not re.search(r"\b(?:struct|class)\s+TreeNode\b", code):
+        parts.append(_LEETCODE_TREE_NODE)
+    if re.search(r"\bNode\b", code) and not re.search(r"\b(?:struct|class)\s+Node\b", code):
+        parts.append(_LEETCODE_NODE)
+    if re.search(r"\bguess\s*\(", code) and not re.search(r"\bint\s+guess\s*\(", code):
+        parts.append("int guess(int num);\n")
+    if re.search(r"\bisBadVersion\s*\(", code) and not re.search(r"\bbool\s+isBadVersion\s*\(", code):
+        parts.append("bool isBadVersion(int version);\n")
+    parts.append(source)
+    return "\n".join(parts)
+
+
 def compile_file(
     filepath: Path,
     compiler: str,
@@ -82,8 +202,23 @@ def compile_file(
     filepath = Path(filepath)
     root = Path(repo_root) if repo_root is not None else filepath.parent
     syntax_flags = list(flags) + ["-fsyntax-only"]
+    wrapper_source = _build_leetcode_wrapper(filepath)
 
     try:
+        if wrapper_source is not None:
+            with tempfile.TemporaryDirectory(prefix="validation-cpp-") as tmp_dir:
+                wrapped_path = Path(tmp_dir) / filepath.name
+                wrapped_path.write_text(wrapper_source, encoding="utf-8")
+                result = subprocess.run(
+                    [compiler] + syntax_flags + [str(wrapped_path)],
+                    capture_output=True,
+                    text=True,
+                    timeout=30,
+                )
+                if result.returncode == 0:
+                    return CompileResult(success=True)
+                return CompileResult(success=False, error=result.stderr)
+
         result = subprocess.run(
             [compiler] + syntax_flags + [str(filepath)],
             capture_output=True,
