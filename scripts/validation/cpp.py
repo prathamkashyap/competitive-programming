@@ -78,6 +78,7 @@ _LEETCODE_PRELUDE = """#include <algorithm>
 #include <cstdint>
 #include <cstring>
 #include <deque>
+#include <exception>
 #include <functional>
 #include <iomanip>
 #include <iostream>
@@ -92,6 +93,7 @@ _LEETCODE_PRELUDE = """#include <algorithm>
 #include <set>
 #include <sstream>
 #include <stack>
+#include <stdexcept>
 #include <string>
 #include <tuple>
 #include <unordered_map>
@@ -160,7 +162,7 @@ def _strip_cpp_comments(source: str) -> str:
 
 
 def _build_leetcode_wrapper(filepath: Path) -> Optional[str]:
-    if "leetcode" not in filepath.parts:
+    if "leetcode" not in filepath.parts and "hackerrank" not in filepath.parts:
         return None
     try:
         source = filepath.read_text(encoding="utf-8")
