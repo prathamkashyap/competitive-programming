@@ -20,8 +20,8 @@ def extension_for_language(language: Optional[str]) -> Optional[str]:
 
     name = str(language).strip().lower()
 
-    # C++ variants: GNU C++17, Clang++17, MS C++ 2017, GNU G++20, LeetCode "cpp"
-    if "++" in name or name == "cpp":
+    # C++ variants: GNU C++17, Clang++17, MS C++ 2017, GNU G++20, LeetCode "cpp", HackerRank "cpp14"/"cpp20"
+    if "++" in name or name == "cpp" or name.startswith("cpp"):
         return ".cpp"
 
     # C# must be checked before plain C.
