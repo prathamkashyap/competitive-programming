@@ -4,7 +4,7 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 150497,
+      "global_rank": 149975,
       "reputation": 0,
       "solution_count": 0,
       "solved": 600,
@@ -283,7 +283,7 @@
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-15T07:45:46.244907+00:00",
+    "retrieved_at": "2026-12-15T14:16:03.973059+00:00",
     "status": "success",
     "error": null
   },
@@ -302,7 +302,7 @@
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-15T07:45:49.093137+00:00",
+    "retrieved_at": "2026-12-15T14:16:06.643177+00:00",
     "status": "success",
     "error": null
   },
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-15T07:45:50.268768+00:00",
+    "retrieved_at": "2026-12-15T14:16:07.166197+00:00",
     "status": "success",
     "error": null
   },
@@ -353,19 +353,19 @@
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66319
+          "rank": 66321
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234592
+          "rank": 234606
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357178
+          "rank": 357207
         },
         "Sql": {
           "stars": 5,
@@ -403,15 +403,15 @@
           "score": 14989.000000000002
         },
         "Python": {
-          "rank": 357178,
+          "rank": 357207,
           "score": 405.0
         },
         "C++": {
-          "rank": 66319,
+          "rank": 66321,
           "score": 425.0
         },
         "Java": {
-          "rank": 234592,
+          "rank": 234606,
           "score": 258.0
         },
         "Data Structures": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211217,
+          "rank": 1211230,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-15T07:45:52.491642+00:00",
+    "retrieved_at": "2026-12-15T14:16:07.830693+00:00",
     "status": "success",
     "error": null
   },
@@ -448,10 +448,6 @@
       "submissions": 394,
       "contest_rating": 0,
       "badges": [
-        "Algorithms - 1 Star",
-        "Algorithms - 2 Stars",
-        "Algorithms - 3 Stars",
-        "Algorithms - 4 Stars",
         "Novice",
         "Amateur",
         "Explorer",
@@ -459,23 +455,27 @@
         "Master",
         "Math - 1 Star",
         "Math - 2 Stars",
-        "C++ language",
+        "Data Structures - 1 Star",
+        "Data Structures - 2 Stars",
+        "Data Structures - 3 Stars",
         "Basic Programming - 1 Star",
         "Basic Programming - 2 Stars",
         "Basic Programming - 3 Stars",
         "Basic Programming - 4 Stars",
         "Basic Programming - 5 Stars",
         "Basic Programming - 6 Stars",
-        "Data Structures - 1 Star",
-        "Data Structures - 2 Stars",
-        "Data Structures - 3 Stars"
+        "Algorithms - 1 Star",
+        "Algorithms - 2 Stars",
+        "Algorithms - 3 Stars",
+        "Algorithms - 4 Stars",
+        "C++ language"
       ],
       "badges_count": 21
     },
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-15T07:45:53.135834+00:00",
+    "retrieved_at": "2026-12-15T14:16:09.731281+00:00",
     "status": "success",
     "error": null
   },
@@ -500,7 +500,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-15T07:45:56.316171+00:00",
+    "retrieved_at": "2026-12-15T14:16:11.122812+00:00",
     "status": "success",
     "error": null
   }
