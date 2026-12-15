@@ -139,9 +139,9 @@ The three rings group LeetCode topics into **Fundamental** (inner), **Intermedia
 
 | Path | Contents |
 | :--- | :--- |
-| [`codeforces/`](codeforces/) | Primary solution library, grouped by problem rating. |
-| [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/) | Platform folders mirroring the external profiles. |
-| `submissions/` | Cloud-imported source archive, added by a reviewed import pull request. |
+| [`codeforces/`](codeforces/) | Primary curated solution library, grouped by problem rating. |
+| [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/) | Platform folders mirroring the external profiles (for curated write-ups). |
+| [`submissions/`](submissions/) | Imported submission archive (currently **1,071** accepted LeetCode submissions across **599** problems under [`submissions/leetcode/`](submissions/leetcode/)). |
 | [`templates/`](templates/) | Copy-paste C++, Python and Java contest templates. |
 | [`notes/`](notes/) | Theory, cheat sheets and [common pitfalls](notes/pitfalls/). |
 | [`patterns/`](patterns/) | Algorithmic pattern notes. |
@@ -149,36 +149,38 @@ The three rings group LeetCode topics into **Fundamental** (inner), **Intermedia
 | [`docs/`](docs/) | Documentation, generated reports and the [dashboard](docs/dashboard/index.html). |
 | [`scripts/`](scripts/) | Statistics, validation and submission-import tooling. |
 | `data/validation/` | Persistent multi-language validation ledger. |
-| `data/submissions/` | Metadata manifests for the submission archive. |
+| [`data/submissions/`](data/submissions/) | Metadata manifests for the submission archive (`leetcode.json`). |
 
-`submissions/`, `data/submissions/` and their manifests are created by the import
-workflow when the first reviewed import is merged; they are not placeholders for
-hand-written solutions.
+`submissions/` and `data/submissions/` hold imported raw submissions and their
+manifests; they are kept separate from hand-curated solutions and are excluded
+from `docs/generated/stats.md` counts.
 
 ---
 
 ## Submission Synchronization
 
-Accepted Codeforces submissions can be synchronized entirely in the cloud, so no
-submitted source needs to be stored on the development machine.
+Accepted Codeforces submissions can be synchronized in the cloud, and accepted
+LeetCode submissions can be imported locally from a browser export or session
+into `submissions/leetcode/`:
 
 ```text
-Codeforces API
-  -> GitHub-hosted runner (source retrieval)
+Codeforces API / LeetCode Export
+  -> source retrieval & normalization
   -> identity, metadata and SHA-256 checks
   -> language validation (C++ / Python / Java)
   -> metadata manifest + persistent validation ledger
-  -> reviewable import pull request
-  -> manual review and merge into main
+  -> reviewable pull request / commit into main
 ```
 
-- **Implemented connector:** Codeforces, using the official `user.status` API
+- **Implemented cloud connector:** Codeforces, using the official `user.status` API
   with `includeSources` and an authenticated API key.
-- **Not automatic source importers:** LeetCode, CodeChef, HackerRank,
+- **Local LeetCode importer:** `scripts/import_leetcode.py` supports importing
+  from a browser-exported JSON file (`--from-file`) or live session cookies.
+- **Not automatic cloud importers:** LeetCode, CodeChef, HackerRank,
   HackerEarth and GeeksforGeeks remain subject to documented export-permission
   and policy checks.
-- The importer refuses real retrieval outside a GitHub-hosted Actions runner,
-  including dry runs.
+- The cloud importer (`scripts/import_submissions`) refuses real retrieval
+  outside a GitHub-hosted Actions runner, including dry runs.
 - Dry runs retrieve and count in memory without writing source files, manifests,
   checkpoints, branches or pull requests.
 
