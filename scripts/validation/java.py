@@ -160,6 +160,55 @@ def public_type_name(source: str) -> Optional[str]:
     return match.group(1) if match else None
 
 
+_LEETCODE_JAVA_HELPERS = {
+    "ListNode": (
+        "public class ListNode {\n"
+        "    public int val;\n"
+        "    public ListNode next;\n"
+        "    public ListNode() {}\n"
+        "    public ListNode(int val) { this.val = val; }\n"
+        "    public ListNode(int val, ListNode next) { this.val = val; this.next = next; }\n"
+        "}\n"
+    ),
+    "TreeNode": (
+        "public class TreeNode {\n"
+        "    public int val;\n"
+        "    public TreeNode left;\n"
+        "    public TreeNode right;\n"
+        "    public TreeNode() {}\n"
+        "    public TreeNode(int val) { this.val = val; }\n"
+        "    public TreeNode(int val, TreeNode left, TreeNode right) {\n"
+        "        this.val = val; this.left = left; this.right = right;\n"
+        "    }\n"
+        "}\n"
+    ),
+    "Node": (
+        "import java.util.*;\n"
+        "public class Node {\n"
+        "    public int val;\n"
+        "    public boolean isLeaf;\n"
+        "    public List<Node> neighbors;\n"
+        "    public List<Node> children;\n"
+        "    public Node left, right, next, random, topLeft, topRight, bottomLeft, bottomRight;\n"
+        "    public Node() {}\n"
+        "    public Node(int val) { this.val = val; this.neighbors = new ArrayList<>(); }\n"
+        "    public Node(int val, List<Node> neighbors) { this.val = val; this.neighbors = neighbors; }\n"
+        "    public Node(boolean val, boolean isLeaf) { this.isLeaf = isLeaf; }\n"
+        "}\n"
+    ),
+    "GuessGame": (
+        "public class GuessGame {\n"
+        "    protected int guess(int num) { return 0; }\n"
+        "}\n"
+    ),
+    "VersionControl": (
+        "public class VersionControl {\n"
+        "    protected boolean isBadVersion(int version) { return false; }\n"
+        "}\n"
+    ),
+}
+
+
 def validate_java(
     path: Path,
     javac: str = "javac",
@@ -172,13 +221,15 @@ def validate_java(
     The archive file is copied, never modified. Package directories and the
     public type filename are reconstructed so ``javac`` accepts the source.
     """
+    path = Path(path)
     try:
-        source = Path(path).read_text(encoding="utf-8")
+        source = path.read_text(encoding="utf-8")
     except (OSError, UnicodeDecodeError):
         return CompileResult(success=False, error="Java source could not be read")
 
     package = declared_package(source)
     public_type = public_type_name(source)
+    is_leetcode = "leetcode" in path.parts
 
     with tempfile.TemporaryDirectory(prefix="submission-java-") as temporary:
         workspace = Path(temporary)
@@ -186,16 +237,34 @@ def validate_java(
         target_dir = source_root / Path(*package.split(".")) if package else source_root
         target_dir.mkdir(parents=True, exist_ok=True)
 
-        filename = "%s.java" % (public_type or Path(path).stem)
+        compiled_source = source
+        if is_leetcode and not package:
+            masked = mask_java_non_code(source)
+            if "import java.util." not in masked:
+                compiled_source = "import java.util.*;\nimport java.math.*;\n" + compiled_source
+            for helper_name, helper_code in _LEETCODE_JAVA_HELPERS.items():
+                if re.search(r"\b%s\b" % helper_name, masked) and not re.search(
+                    r"\bclass\s+%s\b" % helper_name, masked
+                ):
+                    (target_dir / ("%s.java" % helper_name)).write_text(
+                        helper_code, encoding="utf-8", newline=""
+                    )
+
+        filename = "%s.java" % (public_type or path.stem)
         target = target_dir / filename
-        target.write_text(source, encoding="utf-8", newline="")
+        target.write_text(compiled_source, encoding="utf-8", newline="")
 
         classes = workspace / "classes"
         classes.mkdir()
 
+        cmd = [javac] + list(DEFAULT_JAVAC_FLAGS)
+        if is_leetcode and not package:
+            cmd += ["-sourcepath", str(target_dir)]
+        cmd += ["-d", str(classes), str(target)]
+
         try:
             result = runner(
-                [javac] + list(DEFAULT_JAVAC_FLAGS) + ["-d", str(classes), str(target)],
+                cmd,
                 capture_output=True,
                 text=True,
                 timeout=timeout,
