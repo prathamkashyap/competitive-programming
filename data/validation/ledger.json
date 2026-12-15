@@ -294,6 +294,27 @@
       "validation_profile": "0ecfdae69032e1cce5cedeabb287b6a7af1a1c819c4beeb0a8f173bff510ac0a",
       "validator_version": "2.1.0"
     },
+    "codeforces/1000/1831B_Arraymerging.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/1831B_Arraymerging.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "61f07ab208c6a8b4974a05574690ea704617c6b44e50a81f8856ef4e208ff4ed",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-15T07:35:54.921961+00:00",
+      "validation_profile": "0ecfdae69032e1cce5cedeabb287b6a7af1a1c819c4beeb0a8f173bff510ac0a",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1000/1840C_SkiResort.cpp": {
       "language": "cpp",
       "path": "codeforces/1000/1840C_SkiResort.cpp",
@@ -342,27 +363,6 @@
       "platform": "codeforces",
       "result": "passed",
       "sha256": "6b70b79a253c85fc0621d271b11dd53b70cd831fcfbf0faa602126baeeabbf1d",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-14T06:18:49.986193+00:00",
-      "validation_profile": "0ecfdae69032e1cce5cedeabb287b6a7af1a1c819c4beeb0a8f173bff510ac0a",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/1000/1876A_HelmetsinNightLight.cpp": {
-      "language": "cpp",
-      "path": "codeforces/1000/1876A_HelmetsinNightLight.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "2bdbff0c199afb8fcdfbf5cadaa1588aaef560cfd70be7a755667bf327f19a23",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -8780,27 +8780,6 @@
       "platform": "codeforces",
       "result": "passed",
       "sha256": "9930ba29c5bed319219c0b3399f0b49246ce8f330ba8df47037197f5f3849e8c",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-14T06:18:49.986193+00:00",
-      "validation_profile": "0ecfdae69032e1cce5cedeabb287b6a7af1a1c819c4beeb0a8f173bff510ac0a",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/900/1742C_Stripes.cpp": {
-      "language": "cpp",
-      "path": "codeforces/900/1742C_Stripes.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "3fc5868059a870e8059d5c98094bc88deee2455f9877971d22669474cce2c833",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
