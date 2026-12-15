@@ -132,25 +132,29 @@ _LEETCODE_NODE = """
 class Node {
 public:
     int val = 0;
+    int data = 0;
     bool isLeaf = false;
     vector<Node*> neighbors;
     vector<Node*> children;
     Node* left = nullptr;
     Node* right = nullptr;
     Node* next = nullptr;
+    Node* prev = nullptr;
+    Node* bottom = nullptr;
     Node* random = nullptr;
+    Node* arb = nullptr;
     Node* topLeft = nullptr;
     Node* topRight = nullptr;
     Node* bottomLeft = nullptr;
     Node* bottomRight = nullptr;
     Node() = default;
-    Node(int _val) : val(_val) {}
-    Node(int _val, vector<Node*> _neighbors) : val(_val), neighbors(_neighbors) {}
+    Node(int _val) : val(_val), data(_val) {}
+    Node(int _val, vector<Node*> _neighbors) : val(_val), data(_val), neighbors(_neighbors) {}
     Node(int _val, Node* _left, Node* _right, Node* _next)
-        : val(_val), left(_left), right(_right), next(_next) {}
-    Node(bool _val, bool _isLeaf) : val(_val), isLeaf(_isLeaf) {}
+        : val(_val), data(_val), left(_left), right(_right), next(_next) {}
+    Node(bool _val, bool _isLeaf) : val(_val), data(_val), isLeaf(_isLeaf) {}
     Node(bool _val, bool _isLeaf, Node* _topLeft, Node* _topRight, Node* _bottomLeft, Node* _bottomRight)
-        : val(_val), isLeaf(_isLeaf), topLeft(_topLeft), topRight(_topRight),
+        : val(_val), data(_val), isLeaf(_isLeaf), topLeft(_topLeft), topRight(_topRight),
           bottomLeft(_bottomLeft), bottomRight(_bottomRight) {}
 };
 """
@@ -162,7 +166,7 @@ def _strip_cpp_comments(source: str) -> str:
 
 
 def _build_leetcode_wrapper(filepath: Path) -> Optional[str]:
-    if "leetcode" not in filepath.parts and "hackerrank" not in filepath.parts:
+    if not any(p in filepath.parts for p in ("leetcode", "hackerrank", "geeksforgeeks", "codechef")):
         return None
     try:
         source = filepath.read_text(encoding="utf-8")

@@ -39,7 +39,7 @@ def extension_for_language(language: Optional[str]) -> Optional[str]:
     if "java" in name:
         return ".java"
 
-    if "python" in name or "pypy" in name:
+    if "python" in name or "pypy" in name or name.startswith("pyth"):
         return ".py"
 
     if "kotlin" in name:
