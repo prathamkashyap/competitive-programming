@@ -229,7 +229,7 @@ def validate_java(
 
     package = declared_package(source)
     public_type = public_type_name(source)
-    is_leetcode = "leetcode" in path.parts
+    is_snippet_platform = "leetcode" in path.parts or "hackerrank" in path.parts
 
     with tempfile.TemporaryDirectory(prefix="submission-java-") as temporary:
         workspace = Path(temporary)
@@ -238,8 +238,11 @@ def validate_java(
         target_dir.mkdir(parents=True, exist_ok=True)
 
         compiled_source = source
-        if is_leetcode and not package:
+        if is_snippet_platform and not package:
             masked = mask_java_non_code(source)
+            if not re.search(r"\b(?:class|interface|enum|record)\s+\w+", masked):
+                compiled_source = "public class Solution {\n" + compiled_source + "\n}\n"
+                public_type = "Solution"
             if "import java.util." not in masked:
                 compiled_source = "import java.util.*;\nimport java.math.*;\n" + compiled_source
             for helper_name, helper_code in _LEETCODE_JAVA_HELPERS.items():
@@ -258,7 +261,7 @@ def validate_java(
         classes.mkdir()
 
         cmd = [javac] + list(DEFAULT_JAVAC_FLAGS)
-        if is_leetcode and not package:
+        if is_snippet_platform and not package:
             cmd += ["-sourcepath", str(target_dir)]
         cmd += ["-d", str(classes), str(target)]
 
