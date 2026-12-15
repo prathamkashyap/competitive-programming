@@ -4,15 +4,15 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 150946,
+      "global_rank": 150497,
       "reputation": 0,
       "solution_count": 0,
-      "solved": 599,
-      "ac_submissions": 1071,
+      "solved": 600,
+      "ac_submissions": 1074,
       "easy": 187,
-      "medium": 322,
+      "medium": 323,
       "hard": 90,
-      "submissions": 1180,
+      "submissions": 1183,
       "acceptance_rate": 90.8,
       "badges_count": 13,
       "badges": [
@@ -31,17 +31,17 @@
         "Top Interview 150"
       ],
       "active_badge": "100 Days Badge 2026",
-      "streak_days": 169,
-      "total_active_days": 173,
+      "streak_days": 170,
+      "total_active_days": 174,
       "active_years": [
         2024,
         2025,
         2026
       ],
       "languages": {
-        "C++": 578,
-        "Java": 124,
-        "Python3": 124,
+        "C++": 579,
+        "Java": 125,
+        "Python3": 125,
         "Pandas": 15
       },
       "topic_problem_counts": {
@@ -151,7 +151,7 @@
           {
             "tagName": "Depth-First Search",
             "tagSlug": "depth-first-search",
-            "problemsSolved": 55
+            "problemsSolved": 56
           },
           {
             "tagName": "Binary Search",
@@ -161,7 +161,7 @@
           {
             "tagName": "Breadth-First Search",
             "tagSlug": "breadth-first-search",
-            "problemsSolved": 47
+            "problemsSolved": 48
           },
           {
             "tagName": "Bit Manipulation",
@@ -223,7 +223,7 @@
           {
             "tagName": "Array",
             "tagSlug": "array",
-            "problemsSolved": 327
+            "problemsSolved": 328
           },
           {
             "tagName": "String",
@@ -243,7 +243,7 @@
           {
             "tagName": "Matrix",
             "tagSlug": "matrix",
-            "problemsSolved": 41
+            "problemsSolved": 42
           },
           {
             "tagName": "Stack",
@@ -273,17 +273,17 @@
         ]
       },
       "recent_ac": [
+        "Find All Groups of Farmland",
         "Count Fertile Pyramids in a Land",
         "Replace All Digits with Characters",
         "Maximum Product of Three Elements After One Replacement",
-        "Subsequence After One Replacement",
-        "Replace Elements in an Array"
+        "Subsequence After One Replacement"
       ]
     },
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-14T08:06:43.622578+00:00",
+    "retrieved_at": "2026-12-15T07:45:46.244907+00:00",
     "status": "success",
     "error": null
   },
@@ -297,12 +297,12 @@
       "rank": "newbie",
       "max_rank": "newbie",
       "title_photo": "https://userpic.codeforces.org/no-title.jpg",
-      "solved": 479
+      "solved": 480
     },
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-14T08:06:46.285589+00:00",
+    "retrieved_at": "2026-12-15T07:45:49.093137+00:00",
     "status": "success",
     "error": null
   },
@@ -316,7 +316,7 @@
       "max_rating": 922,
       "dsa_rating": 1067,
       "dsa_global_rank": 2341,
-      "solved": 725,
+      "solved": 726,
       "stars": 1,
       "league": "Rookie League",
       "badges": [
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-14T08:06:46.943490+00:00",
+    "retrieved_at": "2026-12-15T07:45:50.268768+00:00",
     "status": "success",
     "error": null
   },
@@ -345,27 +345,27 @@
       "skill_badges": {
         "Problem Solving": {
           "stars": 6,
-          "solved": 350,
-          "points": 19594.0,
-          "rank": 817
+          "solved": 351,
+          "points": 19674.0,
+          "rank": 809
         },
         "C++": {
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66318
+          "rank": 66319
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234544
+          "rank": 234592
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357123
+          "rank": 357178
         },
         "Sql": {
           "stars": 5,
@@ -383,9 +383,9 @@
           "points": 1.0
         }
       },
-      "total_challenges_solved": 475,
+      "total_challenges_solved": 476,
       "sql_rank": 1,
-      "problem_solving_rank": 817,
+      "problem_solving_rank": 809,
       "verified_skills": [
         "Algorithm",
         "Javascript(Intermediate)",
@@ -399,19 +399,19 @@
       "verified_skills_count": 8,
       "track_ranks": {
         "Algorithms": {
-          "rank": 1169,
-          "score": 14909.000000000002
+          "rank": 1163,
+          "score": 14989.000000000002
         },
         "Python": {
-          "rank": 357123,
+          "rank": 357178,
           "score": 405.0
         },
         "C++": {
-          "rank": 66318,
+          "rank": 66319,
           "score": 425.0
         },
         "Java": {
-          "rank": 234544,
+          "rank": 234592,
           "score": 258.0
         },
         "Data Structures": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211190,
+          "rank": 1211217,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-14T08:06:47.880995+00:00",
+    "retrieved_at": "2026-12-15T07:45:52.491642+00:00",
     "status": "success",
     "error": null
   },
@@ -443,22 +443,15 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.hackerearth.com/@prathamkashyap/",
     "metrics": {
-      "points": 7920,
-      "solved": 321,
-      "submissions": 392,
+      "points": 7960,
+      "solved": 323,
+      "submissions": 394,
       "contest_rating": 0,
       "badges": [
         "Algorithms - 1 Star",
         "Algorithms - 2 Stars",
         "Algorithms - 3 Stars",
         "Algorithms - 4 Stars",
-        "C++ language",
-        "Basic Programming - 1 Star",
-        "Basic Programming - 2 Stars",
-        "Basic Programming - 3 Stars",
-        "Basic Programming - 4 Stars",
-        "Basic Programming - 5 Stars",
-        "Basic Programming - 6 Stars",
         "Novice",
         "Amateur",
         "Explorer",
@@ -466,6 +459,13 @@
         "Master",
         "Math - 1 Star",
         "Math - 2 Stars",
+        "C++ language",
+        "Basic Programming - 1 Star",
+        "Basic Programming - 2 Stars",
+        "Basic Programming - 3 Stars",
+        "Basic Programming - 4 Stars",
+        "Basic Programming - 5 Stars",
+        "Basic Programming - 6 Stars",
         "Data Structures - 1 Star",
         "Data Structures - 2 Stars",
         "Data Structures - 3 Stars"
@@ -475,7 +475,7 @@
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-14T08:06:49.755289+00:00",
+    "retrieved_at": "2026-12-15T07:45:53.135834+00:00",
     "status": "success",
     "error": null
   },
@@ -486,21 +486,21 @@
     "metrics": {
       "easy_solved": 57,
       "basic_solved": 12,
-      "medium_solved": 143,
+      "medium_solved": 144,
       "hard_solved": 34,
-      "solved": 246,
-      "submissions_2026": 243,
-      "active_days_2026": 96,
-      "coding_score": 974,
-      "longest_streak_days": 96,
-      "current_streak_days": 96,
-      "potd_solved": 96,
-      "monthly_score": 94
+      "solved": 247,
+      "submissions_2026": 245,
+      "active_days_2026": 97,
+      "coding_score": 978,
+      "longest_streak_days": 97,
+      "current_streak_days": 97,
+      "potd_solved": 97,
+      "monthly_score": 98
     },
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-14T08:06:50.432700+00:00",
+    "retrieved_at": "2026-12-15T07:45:56.316171+00:00",
     "status": "success",
     "error": null
   }

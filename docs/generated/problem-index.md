@@ -24,6 +24,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1000/1690D_BlackandWhiteStripe.cpp` | 1690D_BlackandWhiteStripe.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1744C_TrafficLight.cpp` | 1744C_TrafficLight.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1791D_DistinctSplit.cpp` | 1791D_DistinctSplit.cpp | cpp | 1000 |
+| Codeforces | `codeforces/1000/1831B_Arraymerging.cpp` | 1831B_Arraymerging.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1840C_SkiResort.cpp` | 1840C_SkiResort.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1849B_Monsters.cpp` | 1849B_Monsters.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1859B_OlyaandGamewithArrays.cpp` | 1859B_OlyaandGamewithArrays.cpp | cpp | 1000 |

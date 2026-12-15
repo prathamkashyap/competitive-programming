@@ -32,7 +32,26 @@ def external_stats():
 
 
 def repo_stats():
-    return {"by_category": {"solution": 494}}
+    return {
+        "total_files": 515,
+        "by_category": {"solution": 494, "template": 17},
+        "by_platform": {"codeforces": 492, "hackerrank": 2},
+        "by_language": {"C++": 511, "Java": 2, "Python": 2},
+        "codeforces_by_rating": {
+            "800-999": 154,
+            "1000-1199": 84,
+            "1200-1399": 119,
+            "1400-1599": 63,
+            "1600-1799": 27,
+            "1800-1999": 18,
+            "2000+": 1,
+        },
+        "documentation_counts": {
+            "notes": 20,
+            "pattern_guides": 10,
+            "interview_guides": 4,
+        },
+    }
 
 
 class TestBadgeGeneration(unittest.TestCase):
@@ -81,21 +100,27 @@ class TestBadgeGeneration(unittest.TestCase):
         self._generate()
         text = (self.root / "repo-solutions.svg").read_text(encoding="utf-8")
         self.assertIn("494", text)
-        self.assertIn("Competitive Programming Archive", text)
-        self.assertIn("Curated solutions", text)
-        for slug in ("leetcode", "codeforces", "codechef", "hackerrank", "hackerearth", "geeksforgeeks"):
+        self.assertIn("prathamkashyap /", text)
+        self.assertIn("competitive-programming", text)
+        self.assertIn("solutions in the library", text)
+        self.assertIn("Codeforces solutions by problem rating", text)
+        self.assertIn("Composition", text)
+        self.assertIn("515 code files", text)
+        self.assertIn("17", text)
+        self.assertIn("20", text)
+        for slug in ("leetcode", "codechef", "hackerearth", "geeksforgeeks"):
             self.assertNotIn(slug, text.lower())
 
-    def test_repository_badge_is_a_wide_strip(self):
+    def test_repository_badge_is_a_wide_card(self):
         self._generate()
         root = ElementTree.fromstring(
             (self.root / "repo-solutions.svg").read_text(encoding="utf-8")
         )
-        self.assertEqual(root.get("viewBox"), "0 0 1200 72")
+        self.assertEqual(root.get("viewBox"), "0 0 1200 208")
         self.assertEqual(root.get("width"), "1200")
-        self.assertEqual(root.get("height"), "72")
-        width, height = 1200, 72
-        self.assertGreater(width / height, 10)
+        self.assertEqual(root.get("height"), "208")
+        width, height = 1200, 208
+        self.assertGreater(width / height, 5)
 
     def test_every_generated_badge_passes_validator(self):
         from scripts.external_stats.badge_generator import validate_badge_svg

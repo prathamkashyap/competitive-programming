@@ -1,30 +1,30 @@
 {
-  "total_files": 515,
+  "total_files": 516,
   "by_language": {
+    "C++": 512,
     "Java": 2,
-    "Python": 2,
-    "C++": 511
+    "Python": 2
   },
   "by_platform": {
-    "hackerrank": 2,
-    "codeforces": 496
+    "codeforces": 497,
+    "hackerrank": 2
   },
   "by_category": {
-    "template": 17,
-    "solution": 498
+    "solution": 499,
+    "template": 17
   },
   "by_extension": {
+    ".cpp": 512,
     ".java": 2,
-    ".py": 2,
-    ".cpp": 511
+    ".py": 2
   },
   "codeforces_by_rating": {
-    "1200-1399": 119,
     "1600-1799": 27,
-    "1000-1199": 84,
-    "1800-1999": 18,
-    "1400-1599": 63,
     "800-999": 154,
+    "1800-1999": 18,
+    "1200-1399": 119,
+    "1400-1599": 63,
+    "1000-1199": 85,
     "2000+": 1
   },
   "solutions": [
@@ -95,6 +95,11 @@
     },
     {
       "path": "codeforces/1000/1791D_DistinctSplit.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1000/1831B_Arraymerging.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2607,5 +2612,10 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-14T08:06:42.415411+00:00"
+  "generated_at": "2026-12-15T07:44:33.720124+00:00",
+  "documentation_counts": {
+    "notes": 20,
+    "pattern_guides": 10,
+    "interview_guides": 4
+  }
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T08:06:42.431381+00:00",
-  "total_problems": 498,
+  "generated_at": "2026-12-15T07:44:33.930444+00:00",
+  "total_problems": 499,
   "problems": [
     {
       "platform": "codeforces",
@@ -126,6 +126,15 @@
       "language": "cpp",
       "rating": 1000,
       "code": "1791D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/1831B_Arraymerging.cpp",
+      "filename": "1831B_Arraymerging.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "1831B",
       "tags": []
     },
     {

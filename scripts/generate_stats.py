@@ -196,6 +196,23 @@ def scan_repository() -> Dict:
     stats['templates'].sort(key=lambda x: x['path'])
     stats['notes'].sort(key=lambda x: x['path'])
 
+    # Count markdown documentation guides (excluding directory README.md files)
+    def _count_guides(subdir: str) -> int:
+        base = REPO_ROOT / subdir
+        if not base.is_dir():
+            return 0
+        return sum(
+            1
+            for p in base.rglob('*.md')
+            if p.is_file() and p.name.lower() != 'readme.md'
+        )
+
+    stats['documentation_counts'] = {
+        'notes': _count_guides('notes'),
+        'pattern_guides': _count_guides('patterns'),
+        'interview_guides': _count_guides('interview'),
+    }
+
     return stats
 
 
