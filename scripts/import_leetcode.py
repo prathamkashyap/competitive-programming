@@ -26,6 +26,7 @@ from scripts.import_submissions.leetcode import (  # noqa: E402
     LEETCODE_RATE_LIMIT_SECONDS,
     LeetCodeClient,
     LeetCodeError,
+    LocalExportClient,
     run_leetcode_import,
 )
 from scripts.import_submissions.manifest import ManifestError  # noqa: E402
@@ -71,15 +72,29 @@ def build_parser() -> argparse.ArgumentParser:
         default=LEETCODE_RATE_LIMIT_SECONDS,
         help="Minimum seconds between requests (default: 1.5).",
     )
+    parser.add_argument(
+        "--from-file",
+        type=Path,
+        default=None,
+        help="Import from a browser-exported JSON file instead of live API cookies.",
+    )
     return parser
 
 
+def _clean_cookie_input(raw: str, env_name: str) -> str:
+    value = raw.strip().strip('"').strip("'").strip()
+    for prefix in (env_name + "=", env_name + ":"):
+        if value.startswith(prefix):
+            value = value[len(prefix):].strip().strip('"').strip("'").strip()
+    return value
+
+
 def _resolve_cookie(env_name: str, prompt: str, required: bool) -> str:
-    value = os.environ.get(env_name, "").strip()
+    value = _clean_cookie_input(os.environ.get(env_name, ""), env_name)
     if value:
         return value
     if sys.stdin.isatty():
-        entered = getpass.getpass(prompt).strip()
+        entered = _clean_cookie_input(getpass.getpass(prompt), env_name)
         if entered:
             return entered
     if required:
@@ -92,22 +107,28 @@ def _resolve_cookie(env_name: str, prompt: str, required: bool) -> str:
 def main(argv: Optional[Sequence[str]] = None) -> int:
     args = build_parser().parse_args(argv)
     try:
-        session_cookie = _resolve_cookie(
-            "LEETCODE_SESSION",
-            "LEETCODE_SESSION cookie (hidden): ",
-            required=True,
-        )
-        csrf_token = _resolve_cookie(
-            "LEETCODE_CSRF_TOKEN",
-            "LEETCODE_CSRF_TOKEN (optional, hidden, Enter to skip): ",
-            required=False,
-        )
-        client = LeetCodeClient(
-            handle=args.handle,
-            session_cookie=session_cookie,
-            csrf_token=csrf_token or None,
-            rate_limit_seconds=args.rate_limit,
-        )
+        if args.from_file is not None:
+            client = LocalExportClient(
+                handle=args.handle,
+                export_path=args.from_file,
+            )
+        else:
+            session_cookie = _resolve_cookie(
+                "LEETCODE_SESSION",
+                "LEETCODE_SESSION cookie (hidden): ",
+                required=True,
+            )
+            csrf_token = _resolve_cookie(
+                "LEETCODE_CSRF_TOKEN",
+                "LEETCODE_CSRF_TOKEN (optional, hidden, Enter to skip): ",
+                required=False,
+            )
+            client = LeetCodeClient(
+                handle=args.handle,
+                session_cookie=session_cookie,
+                csrf_token=csrf_token or None,
+                rate_limit_seconds=args.rate_limit,
+            )
         report = run_leetcode_import(
             handle=args.handle,
             client=client,

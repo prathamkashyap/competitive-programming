@@ -65,6 +65,10 @@ class LeetCodeAuthError(LeetCodeError):
     """Raised when the configured session cookies or handle are invalid."""
 
 
+class LeetCodeCloudflareError(LeetCodeAPIError):
+    """Raised when Cloudflare blocks the REST submissions endpoint."""
+
+
 def _short(value: object, limit: int = 200) -> str:
     text = " ".join(str(value or "").split())
     return text[:limit]
@@ -124,6 +128,7 @@ class LeetCodeClient:
         self._initial_backoff = max(0.0, float(initial_backoff))
         self._backoff_factor = max(1.0, float(backoff_factor))
         self._rate_limiter = RateLimiter(rate_limit_seconds, sleep=sleep, clock=clock)
+        self._use_graphql = False
 
     def _redact(self, text: str) -> str:
         for secret in (self._session_cookie, self._csrf_token):
@@ -175,6 +180,26 @@ class LeetCodeClient:
                 return payload
             except urllib.error.HTTPError as error:
                 if error.code in _AUTH_HTTP_CODES:
+                    body_preview = ""
+                    try:
+                        body_preview = error.read(1024).decode("utf-8", errors="replace").lower()
+                    except Exception:
+                        body_preview = ""
+                    cf_header = ""
+                    try:
+                        cf_header = str((error.headers or {}).get("cf-mitigated") or "").lower()
+                    except Exception:
+                        cf_header = ""
+                    if (
+                        "just a moment" in body_preview
+                        or "cloudflare" in body_preview
+                        or "error code: 1010" in body_preview
+                        or "challenge" in cf_header
+                    ):
+                        raise LeetCodeCloudflareError(
+                            "Cloudflare challenged %s (HTTP %s)"
+                            % (self._redact(_short(url)), error.code)
+                        ) from None
                     raise LeetCodeAuthError(
                         "LeetCode rejected session authentication (HTTP %s); "
                         "refresh LEETCODE_SESSION and csrftoken" % error.code
@@ -222,6 +247,75 @@ class LeetCodeClient:
             )
         return username
 
+    def fetch_submissions_page_graphql(
+        self,
+        offset: int = 0,
+        limit: int = LEETCODE_DEFAULT_PAGE_SIZE,
+        last_key: str = "",
+    ) -> Tuple[List[Dict[str, Any]], bool, str]:
+        """Fetch one page of submission metadata via GraphQL ``submissionList``."""
+        query = (
+            "query submissionList($offset: Int!, $limit: Int!, $lastKey: String) { "
+            "submissionList(offset: $offset, limit: $limit, lastKey: $lastKey) { "
+            "hasNext lastKey submissions { "
+            "id title titleSlug statusDisplay lang timestamp url "
+            "} } }"
+        )
+        body = json.dumps(
+            {
+                "query": query,
+                "variables": {"offset": offset, "limit": limit, "lastKey": last_key},
+            }
+        ).encode("utf-8")
+        payload = self._request_json(LEETCODE_GRAPHQL_URL, data=body, is_graphql=True)
+        if payload.get("errors"):
+            raise LeetCodeAPIError(
+                "LeetCode GraphQL error: %s"
+                % self._redact(_short(payload.get("errors")))
+            )
+        listing = (payload.get("data") or {}).get("submissionList") or {}
+        raw_items = listing.get("submissions") or []
+        if not isinstance(raw_items, list):
+            raise LeetCodeAPIError("Unexpected GraphQL submissionList payload")
+        items: List[Dict[str, Any]] = []
+        for item in raw_items:
+            if not isinstance(item, dict):
+                continue
+            ts = item.get("timestamp")
+            if isinstance(ts, str) and ts.isdigit():
+                ts = int(ts)
+            items.append(
+                {
+                    "id": item.get("id"),
+                    "title": item.get("title"),
+                    "title_slug": item.get("titleSlug"),
+                    "status_display": item.get("statusDisplay"),
+                    "lang": item.get("lang"),
+                    "timestamp": ts,
+                    "url": item.get("url"),
+                }
+            )
+        return items, bool(listing.get("hasNext")), str(listing.get("lastKey") or "")
+
+    def fetch_submission_code_graphql(self, submission_id: str) -> Optional[str]:
+        """Fetch source code for one submission via GraphQL ``submissionDetails``."""
+        numeric_id = _int_id(submission_id)
+        if numeric_id is None:
+            return None
+        query = (
+            "query submissionDetails($submissionId: Int!) { "
+            "submissionDetails(submissionId: $submissionId) { code } }"
+        )
+        body = json.dumps(
+            {"query": query, "variables": {"submissionId": numeric_id}}
+        ).encode("utf-8")
+        payload = self._request_json(LEETCODE_GRAPHQL_URL, data=body, is_graphql=True)
+        if payload.get("errors"):
+            return None
+        details = (payload.get("data") or {}).get("submissionDetails") or {}
+        code = details.get("code")
+        return code if isinstance(code, str) else None
+
     def fetch_submissions_page(
         self,
         offset: int = 0,
@@ -229,7 +323,8 @@ class LeetCodeClient:
         last_key: str = "",
     ) -> Tuple[List[Dict[str, Any]], bool, str]:
         """
-        Fetch one page of submissions from ``/api/submissions/``.
+        Fetch one page of submissions from ``/api/submissions/`` with automatic
+        fallback to GraphQL ``submissionList`` if Cloudflare blocks REST.
 
         Returns ``(submissions, has_next, next_last_key)``.
         """
@@ -237,11 +332,21 @@ class LeetCodeClient:
             raise ValueError("offset must be non-negative")
         if limit <= 0:
             raise ValueError("limit must be positive")
+        if self._use_graphql:
+            return self.fetch_submissions_page_graphql(
+                offset=offset, limit=limit, last_key=last_key
+            )
         params: Dict[str, Any] = {"offset": offset, "limit": limit}
         if last_key:
             params["lastkey"] = last_key
         url = "%s?%s" % (LEETCODE_SUBMISSIONS_URL, urllib.parse.urlencode(params))
-        payload = self._request_json(url)
+        try:
+            payload = self._request_json(url)
+        except LeetCodeCloudflareError:
+            self._use_graphql = True
+            return self.fetch_submissions_page_graphql(
+                offset=offset, limit=limit, last_key=last_key
+            )
         dump = payload.get("submissions_dump")
         if dump is None:
             dump = []
@@ -251,6 +356,65 @@ class LeetCodeClient:
         has_next = bool(payload.get("has_next"))
         next_key = str(payload.get("last_key") or "")
         return items, has_next, next_key
+
+
+class LocalExportClient:
+    """Offline LeetCode client backed by a browser-exported JSON file."""
+
+    def __init__(self, handle: str, export_path: Path) -> None:
+        self.handle = (handle or "").strip()
+        if not self.handle:
+            raise ValueError("A LeetCode username/handle is required")
+        self._use_graphql = False
+        path = Path(export_path).expanduser()
+        if not path.is_file():
+            raise LeetCodeAPIError("LeetCode export file not found: %s" % path)
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as error:
+            raise LeetCodeAPIError(
+                "Cannot read LeetCode export JSON: %s" % type(error).__name__
+            ) from None
+
+        if isinstance(payload, list):
+            self._file_handle = None
+            raw_items = payload
+        elif isinstance(payload, dict):
+            self._file_handle = payload.get("handle")
+            raw_items = payload.get("submissions")
+        else:
+            raise LeetCodeAPIError("Unexpected LeetCode export JSON format")
+
+        if not isinstance(raw_items, list):
+            raise LeetCodeAPIError("LeetCode export JSON is missing submissions list")
+        self._items = [item for item in raw_items if isinstance(item, dict)]
+
+    def verify_handle(self) -> str:
+        if (
+            isinstance(self._file_handle, str)
+            and self._file_handle.strip()
+            and self._file_handle.strip().lower() != self.handle.lower()
+        ):
+            raise LeetCodeAuthError(
+                "LeetCode export belongs to %r, expected %r"
+                % (self._file_handle.strip(), self.handle)
+            )
+        return self.handle
+
+    def fetch_submissions_page(
+        self,
+        offset: int = 0,
+        limit: int = LEETCODE_DEFAULT_PAGE_SIZE,
+        last_key: str = "",
+    ) -> Tuple[List[Dict[str, Any]], bool, str]:
+        del last_key
+        if offset < 0:
+            raise ValueError("offset must be non-negative")
+        if limit <= 0:
+            raise ValueError("limit must be positive")
+        batch = self._items[offset : offset + limit]
+        has_next = (offset + limit) < len(self._items)
+        return batch, has_next, ""
 
 
 def iter_submission_pages(
@@ -556,6 +720,11 @@ def run_leetcode_import(
                 report.duplicates += 1
                 continue
             seen_ids.add(submission_id)
+
+            if not has_source(raw) and getattr(client, "_use_graphql", False):
+                fetched_code = client.fetch_submission_code_graphql(submission_id)
+                if fetched_code:
+                    raw["code"] = fetched_code
 
             try:
                 parsed = parse_submission(raw, handle, retrieved_at, repo_root)
