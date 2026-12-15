@@ -1,13 +1,16 @@
 """
-HackerRank submission source importer (local browser-exported JSON).
+HackerRank submission source importer (account-data archive or browser export).
 
-Imports accepted HackerRank submissions from a browser-exported JSON file into
-``submissions/hackerrank/<challenge-slug>/<submission-id>.<ext>`` and records
-metadata in ``data/submissions/hackerrank.json``.
+Imports accepted HackerRank submissions from an official HackerRank account-data
+archive (``<username>_data.json.gz`` / ``.json``) or a browser-exported JSON file
+into ``submissions/hackerrank/<challenge-slug>/<submission-id>.<ext>`` and
+records metadata in ``data/submissions/hackerrank.json``.
 """
 
+import gzip
 import hashlib
 import json
+import re
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from pathlib import Path
@@ -29,12 +32,14 @@ from .manifest import (
     update_unresolved,
 )
 from .models import SubmissionMetadata
-from .paths import build_submission_path, relative_path
+from .paths import build_submission_path, relative_path, sanitize_component
 from .reporting import ImportReport
 
 HACKERRANK_BASE_URL = "https://www.hackerrank.com"
 HACKERRANK_DEFAULT_PAGE_SIZE = 100
-HACKERRANK_IMPORT_METHOD = "hackerrank.rest.submissions.export"
+HACKERRANK_REST_IMPORT_METHOD = "hackerrank.rest.submissions.export"
+HACKERRANK_ARCHIVE_IMPORT_METHOD = "hackerrank.account.data.export"
+_NON_SLUG_CHARS = re.compile(r"[^a-z0-9]+")
 
 
 class HackerRankError(Exception):
@@ -42,7 +47,7 @@ class HackerRankError(Exception):
 
 
 class HackerRankExportError(HackerRankError):
-    """Raised when the exported HackerRank JSON is missing or malformed."""
+    """Raised when the exported HackerRank archive/JSON is missing or malformed."""
 
 
 def _int_id(value: Any) -> Optional[int]:
@@ -73,6 +78,11 @@ def _iso_now(now: Optional[datetime] = None) -> str:
     return moment.astimezone(timezone.utc).isoformat()
 
 
+def _slugify_title(title: str) -> str:
+    slug = _NON_SLUG_CHARS.sub("-", title.strip().lower()).strip("-")
+    return sanitize_component(slug, fallback="unknown")
+
+
 def _extract_slug(raw: Dict[str, Any]) -> str:
     challenge = raw.get("challenge")
     if isinstance(challenge, dict):
@@ -83,6 +93,8 @@ def _extract_slug(raw: Dict[str, Any]) -> str:
         val = str(raw.get(key) or "").strip()
         if val:
             return val
+    if isinstance(challenge, str) and challenge.strip():
+        return _slugify_title(challenge)
     return ""
 
 
@@ -92,6 +104,8 @@ def _extract_title(raw: Dict[str, Any]) -> Optional[str]:
         name = str(challenge.get("name") or "").strip()
         if name:
             return name
+    if isinstance(challenge, str) and challenge.strip():
+        return challenge.strip()
     for key in ("challenge_name", "name", "title"):
         val = str(raw.get(key) or "").strip()
         if val:
@@ -99,8 +113,39 @@ def _extract_title(raw: Dict[str, Any]) -> Optional[str]:
     return None
 
 
+def _is_archive_format(raw: Dict[str, Any]) -> bool:
+    return raw.get("id") is None and "score" in raw and isinstance(raw.get("challenge"), str)
+
+
+def _extract_submission_id(raw: Dict[str, Any]) -> str:
+    explicit_id = str(raw.get("id") or "").strip()
+    if explicit_id:
+        return explicit_id
+    if _is_archive_format(raw):
+        code = raw.get("code")
+        challenge = str(raw.get("challenge") or "").strip()
+        language = str(raw.get("language") or "").strip()
+        contest = str(raw.get("contest") or "").strip()
+        if isinstance(code, str) and code and challenge:
+            digest = hashlib.sha256(
+                f"{contest}\0{challenge}\0{language}\0{code}".encode("utf-8")
+            ).hexdigest()[:12]
+            return f"hr-{digest}"
+    return ""
+
+
+def _verdict_label(raw: Dict[str, Any]) -> str:
+    status = str(raw.get("status") or "").strip()
+    if status:
+        return status
+    score = raw.get("score")
+    if isinstance(score, (int, float)) and float(score) >= 1.0:
+        return "Accepted"
+    return ""
+
+
 class HackerRankExportClient:
-    """Offline HackerRank client backed by a browser-exported JSON file."""
+    """Offline HackerRank client backed by an account-data archive or JSON export."""
 
     def __init__(self, handle: str, export_path: Path) -> None:
         self.handle = (handle or "").strip()
@@ -110,8 +155,12 @@ class HackerRankExportClient:
         if not path.is_file():
             raise HackerRankExportError("HackerRank export file not found: %s" % path)
         try:
-            payload = json.loads(path.read_text(encoding="utf-8"))
-        except (OSError, ValueError) as error:
+            if path.suffix.lower() == ".gz":
+                with gzip.open(path, "rt", encoding="utf-8") as gz_handle:
+                    payload = json.load(gz_handle)
+            else:
+                payload = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError, EOFError) as error:
             raise HackerRankExportError(
                 "Cannot read HackerRank export JSON: %s" % type(error).__name__
             ) from None
@@ -120,7 +169,7 @@ class HackerRankExportClient:
             self._file_handle = None
             raw_items = payload
         elif isinstance(payload, dict):
-            self._file_handle = payload.get("handle")
+            self._file_handle = payload.get("handle") or payload.get("username")
             raw_items = payload.get("submissions")
             if raw_items is None:
                 raw_items = payload.get("models")
@@ -185,8 +234,15 @@ def iter_submission_pages(
 
 
 def is_accepted(raw: Dict[str, Any]) -> bool:
-    """A submission is accepted only when status is exactly ``Accepted``."""
-    return str(raw.get("status") or "").strip() == "Accepted"
+    """
+    A submission is accepted when ``status == 'Accepted'`` (REST export) or
+    when ``status`` is absent and ``score >= 1.0`` (official account archive).
+    """
+    status = str(raw.get("status") or "").strip()
+    if status:
+        return status == "Accepted"
+    score = raw.get("score")
+    return isinstance(score, (int, float)) and float(score) >= 1.0
 
 
 @dataclass
@@ -206,7 +262,7 @@ def parse_submission(
     repo_root: Path,
 ) -> ParsedHackerRankSubmission:
     """Normalize one raw HackerRank submission into archive metadata + source."""
-    submission_id = str(raw.get("id") or "").strip()
+    submission_id = _extract_submission_id(raw)
     if not submission_id:
         return ParsedHackerRankSubmission(
             submission_id="", skip_reason="invalid_submission_id"
@@ -239,26 +295,38 @@ def parse_submission(
         repo_root=repo_root,
     )
 
-    contest_slug = str(raw.get("contest_slug") or "master").strip() or "master"
-    if contest_slug == "master":
-        problem_url = "%s/challenges/%s/problem" % (HACKERRANK_BASE_URL, slug)
-        submission_url = "%s/challenges/%s/submissions/code/%s" % (
-            HACKERRANK_BASE_URL,
-            slug,
-            submission_id,
+    archive_mode = _is_archive_format(raw)
+    if archive_mode:
+        contest_name = str(raw.get("contest") or "Master").strip()
+        problem_url = (
+            "%s/challenges/%s/problem" % (HACKERRANK_BASE_URL, slug)
+            if contest_name.lower() == "master"
+            else None
         )
+        submission_url = None
+        import_method = HACKERRANK_ARCHIVE_IMPORT_METHOD
     else:
-        problem_url = "%s/contests/%s/challenges/%s" % (
-            HACKERRANK_BASE_URL,
-            contest_slug,
-            slug,
-        )
-        submission_url = "%s/contests/%s/challenges/%s/submissions/code/%s" % (
-            HACKERRANK_BASE_URL,
-            contest_slug,
-            slug,
-            submission_id,
-        )
+        contest_slug = str(raw.get("contest_slug") or "master").strip() or "master"
+        if contest_slug == "master":
+            problem_url = "%s/challenges/%s/problem" % (HACKERRANK_BASE_URL, slug)
+            submission_url = "%s/challenges/%s/submissions/code/%s" % (
+                HACKERRANK_BASE_URL,
+                slug,
+                submission_id,
+            )
+        else:
+            problem_url = "%s/contests/%s/challenges/%s" % (
+                HACKERRANK_BASE_URL,
+                contest_slug,
+                slug,
+            )
+            submission_url = "%s/contests/%s/challenges/%s/submissions/code/%s" % (
+                HACKERRANK_BASE_URL,
+                contest_slug,
+                slug,
+                submission_id,
+            )
+        import_method = HACKERRANK_REST_IMPORT_METHOD
 
     metadata = SubmissionMetadata(
         platform="hackerrank",
@@ -266,10 +334,10 @@ def parse_submission(
         submission_id=submission_id,
         problem_id=slug,
         language=language,
-        verdict=str(raw.get("status") or ""),
+        verdict=_verdict_label(raw),
         source_path=relative_path(path, repo_root),
         source_sha256=hashlib.sha256(code.encode("utf-8")).hexdigest(),
-        import_method=HACKERRANK_IMPORT_METHOD,
+        import_method=import_method,
         retrieved_at=retrieved_at,
         problem_title=_extract_title(raw),
         submitted_at=_iso_timestamp(raw.get("created_at")),
@@ -359,7 +427,7 @@ def run_hackerrank_import(
     reached_end = False
 
     def note_unresolved(raw: Dict[str, Any], reason: str) -> None:
-        submission_id = str(raw.get("id") or "").strip()
+        submission_id = _extract_submission_id(raw)
         if not submission_id:
             return
         entry: Dict[str, Any] = {"reason": reason}
@@ -383,7 +451,7 @@ def run_hackerrank_import(
             reached_end = True
 
         for raw in batch:
-            submission_id = str(raw.get("id") or "").strip()
+            submission_id = _extract_submission_id(raw)
             if not submission_id:
                 report.invalid_submission_id += 1
                 continue

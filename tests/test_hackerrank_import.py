@@ -2,6 +2,7 @@
 Synthetic unit tests for the HackerRank browser-export submission importer.
 """
 
+import gzip
 import json
 import tempfile
 import unittest
@@ -118,6 +119,67 @@ class TestHackerRankImport(unittest.TestCase):
         client = HackerRankExportClient(handle="prathamkashyap", export_path=export_path)
         with self.assertRaises(HackerRankExportError):
             client.verify_handle()
+
+
+    def test_official_gzipped_account_archive_import_and_idempotency(self):
+        gz_path = self.root / "prathamkashyap_data.json.gz"
+        payload = {
+            "username": "prathamkashyap",
+            "submissions": [
+                {
+                    "contest": "Master",
+                    "challenge": 'Say "Hello, World!" With Python',
+                    "code": 'print("Hello, World!")\n',
+                    "score": 1.0,
+                    "language": "python3",
+                },
+                {
+                    "contest": "Master",
+                    "challenge": 'Say "Hello, World!" With Python',
+                    "code": 'print("Hello, World!")\n',
+                    "score": 1.0,
+                    "language": "python3",
+                },
+                {
+                    "contest": "Master",
+                    "challenge": "Solve Me First",
+                    "code": "SELECT 1;\n",
+                    "score": 0.5,
+                    "language": "mysql",
+                },
+            ],
+        }
+        with gzip.open(gz_path, "wt", encoding="utf-8") as handle:
+            json.dump(payload, handle)
+
+        client = HackerRankExportClient(handle="prathamkashyap", export_path=gz_path)
+        first = run_hackerrank_import(
+            handle="prathamkashyap",
+            client=client,
+            repo_root=self.root,
+            manifest_dir=self.manifest_dir,
+            dry_run=False,
+            now=NOW,
+        )
+        self.assertEqual(first.accepted, 2)
+        self.assertEqual(first.rejected, 1)
+        self.assertEqual(first.imported, 1)
+        self.assertEqual(first.duplicates, 1)
+
+        second = run_hackerrank_import(
+            handle="prathamkashyap",
+            client=client,
+            repo_root=self.root,
+            manifest_dir=self.manifest_dir,
+            dry_run=False,
+            now=NOW,
+        )
+        self.assertEqual(second.imported, 0)
+        self.assertEqual(second.existing, 2)
+
+        verified = verify_manifests(self.manifest_dir, self.root)
+        self.assertEqual(verified["verified"], 1)
+        self.assertEqual(verified["errors"], [])
 
 
 if __name__ == "__main__":
