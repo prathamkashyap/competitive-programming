@@ -26,6 +26,7 @@ My personal collection of algorithmic theory and cheat sheets that I use for con
 | :--- | :--- |
 | [Complexity Cheatsheet](cheatsheets/complexity_cheatsheet.md) | Quick reference for complexity analysis and TL heuristics |
 | [STL Cheatsheet](cheatsheets/stl_cheatsheet.md) | Useful STL containers and algorithms for CP |
+| [SQL & MySQL Cheatsheet](cheatsheets/sql_cheatsheet.md) | Joins, window functions, CTEs, and null-handling patterns |
 | [Implementation Tricks](cheatsheets/implementation_tricks.md) | Off-by-one, overflow, coordinate compression, and common gotchas |
 
 ### Pitfalls

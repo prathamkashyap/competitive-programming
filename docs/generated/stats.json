@@ -1,7 +1,7 @@
 {
-  "total_files": 516,
+  "total_files": 518,
   "by_language": {
-    "C++": 512,
+    "C++": 514,
     "Java": 2,
     "Python": 2
   },
@@ -11,10 +11,10 @@
   },
   "by_category": {
     "solution": 499,
-    "template": 17
+    "template": 19
   },
   "by_extension": {
-    ".cpp": 512,
+    ".cpp": 514,
     ".java": 2,
     ".py": 2
   },
@@ -2526,6 +2526,11 @@
   ],
   "templates": [
     {
+      "path": "templates/cpp/bit_trie.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "templates/cpp/dsu.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2552,6 +2557,11 @@
     },
     {
       "path": "templates/cpp/modular_arithmetic.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "templates/cpp/monotonic_stack_queue.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2612,10 +2622,10 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-15T07:44:33.720124+00:00",
+  "generated_at": "2026-12-16T05:57:29.053226+00:00",
   "documentation_counts": {
-    "notes": 20,
-    "pattern_guides": 10,
+    "notes": 21,
+    "pattern_guides": 11,
     "interview_guides": 4
   }
 }

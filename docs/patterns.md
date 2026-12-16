@@ -59,6 +59,19 @@ This document provides a concise index of common algorithmic patterns for compet
 - [patterns/sliding-window.md](../patterns/sliding-window.md)
 - [templates/cpp/sliding_window.cpp](../templates/cpp/sliding_window.cpp)
 
+### Monotonic Stack & Queue
+**When to recognize:** Next greater/smaller queries, histogram area, or sliding window min/max.
+
+**Core idea:** Maintain indices in monotonic order so each element is pushed and popped at most once.
+
+**Common complexity:** $O(N)$ amortized
+
+**Pitfalls:** Storing values instead of indices, forgetting sentinel flush, inconsistent duplicate inequality.
+
+**Representative references:**
+- [patterns/monotonic-stack-and-queue.md](../patterns/monotonic-stack-and-queue.md)
+- [templates/cpp/monotonic_stack_queue.cpp](../templates/cpp/monotonic_stack_queue.cpp)
+
 ### Binary Search
 **When to recognize:** Monotonic search space, optimization problems with predicate feasibility, finding thresholds.
 
