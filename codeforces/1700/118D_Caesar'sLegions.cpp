@@ -1,3 +1,5 @@
+// Approach: 4D DP tracking (footmen used, horsemen used, last type, consecutive run length) modulo 1e8.
+// Time: O(n1 * n2 * (k1 + k2)) | Space: O(n1 * n2 * (k1 + k2))
 #include <iostream>
 
 using namespace std;

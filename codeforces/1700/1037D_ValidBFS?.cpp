@@ -1,3 +1,5 @@
+// Approach: Sort each vertex's adjacency list by its position in the given order, then simulate BFS from 1.
+// Time: O(n log n) | Space: O(n)
 #include <bits/stdc++.h>
 using namespace std;
 

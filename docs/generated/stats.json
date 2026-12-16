@@ -2,12 +2,12 @@
   "total_files": 520,
   "by_language": {
     "C++": 516,
-    "Python": 2,
-    "Java": 2
+    "Java": 2,
+    "Python": 2
   },
   "by_platform": {
-    "hackerrank": 2,
-    "codeforces": 499
+    "codeforces": 499,
+    "hackerrank": 2
   },
   "by_category": {
     "solution": 501,
@@ -15,16 +15,16 @@
   },
   "by_extension": {
     ".cpp": 516,
-    ".py": 2,
-    ".java": 2
+    ".java": 2,
+    ".py": 2
   },
   "codeforces_by_rating": {
-    "1000-1199": 86,
-    "800-999": 155,
-    "1200-1399": 119,
-    "1600-1799": 27,
-    "1400-1599": 63,
-    "1800-1999": 18,
+    "1600-1799": 28,
+    "800-999": 176,
+    "1800-1999": 19,
+    "1200-1399": 120,
+    "1400-1599": 64,
+    "1000-1199": 91,
     "2000+": 1
   },
   "solutions": [
@@ -159,6 +159,16 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1000/2124B_MinimizeSum.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1000/2145B_DeckOfCards.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1000/2167D_YetAnotherArrayProblem.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -170,6 +180,11 @@
     },
     {
       "path": "codeforces/1000/2237C_DuckSurplus.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1000/2242B_PredominantFrequencyDivision.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -375,6 +390,16 @@
     },
     {
       "path": "codeforces/1100/2240B_AIFindsNothingHere.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1100/2241B_GoodtimesGoodtimes.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1100/2244C_StepanandPermutation.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -720,6 +745,11 @@
     },
     {
       "path": "codeforces/1200/2000D_RightLeftWrong.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1200/2244D_YaroslavandProductivity.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -1174,6 +1204,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1400/2244E_MashaandtheGarland.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1400/26B_RegularBracketSequence.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1479,6 +1514,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1700/2244F_AnyaLovesTrees!.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1700/339D_XeniaandBitOperations.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1560,6 +1600,11 @@
     },
     {
       "path": "codeforces/1900/2233D_GoodsontheShelf.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1900/2244G_YuraandDeadlines.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -1689,6 +1734,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/800/1722C_WordGame.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/800/1742A_Sum.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1719,6 +1769,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/800/2004A_ClosestPoint.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/800/200B_Drinks.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1735,6 +1790,11 @@
     },
     {
       "path": "codeforces/800/2125A_DifficultContest.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2126B_NoCasinoInTheMountain.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -1759,7 +1819,27 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/800/2134A_PaintingWithTwoColors.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2136A_InTheDream.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/800/2137A_CollatzConjecture.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2139A_MapleAndMultiplication.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2139B_CakeCollection.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -1785,6 +1865,46 @@
     },
     {
       "path": "codeforces/800/2240A_AnotherPopcountProblem.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2241A_DivideandConquer.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2242A_Bigrams.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2244A_IskanderandDrawings.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2244B_NikitaandBooks.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2247A_ZeroSum.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2248A_YouDelete,IDelete.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2250A_ThresholdMovement.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/800/2252A_BossFight.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2209,6 +2329,16 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/900/2007B_IndexAndMaximumValue.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/900/2016B_StChroma.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/900/2028A_AlicesAdventuresInChess.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2229,6 +2359,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/900/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/900/208A_Dubstep.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2239,7 +2374,22 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/900/2110B_DownWithBrackets.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/900/2114B_NotQuiteaPalindromicString.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/900/2125B_LeftAndDown.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/900/2132B_TheSecretNumber.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2374,156 +2524,6 @@
       "extension": ".java"
     },
     {
-      "path": "codeforces/unrated_questions/1722C_WordGame.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2004A_ClosestPoint.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2007B_IndexAndMaximumValue.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2016B_StChroma.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2110B_DownWithBrackets.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2124B_MinimizeSum.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2125B_LeftAndDown.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2126B_NoCasinoInTheMountain.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2132B_TheSecretNumber.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2134A_PaintingWithTwoColors.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2136A_InTheDream.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2139A_MapleAndMultiplication.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2139B_CakeCollection.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2145B_DeckOfCards.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2241A_DivideandConquer.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2241B_GoodtimesGoodtimes.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2242A_Bigrams.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2242B_PredominantFrequencyDivision.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244A_IskanderandDrawings.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244B_NikitaandBooks.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244C_StepanandPermutation.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244D_YaroslavandProductivity.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244E_MashaandtheGarland.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244F_AnyaLovesTrees!.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2244G_YuraandDeadlines.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2247A_ZeroSum.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2250A_ThresholdMovement.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/2252A_BossFight.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
-      "path": "codeforces/unrated_questions/A_YouDelete,IDelete.cpp",
-      "language": "C++",
-      "extension": ".cpp"
-    },
-    {
       "path": "hackerrank/bfs_shortest_reach.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2632,7 +2632,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-16T08:45:05.721477+00:00",
+  "generated_at": "2026-12-16T10:30:31.736411+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

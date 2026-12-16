@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:45:05.738927+00:00",
+  "generated_at": "2026-12-16T10:30:31.889648+00:00",
   "total_problems": 501,
   "problems": [
     {
@@ -238,6 +238,24 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1000/2124B_MinimizeSum.cpp",
+      "filename": "2124B_MinimizeSum.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "2124B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/2145B_DeckOfCards.cpp",
+      "filename": "2145B_DeckOfCards.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "2145B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1000/2167D_YetAnotherArrayProblem.cpp",
       "filename": "2167D_YetAnotherArrayProblem.cpp",
       "language": "cpp",
@@ -261,6 +279,15 @@
       "language": "cpp",
       "rating": 1000,
       "code": "2237C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/2242B_PredominantFrequencyDivision.cpp",
+      "filename": "2242B_PredominantFrequencyDivision.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "2242B",
       "tags": []
     },
     {
@@ -629,6 +656,24 @@
       "language": "cpp",
       "rating": 1100,
       "code": "2240B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1100/2241B_GoodtimesGoodtimes.cpp",
+      "filename": "2241B_GoodtimesGoodtimes.cpp",
+      "language": "cpp",
+      "rating": 1100,
+      "code": "2241B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1100/2244C_StepanandPermutation.cpp",
+      "filename": "2244C_StepanandPermutation.cpp",
+      "language": "cpp",
+      "rating": 1100,
+      "code": "2244C",
       "tags": []
     },
     {
@@ -1248,6 +1293,15 @@
       "language": "cpp",
       "rating": 1200,
       "code": "2000D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1200/2244D_YaroslavandProductivity.cpp",
+      "filename": "2244D_YaroslavandProductivity.cpp",
+      "language": "cpp",
+      "rating": 1200,
+      "code": "2244D",
       "tags": []
     },
     {
@@ -2061,6 +2115,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1400/2244E_MashaandtheGarland.cpp",
+      "filename": "2244E_MashaandtheGarland.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "2244E",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1400/26B_RegularBracketSequence.cpp",
       "filename": "26B_RegularBracketSequence.cpp",
       "language": "cpp",
@@ -2606,6 +2669,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1700/2244F_AnyaLovesTrees!.cpp",
+      "filename": "2244F_AnyaLovesTrees!.cpp",
+      "language": "cpp",
+      "rating": 1700,
+      "code": "2244F",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1700/339D_XeniaandBitOperations.cpp",
       "filename": "339D_XeniaandBitOperations.cpp",
       "language": "cpp",
@@ -2754,6 +2826,15 @@
       "language": "cpp",
       "rating": 1900,
       "code": "2233D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1900/2244G_YuraandDeadlines.cpp",
+      "filename": "2244G_YuraandDeadlines.cpp",
+      "language": "cpp",
+      "rating": 1900,
+      "code": "2244G",
       "tags": []
     },
     {
@@ -2982,6 +3063,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/800/1722C_WordGame.cpp",
+      "filename": "1722C_WordGame.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "1722C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/800/1742A_Sum.cpp",
       "filename": "1742A_Sum.cpp",
       "language": "cpp",
@@ -3036,6 +3126,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/800/2004A_ClosestPoint.cpp",
+      "filename": "2004A_ClosestPoint.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2004A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/800/200B_Drinks.cpp",
       "filename": "200B_Drinks.cpp",
       "language": "cpp",
@@ -3068,6 +3167,15 @@
       "language": "cpp",
       "rating": 800,
       "code": "2125A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2126B_NoCasinoInTheMountain.cpp",
+      "filename": "2126B_NoCasinoInTheMountain.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2126B",
       "tags": []
     },
     {
@@ -3108,11 +3216,47 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/800/2134A_PaintingWithTwoColors.cpp",
+      "filename": "2134A_PaintingWithTwoColors.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2134A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2136A_InTheDream.cpp",
+      "filename": "2136A_InTheDream.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2136A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/800/2137A_CollatzConjecture.cpp",
       "filename": "2137A_CollatzConjecture.cpp",
       "language": "cpp",
       "rating": 800,
       "code": "2137A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2139A_MapleAndMultiplication.cpp",
+      "filename": "2139A_MapleAndMultiplication.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2139A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2139B_CakeCollection.cpp",
+      "filename": "2139B_CakeCollection.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2139B",
       "tags": []
     },
     {
@@ -3158,6 +3302,78 @@
       "language": "cpp",
       "rating": 800,
       "code": "2240A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2241A_DivideandConquer.cpp",
+      "filename": "2241A_DivideandConquer.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2241A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2242A_Bigrams.cpp",
+      "filename": "2242A_Bigrams.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2242A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2244A_IskanderandDrawings.cpp",
+      "filename": "2244A_IskanderandDrawings.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2244A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2244B_NikitaandBooks.cpp",
+      "filename": "2244B_NikitaandBooks.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2244B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2247A_ZeroSum.cpp",
+      "filename": "2247A_ZeroSum.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2247A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2248A_YouDelete,IDelete.cpp",
+      "filename": "2248A_YouDelete,IDelete.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2248A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2250A_ThresholdMovement.cpp",
+      "filename": "2250A_ThresholdMovement.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2250A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/800/2252A_BossFight.cpp",
+      "filename": "2252A_BossFight.cpp",
+      "language": "cpp",
+      "rating": 800,
+      "code": "2252A",
       "tags": []
     },
     {
@@ -3918,6 +4134,24 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/2007B_IndexAndMaximumValue.cpp",
+      "filename": "2007B_IndexAndMaximumValue.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2007B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/2016B_StChroma.cpp",
+      "filename": "2016B_StChroma.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2016B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/2028A_AlicesAdventuresInChess.cpp",
       "filename": "2028A_AlicesAdventuresInChess.cpp",
       "language": "cpp",
@@ -3954,6 +4188,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
+      "filename": "2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2072B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/208A_Dubstep.cpp",
       "filename": "208A_Dubstep.cpp",
       "language": "cpp",
@@ -3972,11 +4215,38 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/900/2110B_DownWithBrackets.cpp",
+      "filename": "2110B_DownWithBrackets.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2110B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/900/2114B_NotQuiteaPalindromicString.cpp",
       "filename": "2114B_NotQuiteaPalindromicString.cpp",
       "language": "cpp",
       "rating": 900,
       "code": "2114B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/2125B_LeftAndDown.cpp",
+      "filename": "2125B_LeftAndDown.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2125B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/2132B_TheSecretNumber.cpp",
+      "filename": "2132B_TheSecretNumber.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "2132B",
       "tags": []
     },
     {
@@ -4210,245 +4480,6 @@
       "filename": "Main.java",
       "language": "java",
       "rating": 900,
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/1722C_WordGame.cpp",
-      "filename": "1722C_WordGame.cpp",
-      "language": "cpp",
-      "code": "1722C",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2004A_ClosestPoint.cpp",
-      "filename": "2004A_ClosestPoint.cpp",
-      "language": "cpp",
-      "code": "2004A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2007B_IndexAndMaximumValue.cpp",
-      "filename": "2007B_IndexAndMaximumValue.cpp",
-      "language": "cpp",
-      "code": "2007B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2016B_StChroma.cpp",
-      "filename": "2016B_StChroma.cpp",
-      "language": "cpp",
-      "code": "2016B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
-      "filename": "2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
-      "language": "cpp",
-      "code": "2072B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2110B_DownWithBrackets.cpp",
-      "filename": "2110B_DownWithBrackets.cpp",
-      "language": "cpp",
-      "code": "2110B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2124B_MinimizeSum.cpp",
-      "filename": "2124B_MinimizeSum.cpp",
-      "language": "cpp",
-      "code": "2124B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2125B_LeftAndDown.cpp",
-      "filename": "2125B_LeftAndDown.cpp",
-      "language": "cpp",
-      "code": "2125B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2126B_NoCasinoInTheMountain.cpp",
-      "filename": "2126B_NoCasinoInTheMountain.cpp",
-      "language": "cpp",
-      "code": "2126B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2132B_TheSecretNumber.cpp",
-      "filename": "2132B_TheSecretNumber.cpp",
-      "language": "cpp",
-      "code": "2132B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2134A_PaintingWithTwoColors.cpp",
-      "filename": "2134A_PaintingWithTwoColors.cpp",
-      "language": "cpp",
-      "code": "2134A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2136A_InTheDream.cpp",
-      "filename": "2136A_InTheDream.cpp",
-      "language": "cpp",
-      "code": "2136A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2139A_MapleAndMultiplication.cpp",
-      "filename": "2139A_MapleAndMultiplication.cpp",
-      "language": "cpp",
-      "code": "2139A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2139B_CakeCollection.cpp",
-      "filename": "2139B_CakeCollection.cpp",
-      "language": "cpp",
-      "code": "2139B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2145B_DeckOfCards.cpp",
-      "filename": "2145B_DeckOfCards.cpp",
-      "language": "cpp",
-      "code": "2145B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2241A_DivideandConquer.cpp",
-      "filename": "2241A_DivideandConquer.cpp",
-      "language": "cpp",
-      "code": "2241A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2241B_GoodtimesGoodtimes.cpp",
-      "filename": "2241B_GoodtimesGoodtimes.cpp",
-      "language": "cpp",
-      "code": "2241B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2242A_Bigrams.cpp",
-      "filename": "2242A_Bigrams.cpp",
-      "language": "cpp",
-      "code": "2242A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2242B_PredominantFrequencyDivision.cpp",
-      "filename": "2242B_PredominantFrequencyDivision.cpp",
-      "language": "cpp",
-      "code": "2242B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244A_IskanderandDrawings.cpp",
-      "filename": "2244A_IskanderandDrawings.cpp",
-      "language": "cpp",
-      "code": "2244A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244B_NikitaandBooks.cpp",
-      "filename": "2244B_NikitaandBooks.cpp",
-      "language": "cpp",
-      "code": "2244B",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244C_StepanandPermutation.cpp",
-      "filename": "2244C_StepanandPermutation.cpp",
-      "language": "cpp",
-      "code": "2244C",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244D_YaroslavandProductivity.cpp",
-      "filename": "2244D_YaroslavandProductivity.cpp",
-      "language": "cpp",
-      "code": "2244D",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244E_MashaandtheGarland.cpp",
-      "filename": "2244E_MashaandtheGarland.cpp",
-      "language": "cpp",
-      "code": "2244E",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244F_AnyaLovesTrees!.cpp",
-      "filename": "2244F_AnyaLovesTrees!.cpp",
-      "language": "cpp",
-      "code": "2244F",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2244G_YuraandDeadlines.cpp",
-      "filename": "2244G_YuraandDeadlines.cpp",
-      "language": "cpp",
-      "code": "2244G",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2247A_ZeroSum.cpp",
-      "filename": "2247A_ZeroSum.cpp",
-      "language": "cpp",
-      "code": "2247A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2250A_ThresholdMovement.cpp",
-      "filename": "2250A_ThresholdMovement.cpp",
-      "language": "cpp",
-      "code": "2250A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/2252A_BossFight.cpp",
-      "filename": "2252A_BossFight.cpp",
-      "language": "cpp",
-      "code": "2252A",
-      "tags": []
-    },
-    {
-      "platform": "codeforces",
-      "path": "codeforces/unrated_questions/A_YouDelete,IDelete.cpp",
-      "filename": "A_YouDelete,IDelete.cpp",
-      "language": "cpp",
       "tags": []
     },
     {

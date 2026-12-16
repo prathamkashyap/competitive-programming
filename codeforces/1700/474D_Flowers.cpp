@@ -1,3 +1,5 @@
+// Approach: Linear DP dp[i] = dp[i-1] + dp[i-k] mod 1e9+7 with prefix sums for O(1) range queries.
+// Time: O(MAXN + t) | Space: O(MAXN)
 #include <iostream>
 #include <vector>
 

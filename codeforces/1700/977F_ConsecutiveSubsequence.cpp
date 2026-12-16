@@ -1,3 +1,5 @@
+// Approach: Coordinate-compressed DP tracking longest consecutive subsequence ending at each value with parent pointers.
+// Time: O(n log n) | Space: O(n)
 #include <iostream>
 #include <vector>
 #include <algorithm>

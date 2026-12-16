@@ -1,3 +1,5 @@
+// Approach: Wall off all neighbors of 'B' cells, then BFS backward from (n-1, m-1) to verify all 'G' are reachable and 'B' are blocked.
+// Time: O(n * m) | Space: O(n * m)
 #include <iostream>
 #include <vector>
 #include <string>

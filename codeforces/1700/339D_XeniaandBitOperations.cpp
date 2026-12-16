@@ -1,3 +1,5 @@
+// Approach: Iterative bottom-up segment tree alternating bitwise OR and XOR by level from leaves to root.
+// Time: O(2^n + m * n) | Space: O(2^n)
 #include <iostream>
 #include <vector>
 

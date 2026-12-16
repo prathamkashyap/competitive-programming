@@ -1,3 +1,5 @@
+// Approach: Iterative post-order tree DP checking contiguous value intervals [mn, mx] and <= 1 cyclic descent per node.
+// Time: O(n) | Space: O(n)
 #include <iostream>
 #include<bits/stdc++.h>
 using namespace std;

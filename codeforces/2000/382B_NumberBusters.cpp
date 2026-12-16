@@ -1,3 +1,5 @@
+// Approach: Binary search on elapsed seconds t, checking whether borrow count leaves a >= c - t.
+// Time: O(log(1e18)) | Space: O(1)
 #include <iostream>
 #include <vector> 
 

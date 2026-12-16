@@ -1,3 +1,5 @@
+// Approach: Count prefix sums equal to total/3 and accumulate pairs at 2*total/3 in one linear pass.
+// Time: O(n) | Space: O(n)
 #include <iostream>
 #include <vector>
 

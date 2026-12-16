@@ -1,3 +1,5 @@
+// Approach: KMP prefix function; walk border lengths of pi[n - 1] until one fits within max(pi[0..n-2]).
+// Time: O(n) | Space: O(n)
 #include <iostream>
 #include <string>
 #include <vector>

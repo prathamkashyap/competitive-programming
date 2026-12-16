@@ -1,3 +1,5 @@
+// Approach: Flood-fill each connected '.' component once via BFS to count adjacent '*' walls and cache per cell.
+// Time: O(n * m + k) | Space: O(n * m)
 #include <iostream>
 #include <bits/stdc++.h>
 using namespace std;
