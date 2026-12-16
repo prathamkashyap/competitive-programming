@@ -254,6 +254,26 @@ def compile_file(
                 ),
             )
 
+        if "boost/" in stderr and (
+            "No such file or directory" in stderr or "file not found" in stderr
+        ):
+            return CompileResult(
+                success=False,
+                skip_reason=(
+                    "Skipped: Boost C++ headers are not installed in this environment"
+                ),
+            )
+
+        if "boost/" in stderr and (
+            "No such file or directory" in stderr or "file not found" in stderr
+        ):
+            return CompileResult(
+                success=False,
+                skip_reason=(
+                    "Skipped: Boost C++ headers are not installed in this environment"
+                ),
+            )
+
         output_dir = root / ".validation_output"
         try:
             if output_dir.is_symlink():
