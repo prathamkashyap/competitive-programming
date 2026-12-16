@@ -65,7 +65,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="230.4" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">18 solved</text>
-<text x="230.4" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #66,322</text>
+<text x="230.4" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #66,323</text>
 <g transform="translate(360.0 288)"><title>Java: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
@@ -79,7 +79,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="360.0" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">22 solved</text>
-<text x="360.0" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #234,631</text>
+<text x="360.0" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #234,634</text>
 <g transform="translate(489.6 288)"><title>Python: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
@@ -93,7 +93,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="489.6" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">26 solved</text>
-<text x="489.6" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #357,237</text>
+<text x="489.6" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #357,239</text>
 <g transform="translate(619.2 288)"><title>SQL: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
