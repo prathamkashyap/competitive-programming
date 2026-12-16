@@ -546,6 +546,48 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1000/2124B_MinimizeSum.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/2124B_MinimizeSum.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "c2e817f893f66e5c895ff18df59bb7e9f88ed9413c6fdaec3823f62076021d8a",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1000/2145B_DeckOfCards.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/2145B_DeckOfCards.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "4f8e04bd69bbaecf159bc2774dbbfd0b35f08a930974f529370c9361547bee2b",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1000/2167D_YetAnotherArrayProblem.cpp": {
       "language": "cpp",
       "path": "codeforces/1000/2167D_YetAnotherArrayProblem.cpp",
@@ -606,6 +648,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1000/2242B_PredominantFrequencyDivision.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/2242B_PredominantFrequencyDivision.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "a6e5de95c1a74ec57a705f6c1ed0b4ec36d3ad897108ba006bd111a611df42bb",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -1467,6 +1530,48 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1100/2241B_GoodtimesGoodtimes.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1100/2241B_GoodtimesGoodtimes.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "66966fc1b7f3639568780d281f08b0509864050eb91035e5f4d5625e78083abf",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1100/2244C_StepanandPermutation.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1100/2244C_StepanandPermutation.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "70cb8b0d4d36ecb1078c4b62bbbfc89e2e717e6f2ac6bc755a9948a0a802ff41",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -2916,6 +3021,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1200/2244D_YaroslavandProductivity.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1200/2244D_YaroslavandProductivity.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "1e3a98227d331eed60cd61e395b646a7b83700037f3d802f196e322f66029d7e",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -4805,6 +4931,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1400/2244E_MashaandtheGarland.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1400/2244E_MashaandtheGarland.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "6bc7c698dae1786fe8116172a7d67d4cf03675624a7bf0ffd6f6f701e8c85eee",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1400/26B_RegularBracketSequence.cpp": {
       "language": "cpp",
       "path": "codeforces/1400/26B_RegularBracketSequence.cpp",
@@ -6007,7 +6154,7 @@
       "path": "codeforces/1700/1037D_ValidBFS?.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "c657d7135435ef0862e38d7abdce7d5e7d0f0563248ae9668ee7ad7587071536",
+      "sha256": "892ef7afe5afad524a5bbbdc1e45145add3f5de3e4421ed8a27f7b1a344955f1",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6019,7 +6166,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6028,7 +6175,7 @@
       "path": "codeforces/1700/118D_Caesar'sLegions.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "3ef87bc85b1454a798c620996679805a2473185ae3c0a93f21c5e61c908d48b7",
+      "sha256": "661b394460455940b7620a98ff9acf80f1cbad4b9673b50917130c803ca534cb",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6040,7 +6187,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6049,7 +6196,7 @@
       "path": "codeforces/1700/126B_Password.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "29e33c24a48a40fb7c763e80a0aec52d8c46bb488216ab0c743485588afaf55a",
+      "sha256": "bdee3fb8f3e069dd60123129ab7cecd7b1b011ce3e5c5fa6c47fcfd7b75a885a",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6061,7 +6208,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6070,7 +6217,7 @@
       "path": "codeforces/1700/1365D_SolveTheMaze.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "49103cdb6f17c3cac1a19e58610b50623cdf531b1f764116d02a74c2f64d1af9",
+      "sha256": "c70c9bc2748b447da313fdc28cef434c92ecd0a9b36e961183339eabacfa9560",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6082,7 +6229,28 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1700/2244F_AnyaLovesTrees!.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1700/2244F_AnyaLovesTrees!.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "d17d03982f4a2114184bfea6566e747fef3272bd350e3f324cd6802c938eb792",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6091,7 +6259,7 @@
       "path": "codeforces/1700/339D_XeniaandBitOperations.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "0b96afb977bd0a4ee1d1fa243b36b64f8b3497a6af285fafcfdcc9a16f35fb41",
+      "sha256": "217badde39520434236d219cbf3c37a9cf0ee41dc8f37d022c0efa0177a2d094",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6103,7 +6271,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6112,7 +6280,7 @@
       "path": "codeforces/1700/466C_NumberofWays.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "5bf15fd82661281bd4da1dbc7f609f61704c615c3c29919ee01d254e1adf3deb",
+      "sha256": "6d07228d153b004f8ff9439abd3154b724c5fac22e50829a24d6cef081ec54b4",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6124,7 +6292,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6133,7 +6301,7 @@
       "path": "codeforces/1700/474D_Flowers.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "94c424ec4979fa945141eb6d0f32e40ea6b3507d4630e15b2532e7ef2be04e8c",
+      "sha256": "4ff972db7ab319beaf485a72a62dc2ed88157b3fb679b49a4ef0ca58e32acfc5",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6145,7 +6313,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6154,7 +6322,7 @@
       "path": "codeforces/1700/598D_IgorIntheMuseum.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "30f47ebe8ca0550b0fedc2d633de87b58db938c23bd94fb0640e96d72d0c69d8",
+      "sha256": "5b48e46acc298ff9cff57c76fadf53f720431d7caf614aa8aa3c95c17823ab09",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6166,7 +6334,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6175,7 +6343,7 @@
       "path": "codeforces/1700/977F_ConsecutiveSubsequence.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "3e13fc8c984603e7dca2a09ab458d561182dfd3af7b81607f13f2a453219e264",
+      "sha256": "a41130d7091e56362fa6769862ce3412f661ffde32a671a56d71f76d1cc0211f",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6187,7 +6355,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6443,6 +6611,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1900/2244G_YuraandDeadlines.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1900/2244G_YuraandDeadlines.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "928e84b5d218cfd2b4ca0a0cb6692bd07e36969a2411401611eeec6f2dc9e27e",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1900/2246D_diss_quackandArrayGame.cpp": {
       "language": "cpp",
       "path": "codeforces/1900/2246D_diss_quackandArrayGame.cpp",
@@ -6574,7 +6763,7 @@
       "path": "codeforces/2000/382B_NumberBusters.cpp",
       "platform": "codeforces",
       "result": "passed",
-      "sha256": "c13b8913112f0deb3cc9cb8324337c365d329839f56a735432ffb6bf2a5a9e7b",
+      "sha256": "e0c9e6036bd88ae8753a88b630d80f05895efd47d4ef8923406c3446c6ea69b3",
       "submission_id": null,
       "toolchain": {
         "compiler": "g++",
@@ -6586,7 +6775,7 @@
         "standard": "c++20",
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -6968,6 +7157,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/800/1722C_WordGame.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/1722C_WordGame.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "031ede9c6ea72e64a3f805451a38e10900c95d9b8ddf7d399f4fe9543e8c0e15",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/800/1742A_Sum.cpp": {
       "language": "cpp",
       "path": "codeforces/800/1742A_Sum.cpp",
@@ -7094,6 +7304,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/800/2004A_ClosestPoint.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2004A_ClosestPoint.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "a5780168f1b2a1f42144f48d318294ae79537e789ee02b3a01a8e90e08eedc23",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/800/200B_Drinks.cpp": {
       "language": "cpp",
       "path": "codeforces/800/200B_Drinks.cpp",
@@ -7175,6 +7406,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2126B_NoCasinoInTheMountain.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2126B_NoCasinoInTheMountain.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "3e5172b3fc1c5b7f37f9963a8f443e0b5193f89d6774077335d1e038261ff563",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -7262,6 +7514,48 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/800/2134A_PaintingWithTwoColors.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2134A_PaintingWithTwoColors.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "de5aeae8e3e49fe34dcda983d7f8dbb1e99b82ff4336a649326fe3d20a1298e3",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2136A_InTheDream.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2136A_InTheDream.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "4e9fd7b2f92a920fa7d0ec7207358ca90e570a526a79090ea259f9fc0d8b9c2a",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/800/2137A_CollatzConjecture.cpp": {
       "language": "cpp",
       "path": "codeforces/800/2137A_CollatzConjecture.cpp",
@@ -7280,6 +7574,48 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2139A_MapleAndMultiplication.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2139A_MapleAndMultiplication.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "99dc19fdae867f0ed81899219cf98e3a06b1386bf945922a79434aac5f8bc8b9",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2139B_CakeCollection.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2139B_CakeCollection.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "3e4907283dc76bd049d076359c71e233ef4d854ab39d1283c1434752dcaaddc7",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -7385,6 +7721,174 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2241A_DivideandConquer.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2241A_DivideandConquer.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "2eb5778f9d239569439c050e8d55f858fd05f29290a8b672cc52fe1bc368649b",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2242A_Bigrams.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2242A_Bigrams.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "3af7f739096a60b4d4396246bcdc8ac68984f895c88cb5d23a6f45a0717df31d",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2244A_IskanderandDrawings.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2244A_IskanderandDrawings.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "cd47c914c07b3ce43e6068edaff4f3206be56af4491aef1d07bf24d059b59b8d",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2244B_NikitaandBooks.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2244B_NikitaandBooks.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "58b1e5972a3449026b4ea198e8f1a7327b742c71f6cc0728e41a44dc1b7fc535",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2247A_ZeroSum.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2247A_ZeroSum.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "e4b5b28330a7aab7a2b729e9b0306b4f8ab26c0529bf831aaa512ce6d7f2af2b",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2248A_YouDelete,IDelete.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2248A_YouDelete,IDelete.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "9a74594890f3dabc9c535a0955b43aaecc7c3c892da140cfdf5a0b57aa6cfc0e",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2250A_ThresholdMovement.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2250A_ThresholdMovement.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "5c98b73aee34fa6ca786d421c60496f6e2892b612d9968f3ff8a71ad4ac0abf3",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/800/2252A_BossFight.cpp": {
+      "language": "cpp",
+      "path": "codeforces/800/2252A_BossFight.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "82ca5e5cc5abf0c23b9568a35a6e9eefa52700c50c42f87082af72f4edb04f2b",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -9152,6 +9656,48 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/900/2007B_IndexAndMaximumValue.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2007B_IndexAndMaximumValue.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "56162dc2021e81d5dcf133a7c6061ea869fd6dccee3b743a04a55be44dfb6e2d",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/900/2016B_StChroma.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2016B_StChroma.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "97b088bbc86a1f24710817d7b1187845ebdd1fc5b3725432302cd1d018a68268",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/900/2028A_AlicesAdventuresInChess.cpp": {
       "language": "cpp",
       "path": "codeforces/900/2028A_AlicesAdventuresInChess.cpp",
@@ -9236,6 +9782,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/900/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "373d631d646b95edf19db8447c9cc8577e45c5e1af3ae250b8703347bb384bdd",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/900/208A_Dubstep.cpp": {
       "language": "cpp",
       "path": "codeforces/900/208A_Dubstep.cpp",
@@ -9278,6 +9845,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/900/2110B_DownWithBrackets.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2110B_DownWithBrackets.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "e4dc1b9d7451fa894463310821ebd6319a22555d9fdd0d8db99ea5861041e240",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/900/2114B_NotQuiteaPalindromicString.cpp": {
       "language": "cpp",
       "path": "codeforces/900/2114B_NotQuiteaPalindromicString.cpp",
@@ -9296,6 +9884,48 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/900/2125B_LeftAndDown.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2125B_LeftAndDown.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "8e1f89281682ea4927ee8cab445f6bfab3b590248cd27671f48394e75981c01c",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/900/2132B_TheSecretNumber.cpp": {
+      "language": "cpp",
+      "path": "codeforces/900/2132B_TheSecretNumber.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "056d2b39289b8bf9c89db69ef6c0a92deee842924c8a9ff249bd68b49d68930c",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T10:31:14.588664+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -9842,636 +10472,6 @@
       "validated_at": "2026-12-15T13:02:30.562346+00:00",
       "validation_profile": "c1600e8ee44b1bbf69ae9f1cf48af5de9d9f58c677b81e03e7a5cc312b4c1d1e",
       "validator_version": "1.0.0"
-    },
-    "codeforces/unrated_questions/1722C_WordGame.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/1722C_WordGame.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "031ede9c6ea72e64a3f805451a38e10900c95d9b8ddf7d399f4fe9543e8c0e15",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2004A_ClosestPoint.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2004A_ClosestPoint.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "a5780168f1b2a1f42144f48d318294ae79537e789ee02b3a01a8e90e08eedc23",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2007B_IndexAndMaximumValue.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2007B_IndexAndMaximumValue.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "56162dc2021e81d5dcf133a7c6061ea869fd6dccee3b743a04a55be44dfb6e2d",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2016B_StChroma.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2016B_StChroma.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "97b088bbc86a1f24710817d7b1187845ebdd1fc5b3725432302cd1d018a68268",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2072B_HavingBeenaTreasurerinthePastIHelpGoblinsDeceive.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "373d631d646b95edf19db8447c9cc8577e45c5e1af3ae250b8703347bb384bdd",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2110B_DownWithBrackets.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2110B_DownWithBrackets.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "e4dc1b9d7451fa894463310821ebd6319a22555d9fdd0d8db99ea5861041e240",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2124B_MinimizeSum.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2124B_MinimizeSum.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "c2e817f893f66e5c895ff18df59bb7e9f88ed9413c6fdaec3823f62076021d8a",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2125B_LeftAndDown.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2125B_LeftAndDown.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "8e1f89281682ea4927ee8cab445f6bfab3b590248cd27671f48394e75981c01c",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2126B_NoCasinoInTheMountain.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2126B_NoCasinoInTheMountain.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "3e5172b3fc1c5b7f37f9963a8f443e0b5193f89d6774077335d1e038261ff563",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2132B_TheSecretNumber.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2132B_TheSecretNumber.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "056d2b39289b8bf9c89db69ef6c0a92deee842924c8a9ff249bd68b49d68930c",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2134A_PaintingWithTwoColors.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2134A_PaintingWithTwoColors.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "de5aeae8e3e49fe34dcda983d7f8dbb1e99b82ff4336a649326fe3d20a1298e3",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2136A_InTheDream.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2136A_InTheDream.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "4e9fd7b2f92a920fa7d0ec7207358ca90e570a526a79090ea259f9fc0d8b9c2a",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2139A_MapleAndMultiplication.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2139A_MapleAndMultiplication.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "99dc19fdae867f0ed81899219cf98e3a06b1386bf945922a79434aac5f8bc8b9",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2139B_CakeCollection.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2139B_CakeCollection.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "3e4907283dc76bd049d076359c71e233ef4d854ab39d1283c1434752dcaaddc7",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2145B_DeckOfCards.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2145B_DeckOfCards.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "4f8e04bd69bbaecf159bc2774dbbfd0b35f08a930974f529370c9361547bee2b",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2241A_DivideandConquer.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2241A_DivideandConquer.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "2eb5778f9d239569439c050e8d55f858fd05f29290a8b672cc52fe1bc368649b",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2241B_GoodtimesGoodtimes.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2241B_GoodtimesGoodtimes.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "66966fc1b7f3639568780d281f08b0509864050eb91035e5f4d5625e78083abf",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2242A_Bigrams.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2242A_Bigrams.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "3af7f739096a60b4d4396246bcdc8ac68984f895c88cb5d23a6f45a0717df31d",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2242B_PredominantFrequencyDivision.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2242B_PredominantFrequencyDivision.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "a6e5de95c1a74ec57a705f6c1ed0b4ec36d3ad897108ba006bd111a611df42bb",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244A_IskanderandDrawings.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244A_IskanderandDrawings.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "cd47c914c07b3ce43e6068edaff4f3206be56af4491aef1d07bf24d059b59b8d",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244B_NikitaandBooks.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244B_NikitaandBooks.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "58b1e5972a3449026b4ea198e8f1a7327b742c71f6cc0728e41a44dc1b7fc535",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244C_StepanandPermutation.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244C_StepanandPermutation.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "70cb8b0d4d36ecb1078c4b62bbbfc89e2e717e6f2ac6bc755a9948a0a802ff41",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244D_YaroslavandProductivity.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244D_YaroslavandProductivity.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "1e3a98227d331eed60cd61e395b646a7b83700037f3d802f196e322f66029d7e",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244E_MashaandtheGarland.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244E_MashaandtheGarland.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "6bc7c698dae1786fe8116172a7d67d4cf03675624a7bf0ffd6f6f701e8c85eee",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244F_AnyaLovesTrees!.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244F_AnyaLovesTrees!.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "738f3ad239887688b3a27f0aede1fcf687757d03f636994a2acfba760c59d22e",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2244G_YuraandDeadlines.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2244G_YuraandDeadlines.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "928e84b5d218cfd2b4ca0a0cb6692bd07e36969a2411401611eeec6f2dc9e27e",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2247A_ZeroSum.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2247A_ZeroSum.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "e4b5b28330a7aab7a2b729e9b0306b4f8ab26c0529bf831aaa512ce6d7f2af2b",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2250A_ThresholdMovement.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2250A_ThresholdMovement.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "5c98b73aee34fa6ca786d421c60496f6e2892b612d9968f3ff8a71ad4ac0abf3",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/2252A_BossFight.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/2252A_BossFight.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "82ca5e5cc5abf0c23b9568a35a6e9eefa52700c50c42f87082af72f4edb04f2b",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
-    },
-    "codeforces/unrated_questions/A_YouDelete,IDelete.cpp": {
-      "language": "cpp",
-      "path": "codeforces/unrated_questions/A_YouDelete,IDelete.cpp",
-      "platform": "codeforces",
-      "result": "passed",
-      "sha256": "9a74594890f3dabc9c535a0955b43aaecc7c3c892da140cfdf5a0b57aa6cfc0e",
-      "submission_id": null,
-      "toolchain": {
-        "compiler": "g++",
-        "flags": [
-          "-std=c++20",
-          "-Wall",
-          "-Wextra"
-        ],
-        "standard": "c++20",
-        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
-      },
-      "validated_at": "2026-12-16T05:48:37.361053+00:00",
-      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
-      "validator_version": "2.1.0"
     },
     "hackerrank/bfs_shortest_reach.cpp": {
       "language": "cpp",
