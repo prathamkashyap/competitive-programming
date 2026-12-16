@@ -2,6 +2,9 @@
 
 My CodeChef problem solutions.
 
+> [!NOTE]
+> All **414** accepted CodeChef submissions (**371** unique problems) imported from your browser export are archived under [`submissions/codechef/`](../submissions/codechef/) with metadata tracked in [`data/submissions/codechef.json`](../data/submissions/codechef.json). This directory is reserved for manually curated or annotated write-ups.
+
 ---
 
 ## Profile

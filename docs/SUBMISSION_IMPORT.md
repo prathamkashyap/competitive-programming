@@ -9,9 +9,11 @@ opens a reviewed pull request. Source code is never downloaded into the local
 developer checkout by the workflows in this repository.
 
 > [!NOTE]
-> `submissions/leetcode/` and `data/submissions/leetcode.json` are populated
-> with **1,071** accepted LeetCode submissions across **599** unique problems
-> imported via `scripts/import_leetcode.py`. Automated cloud-only Codeforces
+> `submissions/` and `data/submissions/` currently hold **2,623** imported
+> accepted submissions across five platforms: **LeetCode** (1,071 across 599
+> problems), **HackerRank** (488 across 483 problems), **CodeChef** (414 across
+> 371 problems), **HackerEarth** (400 across 351 problems), and
+> **GeeksforGeeks** (250 across 247 problems). Automated cloud-only Codeforces
 > synchronization runs via GitHub Actions once enabled.
 
 ---
@@ -27,10 +29,10 @@ not treated as evidence of source-export capability.
 | :--- | :--- | :--- |
 | Codeforces | `implemented` | Official API `user.status` with `includeSources=true`. |
 | LeetCode | `local export` | Local import via `scripts/import_leetcode.py` (`--from-file` or session cookies). |
-| CodeChef | `blocked pending verification` | Permitted source export/API must be verified first. |
-| HackerRank | `blocked pending verification` | Personal practice-source export/API must be verified first. |
-| HackerEarth | `blocked pending verification` | Permitted source export/API must be verified first. |
-| GeeksforGeeks | `blocked pending verification` | Permitted source export/API must be verified first. |
+| HackerRank | `local export` | Local import via `scripts/import_hackerrank.py` (`.json.gz` account export or REST JSON). |
+| CodeChef | `local export` | Local import via `scripts/import_codechef.py` (`--from-file` browser JSON export). |
+| HackerEarth | `local export` | Local import via `scripts/import_hackerearth.py` (`--from-file` browser JSON export). |
+| GeeksforGeeks | `local export` | Local import via `scripts/import_geeksforgeeks.py` (`--from-file` browser JSON export). |
 
 Unregistered platforms report `not implemented`.
 

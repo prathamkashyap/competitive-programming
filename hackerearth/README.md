@@ -2,6 +2,9 @@
 
 My HackerEarth problem solutions.
 
+> [!NOTE]
+> All **400** accepted HackerEarth submissions (**351** unique problems) imported from your browser export are archived under [`submissions/hackerearth/`](../submissions/hackerearth/) with metadata tracked in [`data/submissions/hackerearth.json`](../data/submissions/hackerearth.json). This directory is reserved for manually curated or annotated write-ups.
+
 ---
 
 ## Profile

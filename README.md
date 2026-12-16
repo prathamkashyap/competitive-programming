@@ -55,12 +55,12 @@ Counts are generated, not hand-typed. See the
 
 | Platform | Profile | Status | Source | Last retrieved | Key metrics |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:03.973059+00:00` | **600** solved (187 E / 323 M / 90 H) |
-| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:06.643177+00:00` | Rating **815** (newbie), **480** solved |
-| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:07.166197+00:00` | Rating **922** (★ 1), **726** solved |
-| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:07.830693+00:00` | **26** stars, **476** solved |
-| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:09.731281+00:00` | **7960** pts, **323** solved |
-| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-15T14:16:11.122812+00:00` | Score **978**, **247** solved |
+| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:42.708141+00:00` | **601** solved (187 E / 324 M / 90 H) |
+| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:46.200411+00:00` | Rating **815** (newbie), **482** solved |
+| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:47.577127+00:00` | Rating **922** (★ 1), **727** solved |
+| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:50.335808+00:00` | **26** stars, **478** solved |
+| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:52.345712+00:00` | **8010** pts, **325** solved |
+| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-16T06:04:56.585821+00:00` | Score **988**, **250** solved |
 
 `live` and `snapshot` source types are shown with each platform's own last-retrieved time.
 
@@ -141,15 +141,15 @@ The three rings group LeetCode topics into **Fundamental** (inner), **Intermedia
 | :--- | :--- |
 | [`codeforces/`](codeforces/) | Primary curated solution library, grouped by problem rating. |
 | [`leetcode/`](leetcode/), [`codechef/`](codechef/), [`hackerrank/`](hackerrank/), [`hackerearth/`](hackerearth/), [`geeksforgeeks/`](geeksforgeeks/) | Platform folders mirroring the external profiles (for curated write-ups). |
-| [`submissions/`](submissions/) | Imported submission archive (currently **1,071** accepted LeetCode submissions across **599** problems under [`submissions/leetcode/`](submissions/leetcode/)). |
+| [`submissions/`](submissions/) | Imported submission archive (**2,623** accepted submissions across 5 platforms: [LeetCode](submissions/leetcode/) 1,071, [HackerRank](submissions/hackerrank/) 488, [CodeChef](submissions/codechef/) 414, [HackerEarth](submissions/hackerearth/) 400, [GeeksforGeeks](submissions/geeksforgeeks/) 250). |
 | [`templates/`](templates/) | Copy-paste C++, Python and Java contest templates. |
 | [`notes/`](notes/) | Theory, cheat sheets and [common pitfalls](notes/pitfalls/). |
 | [`patterns/`](patterns/) | Algorithmic pattern notes. |
-| [`interview/`](interview/) | Interview preparation material. |
+| [`interview/`](interview/) | Interview preparation material and curated cross-platform problems. |
 | [`docs/`](docs/) | Documentation, generated reports and the [dashboard](docs/dashboard/index.html). |
 | [`scripts/`](scripts/) | Statistics, validation and submission-import tooling. |
 | `data/validation/` | Persistent multi-language validation ledger. |
-| [`data/submissions/`](data/submissions/) | Metadata manifests for the submission archive (`leetcode.json`). |
+| [`data/submissions/`](data/submissions/) | Metadata manifests for the submission archive (`leetcode.json`, `hackerrank.json`, `codechef.json`, `hackerearth.json`, `geeksforgeeks.json`). |
 
 `submissions/` and `data/submissions/` hold imported raw submissions and their
 manifests; they are kept separate from hand-curated solutions and are excluded
@@ -160,11 +160,12 @@ from `docs/generated/stats.md` counts.
 ## Submission Synchronization
 
 Accepted Codeforces submissions can be synchronized in the cloud, and accepted
-LeetCode submissions can be imported locally from a browser export or session
-into `submissions/leetcode/`:
+submissions from LeetCode, HackerRank, CodeChef, HackerEarth and GeeksforGeeks
+can be imported locally from official account exports or browser-exported JSON
+archives into `submissions/`:
 
 ```text
-Codeforces API / LeetCode Export
+Codeforces API / Browser & Account Exports
   -> source retrieval & normalization
   -> identity, metadata and SHA-256 checks
   -> language validation (C++ / Python / Java)
@@ -174,12 +175,13 @@ Codeforces API / LeetCode Export
 
 - **Implemented cloud connector:** Codeforces, using the official `user.status` API
   with `includeSources` and an authenticated API key.
-- **Local LeetCode importer:** `scripts/import_leetcode.py` supports importing
-  from a browser-exported JSON file (`--from-file`) or live session cookies.
-- **Not automatic cloud importers:** LeetCode, CodeChef, HackerRank,
-  HackerEarth and GeeksforGeeks remain subject to documented export-permission
-  and policy checks.
-- The cloud importer (`scripts/import_submissions`) refuses real retrieval
+- **Local export importers (`--from-file`):**
+  - `scripts/import_leetcode.py` — LeetCode browser JSON export or session cookies (**1,071** submissions / **599** problems)
+  - `scripts/import_hackerrank.py` — HackerRank `.json.gz` account-data export or REST export (**488** submissions / **483** problems)
+  - `scripts/import_codechef.py` — CodeChef browser-exported JSON (**414** submissions / **371** problems)
+  - `scripts/import_hackerearth.py` — HackerEarth browser-exported JSON (**400** submissions / **351** problems)
+  - `scripts/import_geeksforgeeks.py` — GeeksforGeeks browser-exported JSON (**250** submissions / **247** problems)
+- **Cloud guard:** `scripts/import_submissions` refuses real Codeforces retrieval
   outside a GitHub-hosted Actions runner, including dry runs.
 - Dry runs retrieve and count in memory without writing source files, manifests,
   checkpoints, branches or pull requests.

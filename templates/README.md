@@ -22,6 +22,8 @@ My collection of reusable competitive programming snippets, data structures, and
 | [`lca.cpp`](cpp/lca.cpp) | **LCA (Binary Lifting)** | $O(N \log N)$ preprocess, $O(\log N)$ query | $O(N \log N)$ | Lowest Common Ancestor with binary lifting |
 | [`sparse_table.cpp`](cpp/sparse_table.cpp) | **Sparse Table (RMQ)** | $O(N \log N)$ preprocess, $O(1)$ query | $O(N \log N)$ | Range minimum/maximum query on static array |
 | [`trie.cpp`](cpp/trie.cpp) | **Trie** | $O(L)$ insert/search | $O(\Sigma L)$ | Prefix tree for strings and pattern matching |
+| [`bit_trie.cpp`](cpp/bit_trie.cpp) | **Binary XOR Trie** | $O(B)$ insert/erase/query | $O(N \cdot B)$ | Bitwise trie for maximum and minimum XOR queries |
+| [`monotonic_stack_queue.cpp`](cpp/monotonic_stack_queue.cpp) | **Monotonic Stack & Deque** | $O(N)$ amortized | $O(N)$ | Next greater/smaller, largest histogram, sliding window min/max |
 | [`string_hash.cpp`](cpp/string_hash.cpp) | **String Hashing** | $O(L)$ hash, $O(1)$ compare | $O(N)$ | Rolling hash for string comparison and pattern matching |
 | [`kmp.cpp`](cpp/kmp.cpp) | **Knuth-Morris-Pratt** | $O(N + M)$ build/search | $O(M)$ | Pattern matching with prefix function |
 | [`pbds_ordered_set.cpp`](cpp/pbds_ordered_set.cpp) | **Ordered Set (PBDS)** | $O(\log N)$ insert/erase/order statistics | $O(N)$ | Policy-based ordered_set with order_of_key and find_by_order |

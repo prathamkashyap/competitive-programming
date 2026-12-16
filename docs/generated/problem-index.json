@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T14:16:02.859074+00:00",
-  "total_problems": 499,
+  "generated_at": "2026-12-16T06:06:49.859049+00:00",
+  "total_problems": 501,
   "problems": [
     {
       "platform": "codeforces",
@@ -108,6 +108,15 @@
       "language": "cpp",
       "rating": 1000,
       "code": "1690D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/1691B_ShoeShuffling.cpp",
+      "filename": "1691B_ShoeShuffling.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "1691B",
       "tags": []
     },
     {
@@ -3869,6 +3878,15 @@
       "language": "cpp",
       "rating": 900,
       "code": "1904A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/900/1941C_RudolfandtheUglyString.cpp",
+      "filename": "1941C_RudolfandtheUglyString.cpp",
+      "language": "cpp",
+      "rating": 900,
+      "code": "1941C",
       "tags": []
     },
     {

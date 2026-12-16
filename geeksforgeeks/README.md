@@ -2,6 +2,9 @@
 
 My GeeksforGeeks problem solutions.
 
+> [!NOTE]
+> All **250** accepted GeeksforGeeks submissions (**247** unique problems) imported from your browser export are archived under [`submissions/geeksforgeeks/`](../submissions/geeksforgeeks/) with metadata tracked in [`data/submissions/geeksforgeeks.json`](../data/submissions/geeksforgeeks.json). This directory is reserved for manually curated or annotated write-ups.
+
 ---
 
 ## Profile

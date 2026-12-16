@@ -1,30 +1,30 @@
 {
-  "total_files": 516,
+  "total_files": 520,
   "by_language": {
-    "C++": 512,
-    "Python": 2,
-    "Java": 2
+    "C++": 516,
+    "Java": 2,
+    "Python": 2
   },
   "by_platform": {
-    "hackerrank": 2,
-    "codeforces": 497
+    "codeforces": 499,
+    "hackerrank": 2
   },
   "by_category": {
-    "solution": 499,
-    "template": 17
+    "solution": 501,
+    "template": 19
   },
   "by_extension": {
-    ".cpp": 512,
-    ".py": 2,
-    ".java": 2
+    ".cpp": 516,
+    ".java": 2,
+    ".py": 2
   },
   "codeforces_by_rating": {
-    "1000-1199": 85,
-    "800-999": 154,
-    "1200-1399": 119,
     "1600-1799": 27,
-    "1400-1599": 63,
+    "800-999": 155,
     "1800-1999": 18,
+    "1200-1399": 119,
+    "1400-1599": 63,
+    "1000-1199": 86,
     "2000+": 1
   },
   "solutions": [
@@ -85,6 +85,11 @@
     },
     {
       "path": "codeforces/1000/1690D_BlackandWhiteStripe.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1000/1691B_ShoeShuffling.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2184,6 +2189,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/900/1941C_RudolfandtheUglyString.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/900/1971C_ClockandStrings.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2526,6 +2536,11 @@
   ],
   "templates": [
     {
+      "path": "templates/cpp/bit_trie.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "templates/cpp/dsu.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2552,6 +2567,11 @@
     },
     {
       "path": "templates/cpp/modular_arithmetic.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "templates/cpp/monotonic_stack_queue.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2612,10 +2632,10 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-15T14:16:02.832714+00:00",
+  "generated_at": "2026-12-16T06:06:49.673233+00:00",
   "documentation_counts": {
-    "notes": 20,
-    "pattern_guides": 10,
+    "notes": 21,
+    "pattern_guides": 11,
     "interview_guides": 4
   }
 }

@@ -1,21 +1,26 @@
 # Interview Preparation
 
-My interview preparation material and solutions.
+My interview preparation material, curated cross-platform problems, and complexity references.
 
 ---
 
 ## Contents
 
-This folder contains solutions and notes for technical interview preparation, focusing on data structures, algorithms, and problem-solving patterns commonly asked in interviews.
+| Guide | Focus |
+| :--- | :--- |
+| [Curated Problems](curated-problems.md) | Representative problems from Codeforces, LeetCode, HackerRank, HackerEarth, and GeeksforGeeks |
+| [Pattern Recognition](patterns.md) | Problem-shape to technique mapping and complexity quick reference |
+| [DSA Roadmap](dsa-roadmap.md) | Progressive topic-by-topic study plan |
+| [Complexity Reference](complexity.md) | Time and space complexity analysis for interviews |
 
 ---
 
 ## Focus Areas
 
-- **Data Structures**: Arrays, linked lists, trees, graphs, hash maps
-- **Algorithms**: Sorting, searching, dynamic programming, greedy
-- **Problem Patterns**: Two pointers, sliding window, binary search
-- **System Design**: Scalability and architecture (advanced)
+- **Data Structures**: Arrays, linked lists, stacks/deques, trees, tries, graphs, hash maps, DSU
+- **Algorithms**: Sorting, binary search, dynamic programming, greedy, shortest paths
+- **Problem Patterns**: Two pointers, sliding window, monotonic stack, binary search on answer, bit manipulation
+- **SQL & Data Queries**: Joins, window functions, CTEs ([SQL & MySQL Cheat Sheet](../notes/cheatsheets/sql_cheatsheet.md))
 
 ---
 
@@ -23,7 +28,8 @@ This folder contains solutions and notes for technical interview preparation, fo
 
 - [../templates/](../templates/) - Reusable data structures and algorithms
 - [../patterns/](../patterns/) - Algorithmic pattern documentation
-- [../notes/](../notes/) - Theoretical reference material
+- [../notes/](../notes/) - Theoretical reference material and cheat sheets
+- [../submissions/](../submissions/) - Imported accepted submission archive across 5 platforms
 
 ---
 
