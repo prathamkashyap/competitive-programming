@@ -1,7 +1,18 @@
 // Dashboard application
+const PAGE_SIZE = 100;
+const SUBMISSION_PLATFORMS = [
+    'leetcode',
+    'hackerrank',
+    'codechef',
+    'hackerearth',
+    'geeksforgeeks',
+    'codeforces',
+];
+
 let externalStats = null;
-let problemIndex = null;
+let allProblems = [];
 let filteredProblems = [];
+let visibleLimit = PAGE_SIZE;
 
 // Load data on page load
 document.addEventListener('DOMContentLoaded', async () => {
@@ -9,19 +20,66 @@ document.addEventListener('DOMContentLoaded', async () => {
     setupEventListeners();
 });
 
+function normalizeArchiveLanguage(rawLang) {
+    const lang = (rawLang || '').toLowerCase();
+    if (lang.includes('c++') || lang.startsWith('cpp')) return 'cpp';
+    if (lang.includes('pyth') || lang.includes('pypy')) return 'python';
+    if (lang.includes('java') && !lang.includes('javascript')) return 'java';
+    if (lang === 'c' || lang.startsWith('gnu c')) return 'c';
+    if (lang.includes('sql')) return 'sql';
+    return 'other';
+}
+
+async function loadArchiveManifests() {
+    const requests = SUBMISSION_PLATFORMS.map(async (platform) => {
+        try {
+            const resp = await fetch(`../../data/submissions/${platform}.json`);
+            if (!resp.ok) return [];
+            const manifest = await resp.json();
+            const subs = Array.isArray(manifest.submissions) ? manifest.submissions : [];
+            return subs.map((item) => ({
+                platform: item.platform || platform,
+                source: 'archive',
+                code: item.problem_id || item.problem_slug || '-',
+                title: item.problem_title || item.problem_slug || item.problem_id || '',
+                rating: null,
+                language: normalizeArchiveLanguage(item.language),
+                rawLanguage: item.language || '',
+                path: item.source_path || '',
+                problemUrl: item.problem_url || null,
+                submissionUrl: item.submission_url || null,
+            }));
+        } catch (_err) {
+            return [];
+        }
+    });
+    const groups = await Promise.all(requests);
+    return groups.flat();
+}
+
 async function loadData() {
     try {
-        // Load external stats
         const statsResponse = await fetch('../generated/external-stats.json');
         externalStats = await statsResponse.json();
         renderStats();
 
-        // Load problem index
-        const problemsResponse = await fetch('../generated/problem-index.json');
-        problemIndex = await problemsResponse.json();
-        filteredProblems = problemIndex.problems;
-        renderProblems();
+        const [problemsResponse, archiveEntries] = await Promise.all([
+            fetch('../generated/problem-index.json'),
+            loadArchiveManifests(),
+        ]);
+        const problemIndex = await problemsResponse.json();
+        const curatedEntries = (problemIndex.problems || []).map((problem) => ({
+            ...problem,
+            source: 'curated',
+            rawLanguage: problem.language || 'other',
+            problemUrl: null,
+            submissionUrl: null,
+        }));
+
+        allProblems = [...curatedEntries, ...archiveEntries];
+        filteredProblems = allProblems;
         populateFilters();
+        renderProblems();
     } catch (error) {
         console.error('Error loading data:', error);
         document.getElementById('stats-loading').textContent = 'Error loading statistics';
@@ -110,103 +168,164 @@ function renderStats() {
     }
 }
 
+function ratingBadgeClass(rating) {
+    if (rating < 1200) return 'rating-800-1200';
+    if (rating < 1400) return 'rating-1200-1400';
+    if (rating < 1600) return 'rating-1400-1600';
+    if (rating < 1800) return 'rating-1600-1800';
+    if (rating < 2000) return 'rating-1800-2000';
+    return 'rating-2000';
+}
+
 function renderProblems() {
     const tbody = document.getElementById('problems-body');
+    const pagination = document.getElementById('pagination-controls');
     document.getElementById('problems-loading').style.display = 'none';
-    document.getElementById('results-count').textContent = `Showing ${filteredProblems.length} of ${problemIndex.total_problems} problems`;
+    tbody.replaceChildren();
+    pagination.replaceChildren();
+
+    const visibleItems = filteredProblems.slice(0, visibleLimit);
+    document.getElementById('results-count').textContent =
+        `Showing ${visibleItems.length} of ${filteredProblems.length} matching entries (${allProblems.length} total)`;
 
     if (filteredProblems.length === 0) {
-        tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; padding: 40px;">No problems match your filters</td></tr>';
+        const row = document.createElement('tr');
+        const cell = appendText(row, 'td', 'empty-state', 'No problems match your filters');
+        cell.colSpan = 7;
+        tbody.appendChild(row);
         return;
     }
 
-    const html = filteredProblems.map(problem => {
+    for (const problem of visibleItems) {
+        const row = document.createElement('tr');
         const platform = problem.platform || 'unknown';
+        const source = problem.source || 'curated';
         const code = problem.code || '-';
         const title = problem.title || '';
         const rating = problem.rating || null;
         const language = problem.language || 'other';
         const path = problem.path || '';
-
-        // Generate GitHub URL
         const githubUrl = `https://github.com/prathamkashyap/competitive-programming/blob/main/${path}`;
 
-        // Rating badge class
-        let ratingClass = '';
-        if (rating) {
-            if (rating < 1200) ratingClass = 'rating-800-1200';
-            else if (rating < 1400) ratingClass = 'rating-1200-1400';
-            else if (rating < 1600) ratingClass = 'rating-1400-1600';
-            else if (rating < 1800) ratingClass = 'rating-1600-1800';
-            else if (rating < 2000) ratingClass = 'rating-1800-2000';
-            else ratingClass = 'rating-2000';
+        const platformCell = document.createElement('td');
+        appendText(platformCell, 'span', `platform-badge platform-${platform}`, platform);
+        row.appendChild(platformCell);
+
+        const sourceCell = document.createElement('td');
+        appendText(
+            sourceCell,
+            'span',
+            `source-badge source-${source}`,
+            source === 'curated' ? 'Curated' : 'Archive'
+        );
+        row.appendChild(sourceCell);
+
+        const codeCell = document.createElement('td');
+        appendText(codeCell, 'code', '', code);
+        row.appendChild(codeCell);
+
+        const titleCell = document.createElement('td');
+        if (title) {
+            titleCell.textContent = title;
+        } else {
+            appendText(titleCell, 'em', 'muted-text', 'No title');
         }
+        row.appendChild(titleCell);
 
-        return `
-            <tr>
-                <td><span class="platform-badge platform-${platform}">${platform}</span></td>
-                <td><code>${code}</code></td>
-                <td>${title || '<em style="color: #999;">No title</em>'}</td>
-                <td>${rating ? `<span class="rating-badge ${ratingClass}">${rating}</span>` : '-'}</td>
-                <td><span class="language-badge language-${language}">${language}</span></td>
-                <td><a href="${githubUrl}" target="_blank">View Solution →</a></td>
-            </tr>
-        `;
-    }).join('');
+        const ratingCell = document.createElement('td');
+        if (rating) {
+            appendText(ratingCell, 'span', `rating-badge ${ratingBadgeClass(rating)}`, String(rating));
+        } else {
+            ratingCell.textContent = '-';
+        }
+        row.appendChild(ratingCell);
 
-    tbody.innerHTML = html;
+        const langCell = document.createElement('td');
+        appendText(langCell, 'span', `language-badge language-${language}`, problem.rawLanguage || language);
+        row.appendChild(langCell);
+
+        const linksCell = document.createElement('td');
+        linksCell.className = 'links-cell';
+        const codeLink = appendText(linksCell, 'a', '', 'Code →');
+        codeLink.href = githubUrl;
+        codeLink.target = '_blank';
+        codeLink.rel = 'noopener noreferrer';
+
+        if (problem.problemUrl) {
+            const sep = document.createTextNode(' · ');
+            linksCell.appendChild(sep);
+            const probLink = appendText(linksCell, 'a', 'secondary-link', 'Problem ↗');
+            probLink.href = problem.problemUrl;
+            probLink.target = '_blank';
+            probLink.rel = 'noopener noreferrer';
+        }
+        row.appendChild(linksCell);
+
+        tbody.appendChild(row);
+    }
+
+    if (visibleItems.length < filteredProblems.length) {
+        const moreBtn = appendText(
+            pagination,
+            'button',
+            'btn btn-secondary',
+            `Load ${Math.min(PAGE_SIZE, filteredProblems.length - visibleItems.length)} More`
+        );
+        moreBtn.addEventListener('click', () => {
+            visibleLimit += PAGE_SIZE;
+            renderProblems();
+        });
+    }
 }
 
 function populateFilters() {
     const platformSelect = document.getElementById('platform');
-    const platforms = [...new Set(problemIndex.problems.map(p => p.platform))].sort();
-    platforms.forEach(platform => {
+    const platforms = [...new Set(allProblems.map((p) => p.platform))].sort();
+    for (const platform of platforms) {
         const option = document.createElement('option');
         option.value = platform;
         option.textContent = platform.charAt(0).toUpperCase() + platform.slice(1);
         platformSelect.appendChild(option);
-    });
+    }
 }
 
 function setupEventListeners() {
-    const searchInput = document.getElementById('search');
-    const platformSelect = document.getElementById('platform');
-    const ratingSelect = document.getElementById('rating');
-    const languageSelect = document.getElementById('language');
-    const randomBtn = document.getElementById('random-btn');
-    const clearBtn = document.getElementById('clear-btn');
-
-    searchInput.addEventListener('input', applyFilters);
-    platformSelect.addEventListener('change', applyFilters);
-    ratingSelect.addEventListener('change', applyFilters);
-    languageSelect.addEventListener('change', applyFilters);
-    randomBtn.addEventListener('click', pickRandomProblem);
-    clearBtn.addEventListener('click', clearFilters);
+    document.getElementById('search').addEventListener('input', applyFilters);
+    document.getElementById('collection').addEventListener('change', applyFilters);
+    document.getElementById('platform').addEventListener('change', applyFilters);
+    document.getElementById('rating').addEventListener('change', applyFilters);
+    document.getElementById('language').addEventListener('change', applyFilters);
+    document.getElementById('random-btn').addEventListener('click', pickRandomProblem);
+    document.getElementById('clear-btn').addEventListener('click', clearFilters);
 }
 
 function applyFilters() {
     const search = document.getElementById('search').value.toLowerCase();
+    const collection = document.getElementById('collection').value;
     const platform = document.getElementById('platform').value;
     const ratingRange = document.getElementById('rating').value;
     const language = document.getElementById('language').value;
 
-    filteredProblems = problemIndex.problems.filter(problem => {
-        // Search filter
+    visibleLimit = PAGE_SIZE;
+    filteredProblems = allProblems.filter((problem) => {
         if (search) {
             const code = (problem.code || '').toLowerCase();
             const title = (problem.title || '').toLowerCase();
             const path = (problem.path || '').toLowerCase();
-            if (!code.includes(search) && !title.includes(search) && !path.includes(search)) {
+            const rawLang = (problem.rawLanguage || '').toLowerCase();
+            if (!code.includes(search) && !title.includes(search) && !path.includes(search) && !rawLang.includes(search)) {
                 return false;
             }
         }
 
-        // Platform filter
+        if (collection && problem.source !== collection) {
+            return false;
+        }
+
         if (platform && problem.platform !== platform) {
             return false;
         }
 
-        // Rating filter
         if (ratingRange && problem.rating) {
             const rating = problem.rating;
             if (ratingRange === '800-1200' && (rating < 800 || rating > 1200)) return false;
@@ -219,7 +338,6 @@ function applyFilters() {
             return false;
         }
 
-        // Language filter
         if (language && problem.language !== language) {
             return false;
         }
@@ -240,13 +358,12 @@ function pickRandomProblem() {
     const problem = filteredProblems[randomIndex];
     const path = problem.path || '';
     const githubUrl = `https://github.com/prathamkashyap/competitive-programming/blob/main/${path}`;
-
-    // Open in new tab
-    window.open(githubUrl, '_blank');
+    window.open(githubUrl, '_blank', 'noopener,noreferrer');
 }
 
 function clearFilters() {
     document.getElementById('search').value = '';
+    document.getElementById('collection').value = '';
     document.getElementById('platform').value = '';
     document.getElementById('rating').value = '';
     document.getElementById('language').value = '';

@@ -345,6 +345,64 @@ td a:hover {
     color: white;
 }
 
+.language-c {
+    background: #555555;
+    color: white;
+}
+
+.language-sql {
+    background: #00758F;
+    color: white;
+}
+
+.source-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 0.8em;
+    font-weight: 600;
+}
+
+.source-curated {
+    background: #e8f0fe;
+    color: #1967d2;
+}
+
+.source-archive {
+    background: #f1f3f4;
+    color: #3c4043;
+}
+
+.filter-actions {
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.links-cell {
+    white-space: nowrap;
+}
+
+.secondary-link {
+    color: #555;
+    font-weight: 500;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 40px;
+}
+
+.muted-text {
+    color: #999;
+}
+
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
 #stats-loading,
 #problems-loading {
     text-align: center;

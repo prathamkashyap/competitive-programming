@@ -10,7 +10,7 @@
     <div class="container">
         <header>
             <h1>Competitive Programming Dashboard</h1>
-            <p class="subtitle">Saved platform statistics and searchable problem index</p>
+            <p class="subtitle">Saved platform statistics and searchable cross-platform problem browser</p>
         </header>
 
         <!-- Live Stats Section -->
@@ -33,12 +33,21 @@
         <!-- Problem Browser Section -->
         <section class="browser-section">
             <h2>Problem Browser</h2>
+            <p class="section-note">Browse both the curated solution library and the imported submission archive across all platforms.</p>
 
             <!-- Filters -->
             <div class="filters">
                 <div class="filter-group">
                     <label for="search">Search:</label>
                     <input type="text" id="search" placeholder="Code, title, or path...">
+                </div>
+                <div class="filter-group">
+                    <label for="collection">Collection:</label>
+                    <select id="collection">
+                        <option value="">All Sources</option>
+                        <option value="curated">Curated Library</option>
+                        <option value="archive">Imported Archive</option>
+                    </select>
                 </div>
                 <div class="filter-group">
                     <label for="platform">Platform:</label>
@@ -65,12 +74,13 @@
                         <option value="cpp">C++</option>
                         <option value="python">Python</option>
                         <option value="java">Java</option>
+                        <option value="c">C</option>
+                        <option value="sql">SQL / MySQL</option>
+                        <option value="other">Other</option>
                     </select>
                 </div>
-                <div class="filter-group">
+                <div class="filter-group filter-actions">
                     <button id="random-btn" class="btn btn-secondary">🎲 Random Problem</button>
-                </div>
-                <div class="filter-group">
                     <button id="clear-btn" class="btn btn-secondary">Clear Filters</button>
                 </div>
             </div>
@@ -86,20 +96,22 @@
                     <thead>
                         <tr>
                             <th>Platform</th>
+                            <th>Source</th>
                             <th>Code</th>
                             <th>Title</th>
                             <th>Rating</th>
                             <th>Language</th>
-                            <th>Link</th>
+                            <th>Links</th>
                         </tr>
                     </thead>
                     <tbody id="problems-body"></tbody>
                 </table>
             </div>
+            <div id="pagination-controls" class="pagination-controls"></div>
         </section>
 
         <footer>
-            <p>Data auto-generated from <a href="../generated/external-stats.md">external stats</a> and <a href="../generated/problem-index.md">problem index</a></p>
+            <p>Data auto-generated from <a href="../generated/external-stats.md">external stats</a>, <a href="../generated/problem-index.md">problem index</a>, and <a href="../../data/submissions/">submission manifests</a></p>
         </footer>
     </div>
 
