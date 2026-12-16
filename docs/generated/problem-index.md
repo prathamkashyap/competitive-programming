@@ -22,6 +22,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1000/1476A_K-divisibleSum.cpp` | 1476A_K-divisibleSum.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1521A_NastiaandNearlyGoodNumbers.cpp` | 1521A_NastiaandNearlyGoodNumbers.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1690D_BlackandWhiteStripe.cpp` | 1690D_BlackandWhiteStripe.cpp | cpp | 1000 |
+| Codeforces | `codeforces/1000/1691B_ShoeShuffling.cpp` | 1691B_ShoeShuffling.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1744C_TrafficLight.cpp` | 1744C_TrafficLight.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1791D_DistinctSplit.cpp` | 1791D_DistinctSplit.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1831B_Arraymerging.cpp` | 1831B_Arraymerging.cpp | cpp | 1000 |
@@ -441,6 +442,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/900/1878C_VasilijeinCacak.cpp` | 1878C_VasilijeinCacak.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1883B_Chemistry.cpp` | 1883B_Chemistry.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1904A_Forked!.cpp` | 1904A_Forked!.cpp | cpp | 900 |
+| Codeforces | `codeforces/900/1941C_RudolfandtheUglyString.cpp` | 1941C_RudolfandtheUglyString.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1971C_ClockandStrings.cpp` | 1971C_ClockandStrings.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1985D_ManhattanCircle.cpp` | 1985D_ManhattanCircle.cpp | cpp | 900 |
 | Codeforces | `codeforces/900/1992C_GorillaAndPermutation.cpp` | 1992C_GorillaAndPermutation.cpp | cpp | 900 |
