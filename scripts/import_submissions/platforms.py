@@ -74,42 +74,42 @@ _PLATFORMS: Dict[str, PlatformCapability] = {
     ),
     "leetcode": PlatformCapability(
         platform="leetcode",
-        status=CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+        status=CapabilityStatus.MANUAL_EXPORT_REQUIRED,
         notes=(
-            "Profile statistics use a public GraphQL endpoint. Source export "
-            "must be verified against a permitted, documented mechanism first."
+            "Local import supported via scripts/import_leetcode.py "
+            "(--from-file browser JSON export or session cookies)."
         ),
     ),
     "codechef": PlatformCapability(
         platform="codechef",
-        status=CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+        status=CapabilityStatus.MANUAL_EXPORT_REQUIRED,
         notes=(
-            "Profile statistics use embedded page state. Source export must be "
-            "verified against a permitted, documented mechanism first."
+            "Local import supported via scripts/import_codechef.py "
+            "(--from-file browser JSON export)."
         ),
     ),
     "hackerrank": PlatformCapability(
         platform="hackerrank",
-        status=CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+        status=CapabilityStatus.MANUAL_EXPORT_REQUIRED,
         notes=(
-            "Profile statistics use public REST endpoints. Personal practice "
-            "source export must be verified before a connector is added."
+            "Local import supported via scripts/import_hackerrank.py "
+            "(--from-file official .json.gz account export or REST JSON)."
         ),
     ),
     "hackerearth": PlatformCapability(
         platform="hackerearth",
-        status=CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+        status=CapabilityStatus.MANUAL_EXPORT_REQUIRED,
         notes=(
-            "Profile statistics use a public API. Source export must be "
-            "verified against a permitted, documented mechanism first."
+            "Local import supported via scripts/import_hackerearth.py "
+            "(--from-file browser JSON export)."
         ),
     ),
     "geeksforgeeks": PlatformCapability(
         platform="geeksforgeeks",
-        status=CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+        status=CapabilityStatus.MANUAL_EXPORT_REQUIRED,
         notes=(
-            "Profile statistics use embedded state and a practice API. Source "
-            "export must be verified against a permitted mechanism first."
+            "Local import supported via scripts/import_geeksforgeeks.py "
+            "(--from-file browser JSON export)."
         ),
     ),
 }

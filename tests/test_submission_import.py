@@ -637,7 +637,7 @@ class TestCapabilities(unittest.TestCase):
         ):
             self.assertEqual(
                 get_capability(platform).status,
-                CapabilityStatus.BLOCKED_PENDING_VERIFICATION,
+                CapabilityStatus.MANUAL_EXPORT_REQUIRED,
             )
 
     def test_unknown_platform_reports_not_implemented(self):
@@ -647,13 +647,13 @@ class TestCapabilities(unittest.TestCase):
         self.assertTrue(require_source_import_supported("codeforces").implemented)
         with self.assertRaises(ValueError) as caught:
             require_source_import_supported("leetcode")
-        self.assertIn("blocked pending verification", str(caught.exception))
+        self.assertIn("manual export required", str(caught.exception))
 
     def test_capability_table_lists_all_platforms(self):
         table = "\n".join(render_capability_table())
         for platform in ("codeforces", "leetcode", "hackerrank", "geeksforgeeks"):
             self.assertIn(platform, table)
-        self.assertIn("blocked pending verification", table)
+        self.assertIn("manual export required", table)
 
 
 if __name__ == "__main__":

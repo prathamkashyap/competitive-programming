@@ -1,13 +1,14 @@
 # Codeforces Practice Profile
 
-This note is derived from the C++ solutions currently stored under
-`codeforces/`. The repository contains **322 files**; **315** filenames matched
-an official Codeforces problem entry and **7** files were left out of the tag
-summary because their filenames do not map cleanly to the public problemset
-metadata. Counts below are **tag occurrences**, not mutually exclusive problem
-counts: one problem may contribute to several categories.
+`codeforces/` currently holds **499** curated C++ solutions across ratings
+`800` through `2000` plus unrated problems.
 
-## Category Distribution
+## Category Distribution (322-File Tag Snapshot)
+
+The tag counts below come from an earlier **322-file** snapshot (`315` matched
+official Codeforces problemset entries; `7` unmapped). Counts are **tag
+occurrences**, not mutually exclusive problem counts: one problem may
+contribute to several categories.
 
 | Category | Tagged occurrences | What this practice is building |
 | :--- | ---: | :--- |
@@ -38,28 +39,29 @@ The distribution points to a strong foundation in implementation, math, greedy
 reasoning, and constructive problems. The natural next layer is to turn the
 existing frequency into deeper reusable techniques:
 
-1. **Greedy → proof**: write the invariant or exchange argument before coding.
-2. **Math → reusable tools**: keep GCD, sieve, modular power, and factorization
+1. **Greedy -> proof**: write the invariant or exchange argument before coding.
+2. **Math -> reusable tools**: keep GCD, sieve, modular power, and factorization
    close at hand.
-3. **Brute force → optimization**: identify the bottleneck, then upgrade with
+3. **Brute force -> optimization**: identify the bottleneck, then upgrade with
    sorting, prefix sums, two pointers, or binary search.
-4. **DP → state discipline**: name the state, transition, base case, and order
+4. **DP -> state discipline**: name the state, transition, base case, and order
    of evaluation explicitly.
-5. **Graphs → coverage**: expand from traversal into shortest paths, DSU, DAG
+5. **Graphs -> coverage**: expand from traversal into shortest paths, DSU, DAG
    DP, and tree lifting.
 
-## Rating-Band Signals
+## Current Rating-Band Distribution (499 Solutions)
 
 | Repository band | Solutions | Dominant themes |
 | :---: | ---: | :--- |
 | 800 | 83 | Implementation, math, strings, constructive basics |
-| 900 | 36 | Implementation, greedy, math, brute force |
-| 1000 | 44 | Math, implementation, greedy, strings, constructive algorithms |
+| 900 | 71 | Implementation, greedy, math, brute force |
+| 1000 | 47 | Math, implementation, greedy, strings, constructive algorithms |
 | 1100 | 39 | Implementation, greedy, sorting, DP, binary search |
-| 1200 | 41 | Implementation, greedy, sorting, two pointers, DP |
-| 1300 | 34 | Math, greedy, number theory, binary search, data structures |
-| 1400+ | 14 | Graphs, DFS, DP, trees, shortest paths, binary search |
-| Unrated | 30 | Greedy, math, DP, implementation, constructive problems |
+| 1200 | 66 | Implementation, greedy, sorting, two pointers, DP |
+| 1300 | 52 | Math, greedy, number theory, binary search, data structures |
+| 1400-1500 | 63 | Graphs, DFS, DP, trees, shortest paths, binary search |
+| 1600-2000 | 46 | Advanced DP, trees, number theory, segment trees, combinatorics |
+| Unrated / Root | 32 | Greedy, math, DP, implementation, constructive problems |
 
 The rating folders are a useful progression: consolidate the high-volume
 800-1300 patterns while deliberately using the 1400+ and unrated problems to
