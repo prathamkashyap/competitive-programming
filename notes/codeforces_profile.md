@@ -1,7 +1,7 @@
 # Codeforces Practice Profile
 
-`codeforces/` currently holds **499** curated C++ solutions across ratings
-`800` through `2000` plus unrated problems.
+`codeforces/` currently holds **499** curated solutions across ratings `800`
+through `2000`.
 
 ## Category Distribution (322-File Tag Snapshot)
 
@@ -53,19 +53,17 @@ existing frequency into deeper reusable techniques:
 
 | Repository band | Solutions | Dominant themes |
 | :---: | ---: | :--- |
-| 800 | 83 | Implementation, math, strings, constructive basics |
-| 900 | 71 | Implementation, greedy, math, brute force |
-| 1000 | 47 | Math, implementation, greedy, strings, constructive algorithms |
-| 1100 | 39 | Implementation, greedy, sorting, DP, binary search |
-| 1200 | 66 | Implementation, greedy, sorting, two pointers, DP |
-| 1300 | 52 | Math, greedy, number theory, binary search, data structures |
-| 1400-1500 | 63 | Graphs, DFS, DP, trees, shortest paths, binary search |
-| 1600-2000 | 46 | Advanced DP, trees, number theory, segment trees, combinatorics |
-| Unrated / Root | 32 | Greedy, math, DP, implementation, constructive problems |
+| 800-999 | 176 | Implementation, greedy, math, strings, brute force |
+| 1000-1199 | 91 | Math, implementation, greedy, sorting, binary search |
+| 1200-1399 | 120 | Math, greedy, number theory, two pointers, data structures |
+| 1400-1599 | 64 | Graphs, DFS, DP, trees, shortest paths, binary search |
+| 1600-1799 | 28 | Advanced DP, trees, number theory, segment trees, combinatorics |
+| 1800-1999 | 19 | Graph modeling, bitmasks, DP, constructive proofs |
+| 2000+ | 1 | Simulation, greedy, state optimization |
 
 The rating folders are a useful progression: consolidate the high-volume
-800-1300 patterns while deliberately using the 1400+ and unrated problems to
-practice graph modeling, proof quality, and multi-step state design.
+800-1300 patterns while deliberately using the 1400+ problems to practice
+graph modeling, proof quality, and multi-step state design.
 
 ## Suggested Revision Order
 

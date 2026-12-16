@@ -13,8 +13,7 @@ Solutions are organized by rating band:
 | `800/` | Fundamental problems |
 | `900/` | Easy problems |
 | `1000/` | Lower intermediate |
-| `1100/` through `1900/` | Intermediate to advanced |
-| `unrated_questions/` | Problems without official rating |
+| `1100/` through `2000/` | Intermediate to advanced |
 
 ---
 
