@@ -2,6 +2,9 @@
 
 My HackerRank problem solutions.
 
+> [!NOTE]
+> All **488** accepted HackerRank submissions (**483** unique problems) imported from your account export are archived under [`submissions/hackerrank/`](../submissions/hackerrank/) with metadata tracked in [`data/submissions/hackerrank.json`](../data/submissions/hackerrank.json). This directory is reserved for manually curated or annotated write-ups.
+
 ---
 
 ## Profile
