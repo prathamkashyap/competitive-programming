@@ -41273,6 +41273,27 @@
       "validation_profile": "fb1045096e7d7a1a554a8bf1d7a3ebac11894bb59785250f383926017a93decf",
       "validator_version": "2.1.0"
     },
+    "templates/cpp/bit_trie.cpp": {
+      "language": "cpp",
+      "path": "templates/cpp/bit_trie.cpp",
+      "platform": "unknown",
+      "result": "passed",
+      "sha256": "2c04c30eda98ebf6961e66d1822bc0fdafb6531b84d3cda54c41f813c1397571",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T06:08:07.810960+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "templates/cpp/dsu.cpp": {
       "language": "cpp",
       "path": "templates/cpp/dsu.cpp",
@@ -41396,6 +41417,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "templates/cpp/monotonic_stack_queue.cpp": {
+      "language": "cpp",
+      "path": "templates/cpp/monotonic_stack_queue.cpp",
+      "platform": "unknown",
+      "result": "passed",
+      "sha256": "64da9daaf3fdad04421abb5a0f05689d78374b792e603e6bfab0bf141ee2b1eb",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-16T06:08:07.810960+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
