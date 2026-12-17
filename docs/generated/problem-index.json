@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T00:26:27.972841+00:00",
-  "total_problems": 501,
+  "generated_at": "2026-12-17T22:22:27.564036+00:00",
+  "total_problems": 505,
   "problems": [
     {
       "platform": "codeforces",
@@ -90,6 +90,15 @@
       "language": "cpp",
       "rating": 1000,
       "code": "1476A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/1506C_Double-endedStrings.cpp",
+      "filename": "1506C_Double-endedStrings.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "1506C",
       "tags": []
     },
     {
@@ -450,6 +459,15 @@
       "language": "cpp",
       "rating": 1000,
       "code": "742A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1000/766B_MahmoudandaTriangle.cpp",
+      "filename": "766B_MahmoudandaTriangle.cpp",
+      "language": "cpp",
+      "rating": 1000,
+      "code": "766B",
       "tags": []
     },
     {
@@ -2124,6 +2142,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1400/2285C_MaxSubstitution.cpp",
+      "filename": "2285C_MaxSubstitution.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "2285C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1400/26B_RegularBracketSequence.cpp",
       "filename": "26B_RegularBracketSequence.cpp",
       "language": "cpp",
@@ -2781,6 +2808,15 @@
       "language": "cpp",
       "rating": 1800,
       "code": "2276E",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1800/2285D_ReversePartition.cpp",
+      "filename": "2285D_ReversePartition.cpp",
+      "language": "cpp",
+      "rating": 1800,
+      "code": "2285D",
       "tags": []
     },
     {

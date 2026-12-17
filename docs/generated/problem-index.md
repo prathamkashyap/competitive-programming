@@ -20,6 +20,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1000/1418A_BuyingTorches.cpp` | 1418A_BuyingTorches.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1474B_DifferentDivisors.cpp` | 1474B_DifferentDivisors.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1476A_K-divisibleSum.cpp` | 1476A_K-divisibleSum.cpp | cpp | 1000 |
+| Codeforces | `codeforces/1000/1506C_Double-endedStrings.cpp` | 1506C_Double-endedStrings.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1521A_NastiaandNearlyGoodNumbers.cpp` | 1521A_NastiaandNearlyGoodNumbers.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1690D_BlackandWhiteStripe.cpp` | 1690D_BlackandWhiteStripe.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/1691B_ShoeShuffling.cpp` | 1691B_ShoeShuffling.cpp | cpp | 1000 |
@@ -60,6 +61,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1000/58A_Chat_room.cpp` | 58A_Chat_room.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/69A_YoungPhysicist.cpp` | 69A_YoungPhysicist.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1000/742A_Arpa’shardexamandMehrdad’snaivecheat.cpp` | 742A_Arpa’shardexamandMehrdad’snaivecheat.cpp | cpp | 1000 |
+| Codeforces | `codeforces/1000/766B_MahmoudandaTriangle.cpp` | 766B_MahmoudandaTriangle.cpp | cpp | 1000 |
 | Codeforces | `codeforces/1100/1327A_SumofOddIntegers.cpp` | 1327A_SumofOddIntegers.cpp | cpp | 1100 |
 | Codeforces | `codeforces/1100/1335C_TwoTeamsComposing.cpp` | 1335C_TwoTeamsComposing.cpp | cpp | 1100 |
 | Codeforces | `codeforces/1100/1360C_SimilarPairs.cpp` | 1360C_SimilarPairs.cpp | cpp | 1100 |
@@ -246,6 +248,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1931E_AnnaandtheValentine'sDayGift.cpp` | 1931E_AnnaandtheValentine'sDayGift.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2238C_VillageGuilds.cpp` | 2238C_VillageGuilds.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2244E_MashaandtheGarland.cpp` | 2244E_MashaandtheGarland.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/2285C_MaxSubstitution.cpp` | 2285C_MaxSubstitution.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/26B_RegularBracketSequence.cpp` | 26B_RegularBracketSequence.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/279B_Books.cpp` | 279B_Books.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/295A_GregandArray.cpp` | 295A_GregandArray.cpp | cpp | 1400 |
@@ -320,6 +323,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1800/2262A2_FloorofMEX(HardVersion).cpp` | 2262A2_FloorofMEX(HardVersion).cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2275F_TeaBlend.cpp` | 2275F_TeaBlend.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2276E_GoodSubstrings.cpp` | 2276E_GoodSubstrings.cpp | cpp | 1800 |
+| Codeforces | `codeforces/1800/2285D_ReversePartition.cpp` | 2285D_ReversePartition.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/434A_Ryouko'sMemoryNote.cpp` | 434A_Ryouko'sMemoryNote.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1900/2226D_ReservedReversals.cpp` | 2226D_ReservedReversals.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2228D_Sanae,CrossandColor.cpp` | 2228D_Sanae,CrossandColor.cpp | cpp | 1900 |
