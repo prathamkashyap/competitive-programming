@@ -210,6 +210,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1000/1506C_Double-endedStrings.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/1506C_Double-endedStrings.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "92de43825f2674d8c1cf476073a7dad646b9f5d9de71be9dec48180d346a9610",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-17T06:42:24.053935+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1000/1521A_NastiaandNearlyGoodNumbers.cpp": {
       "language": "cpp",
       "path": "codeforces/1000/1521A_NastiaandNearlyGoodNumbers.cpp",
@@ -1047,6 +1068,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1000/766B_MahmoudandaTriangle.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1000/766B_MahmoudandaTriangle.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "b39c26bf495bded64806d16653d3c21b8aebd9b3f429cfce62ad0946125442a5",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-17T06:42:24.053935+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
@@ -4952,6 +4994,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1400/2285C_MaxSubstitution.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1400/2285C_MaxSubstitution.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "ae5e7c026c4993fb5feaffffd734c0278987d83ca59da0041509efbd5a665280",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-17T06:42:24.053935+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1400/26B_RegularBracketSequence.cpp": {
       "language": "cpp",
       "path": "codeforces/1400/26B_RegularBracketSequence.cpp",
@@ -6503,6 +6566,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1800/2285D_ReversePartition.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1800/2285D_ReversePartition.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "d02eaccb73aeb5d88d0c094ef2a34dbebfbebebae731ad5ea0182bb40cd3dda3",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-17T06:42:24.053935+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
