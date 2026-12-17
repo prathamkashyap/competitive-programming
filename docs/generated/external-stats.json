@@ -4,7 +4,7 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 149975,
+      "global_rank": 149433,
       "reputation": 0,
       "solution_count": 0,
       "solved": 601,
@@ -283,7 +283,7 @@
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-16T08:45:08.651475+00:00",
+    "retrieved_at": "2026-12-17T00:26:28.942727+00:00",
     "status": "success",
     "error": null
   },
@@ -302,7 +302,7 @@
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-16T08:45:11.353986+00:00",
+    "retrieved_at": "2026-12-17T00:26:31.456805+00:00",
     "status": "success",
     "error": null
   },
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-16T08:45:11.891047+00:00",
+    "retrieved_at": "2026-12-17T00:26:31.855140+00:00",
     "status": "success",
     "error": null
   },
@@ -353,19 +353,19 @@
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66323
+          "rank": 66327
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234634
+          "rank": 234654
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357239
+          "rank": 357298
         },
         "Sql": {
           "stars": 5,
@@ -403,15 +403,15 @@
           "score": 15084.000000000002
         },
         "Python": {
-          "rank": 357239,
+          "rank": 357298,
           "score": 405.0
         },
         "C++": {
-          "rank": 66323,
+          "rank": 66327,
           "score": 425.0
         },
         "Java": {
-          "rank": 234634,
+          "rank": 234654,
           "score": 258.0
         },
         "Data Structures": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211248,
+          "rank": 1211265,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-16T08:45:12.581057+00:00",
+    "retrieved_at": "2026-12-17T00:26:32.502684+00:00",
     "status": "success",
     "error": null
   },
@@ -448,15 +448,15 @@
       "submissions": 396,
       "contest_rating": 0,
       "badges": [
-        "Math - 1 Star",
-        "Math - 2 Stars",
-        "C++ language",
         "Basic Programming - 1 Star",
         "Basic Programming - 2 Stars",
         "Basic Programming - 3 Stars",
         "Basic Programming - 4 Stars",
         "Basic Programming - 5 Stars",
         "Basic Programming - 6 Stars",
+        "Math - 1 Star",
+        "Math - 2 Stars",
+        "C++ language",
         "Novice",
         "Amateur",
         "Explorer",
@@ -475,7 +475,7 @@
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-16T08:45:14.511812+00:00",
+    "retrieved_at": "2026-12-17T00:26:34.346569+00:00",
     "status": "success",
     "error": null
   },
@@ -500,7 +500,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-16T08:45:15.870171+00:00",
+    "retrieved_at": "2026-12-17T00:26:35.716996+00:00",
     "status": "success",
     "error": null
   }
