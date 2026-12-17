@@ -428,8 +428,7 @@ class TestStaticWorkflowAndDashboardChecks(unittest.TestCase):
         text = (
             REPO_ROOT / ".github/workflows/update-external-stats.yml"
         ).read_text(encoding="utf-8")
-        self.assertIn("cron: '0 0 * * *'", text)
-        self.assertIn("timezone: 'Asia/Kolkata'", text)
+        self.assertIn("cron: '30 18 * * *'", text)
         self.assertIn("workflow_dispatch:", text)
 
     def test_readme_references_seven_individual_figures(self):
