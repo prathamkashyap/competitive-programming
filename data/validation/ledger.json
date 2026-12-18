@@ -6317,6 +6317,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1700/2284C2_Disgusting+GCD(CheckerVersion).cpp": {
+      "language": "cpp",
+      "path": "codeforces/1700/2284C2_Disgusting+GCD(CheckerVersion).cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "40f3440e198f305f5297beef809320249a3ce4ad38c68c7d53c9d87bda451f1b",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-18T05:31:25.316801+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1700/339D_XeniaandBitOperations.cpp": {
       "language": "cpp",
       "path": "codeforces/1700/339D_XeniaandBitOperations.cpp",
@@ -6839,6 +6860,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/2000/2284D_TheTheoremofTwoCans.cpp": {
+      "language": "cpp",
+      "path": "codeforces/2000/2284D_TheTheoremofTwoCans.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "f6cea4095dc62c5cccf91547234532bb0d3e3080524ab32453a8098558caf8ee",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-18T05:31:25.316801+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
