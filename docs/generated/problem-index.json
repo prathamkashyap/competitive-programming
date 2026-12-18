@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T22:22:27.564036+00:00",
-  "total_problems": 505,
+  "generated_at": "2026-12-18T22:16:49.353065+00:00",
+  "total_problems": 507,
   "problems": [
     {
       "platform": "codeforces",
@@ -2705,6 +2705,14 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1700/2284C2_Disgusting+GCD(CheckerVersion).cpp",
+      "filename": "2284C2_Disgusting+GCD(CheckerVersion).cpp",
+      "language": "cpp",
+      "rating": 1700,
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1700/339D_XeniaandBitOperations.cpp",
       "filename": "339D_XeniaandBitOperations.cpp",
       "language": "cpp",
@@ -2925,6 +2933,15 @@
       "language": "cpp",
       "rating": 1900,
       "code": "2275G",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/2000/2284D_TheTheoremofTwoCans.cpp",
+      "filename": "2284D_TheTheoremofTwoCans.cpp",
+      "language": "cpp",
+      "rating": 2000,
+      "code": "2284D",
       "tags": []
     },
     {

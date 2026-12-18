@@ -4,16 +4,16 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 148932,
+      "global_rank": 148446,
       "reputation": 0,
       "solution_count": 0,
-      "solved": 602,
-      "ac_submissions": 1080,
+      "solved": 603,
+      "ac_submissions": 1083,
       "easy": 187,
       "medium": 325,
-      "hard": 90,
-      "submissions": 1189,
-      "acceptance_rate": 90.8,
+      "hard": 91,
+      "submissions": 1192,
+      "acceptance_rate": 90.9,
       "badges_count": 13,
       "badges": [
         "100 Days Badge 2026",
@@ -31,17 +31,17 @@
         "Top Interview 150"
       ],
       "active_badge": "100 Days Badge 2026",
-      "streak_days": 172,
-      "total_active_days": 176,
+      "streak_days": 173,
+      "total_active_days": 177,
       "active_years": [
         2024,
         2025,
         2026
       ],
       "languages": {
-        "C++": 581,
-        "Java": 127,
-        "Python3": 127,
+        "C++": 582,
+        "Java": 128,
+        "Python3": 128,
         "Pandas": 15
       },
       "topic_problem_counts": {
@@ -49,7 +49,7 @@
           {
             "tagName": "Dynamic Programming",
             "tagSlug": "dynamic-programming",
-            "problemsSolved": 101
+            "problemsSolved": 102
           },
           {
             "tagName": "Backtracking",
@@ -223,7 +223,7 @@
           {
             "tagName": "Array",
             "tagSlug": "array",
-            "problemsSolved": 330
+            "problemsSolved": 331
           },
           {
             "tagName": "String",
@@ -273,17 +273,17 @@
         ]
       },
       "recent_ac": [
+        "Minimum Cost to Divide Array Into Subarrays",
         "Longest Arithmetic Sequence After Changing At Most One Element",
         "Longest Non-Decreasing Subarray After Replacing at Most One Element",
         "Find All Groups of Farmland",
-        "Count Fertile Pyramids in a Land",
-        "Replace All Digits with Characters"
+        "Count Fertile Pyramids in a Land"
       ]
     },
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-17T22:22:28.645439+00:00",
+    "retrieved_at": "2026-12-18T22:16:50.010746+00:00",
     "status": "success",
     "error": null
   },
@@ -297,12 +297,12 @@
       "rank": "newbie",
       "max_rank": "newbie",
       "title_photo": "https://userpic.codeforces.org/no-title.jpg",
-      "solved": 486
+      "solved": 488
     },
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-17T22:22:31.504665+00:00",
+    "retrieved_at": "2026-12-18T22:16:52.714558+00:00",
     "status": "success",
     "error": null
   },
@@ -316,7 +316,7 @@
       "max_rating": 922,
       "dsa_rating": 1067,
       "dsa_global_rank": 2341,
-      "solved": 728,
+      "solved": 729,
       "stars": 1,
       "league": "Rookie League",
       "badges": [
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-17T22:22:32.213365+00:00",
+    "retrieved_at": "2026-12-18T22:16:53.155544+00:00",
     "status": "success",
     "error": null
   },
@@ -345,27 +345,27 @@
       "skill_badges": {
         "Problem Solving": {
           "stars": 6,
-          "solved": 355,
-          "points": 19874.0,
-          "rank": 795
+          "solved": 357,
+          "points": 19964.0,
+          "rank": 792
         },
         "C++": {
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66334
+          "rank": 66340
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234687
+          "rank": 234733
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357357
+          "rank": 357398
         },
         "Sql": {
           "stars": 5,
@@ -383,9 +383,9 @@
           "points": 1.0
         }
       },
-      "total_challenges_solved": 480,
+      "total_challenges_solved": 482,
       "sql_rank": 1,
-      "problem_solving_rank": 795,
+      "problem_solving_rank": 792,
       "verified_skills": [
         "Algorithm",
         "Javascript(Intermediate)",
@@ -399,23 +399,23 @@
       "verified_skills_count": 8,
       "track_ranks": {
         "Algorithms": {
-          "rank": 1149,
-          "score": 15189.000000000002
+          "rank": 1144,
+          "score": 15279.000000000002
         },
         "Python": {
-          "rank": 357357,
+          "rank": 357398,
           "score": 405.0
         },
         "C++": {
-          "rank": 66334,
+          "rank": 66340,
           "score": 425.0
         },
         "Java": {
-          "rank": 234687,
+          "rank": 234733,
           "score": 258.0
         },
         "Data Structures": {
-          "rank": 1149,
+          "rank": 1150,
           "score": 4685.0
         },
         "SQL": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211288,
+          "rank": 1211305,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-17T22:22:32.809105+00:00",
+    "retrieved_at": "2026-12-18T22:16:54.187409+00:00",
     "status": "success",
     "error": null
   },
@@ -443,13 +443,17 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.hackerearth.com/@prathamkashyap/",
     "metrics": {
-      "points": 8060,
-      "solved": 327,
-      "submissions": 398,
+      "points": 8130,
+      "solved": 329,
+      "submissions": 400,
       "contest_rating": 0,
       "badges": [
-        "Math - 1 Star",
-        "Math - 2 Stars",
+        "Basic Programming - 1 Star",
+        "Basic Programming - 2 Stars",
+        "Basic Programming - 3 Stars",
+        "Basic Programming - 4 Stars",
+        "Basic Programming - 5 Stars",
+        "Basic Programming - 6 Stars",
         "Novice",
         "Amateur",
         "Explorer",
@@ -458,24 +462,20 @@
         "Data Structures - 1 Star",
         "Data Structures - 2 Stars",
         "Data Structures - 3 Stars",
-        "C++ language",
-        "Basic Programming - 1 Star",
-        "Basic Programming - 2 Stars",
-        "Basic Programming - 3 Stars",
-        "Basic Programming - 4 Stars",
-        "Basic Programming - 5 Stars",
-        "Basic Programming - 6 Stars",
+        "Math - 1 Star",
+        "Math - 2 Stars",
         "Algorithms - 1 Star",
         "Algorithms - 2 Stars",
         "Algorithms - 3 Stars",
-        "Algorithms - 4 Stars"
+        "Algorithms - 4 Stars",
+        "C++ language"
       ],
       "badges_count": 21
     },
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-17T22:22:34.620915+00:00",
+    "retrieved_at": "2026-12-18T22:16:55.967029+00:00",
     "status": "success",
     "error": null
   },
@@ -485,22 +485,22 @@
     "profile_url": "https://www.geeksforgeeks.org/profile/prathamkashyap",
     "metrics": {
       "easy_solved": 59,
-      "basic_solved": 13,
-      "medium_solved": 149,
+      "basic_solved": 14,
+      "medium_solved": 151,
       "hard_solved": 34,
-      "solved": 255,
-      "submissions_2026": 252,
-      "active_days_2026": 99,
-      "coding_score": 1003,
-      "longest_streak_days": 99,
-      "current_streak_days": 99,
-      "potd_solved": 99,
-      "monthly_score": 123
+      "solved": 258,
+      "submissions_2026": 255,
+      "active_days_2026": 100,
+      "coding_score": 1012,
+      "longest_streak_days": 100,
+      "current_streak_days": 100,
+      "potd_solved": 100,
+      "monthly_score": 132
     },
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-17T22:22:36.202145+00:00",
+    "retrieved_at": "2026-12-18T22:16:56.535966+00:00",
     "status": "success",
     "error": null
   }

@@ -311,6 +311,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1700/126B_Password.cpp` | 126B_Password.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/1365D_SolveTheMaze.cpp` | 1365D_SolveTheMaze.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2244F_AnyaLovesTrees!.cpp` | 2244F_AnyaLovesTrees!.cpp | cpp | 1700 |
+| Codeforces | `codeforces/1700/2284C2_Disgusting+GCD(CheckerVersion).cpp` | 2284C2_Disgusting+GCD(CheckerVersion).cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/339D_XeniaandBitOperations.cpp` | 339D_XeniaandBitOperations.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/466C_NumberofWays.cpp` | 466C_NumberofWays.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/474D_Flowers.cpp` | 474D_Flowers.cpp | cpp | 1700 |
@@ -336,6 +337,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1900/2264D_Dr.Agos'sDarkMode.cpp` | 2264D_Dr.Agos'sDarkMode.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2273B_RobotChampionship.cpp` | 2273B_RobotChampionship.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2275G_CopperSquander.cpp` | 2275G_CopperSquander.cpp | cpp | 1900 |
+| Codeforces | `codeforces/2000/2284D_TheTheoremofTwoCans.cpp` | 2284D_TheTheoremofTwoCans.cpp | cpp | 2000 |
 | Codeforces | `codeforces/2000/382B_NumberBusters.cpp` | 382B_NumberBusters.cpp | cpp | 2000 |
 | Codeforces | `codeforces/800/1030A_InSearchofanEasyProblem.cpp` | 1030A_InSearchofanEasyProblem.cpp | cpp | 800 |
 | Codeforces | `codeforces/800/110A_NearlyLuckyNumber.cpp` | 110A_NearlyLuckyNumber.cpp | cpp | 800 |
