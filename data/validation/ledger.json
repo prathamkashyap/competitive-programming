@@ -5561,6 +5561,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1500/2283D_Black,GrayandWhite.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1500/2283D_Black,GrayandWhite.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "3600c5413b5ae0db74e8c535e98a782fe239c904573a54c4cb5bf53ef3e6fd39",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-19T06:06:03.371603+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1500/230C_Shifts.cpp": {
       "language": "cpp",
       "path": "codeforces/1500/230C_Shifts.cpp",
@@ -6860,6 +6881,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1900/2283E_PartitionofaBinaryString.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1900/2283E_PartitionofaBinaryString.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "ffb6d22f85467ee98b788548b8a070d29b101c768b85d32a025f22ffb1602131",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-19T06:06:03.371603+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
