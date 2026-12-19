@@ -1,31 +1,31 @@
 {
-  "total_files": 526,
+  "total_files": 528,
   "by_language": {
-    "C++": 522,
+    "C++": 524,
     "Python": 2,
     "Java": 2
   },
   "by_platform": {
-    "codeforces": 505,
-    "hackerrank": 2
+    "hackerrank": 2,
+    "codeforces": 507
   },
   "by_category": {
-    "solution": 507,
+    "solution": 509,
     "template": 19
   },
   "by_extension": {
-    ".cpp": 522,
+    ".cpp": 524,
     ".py": 2,
     ".java": 2
   },
   "codeforces_by_rating": {
-    "2000+": 2,
-    "1800-1999": 20,
-    "1400-1599": 65,
-    "1200-1399": 120,
-    "1000-1199": 93,
     "1600-1799": 29,
-    "800-999": 176
+    "1000-1199": 93,
+    "1400-1599": 66,
+    "1200-1399": 120,
+    "2000+": 2,
+    "800-999": 176,
+    "1800-1999": 21
   },
   "solutions": [
     {
@@ -1354,6 +1354,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1500/2283D_Black,GrayandWhite.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1500/230C_Shifts.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1660,6 +1665,11 @@
     },
     {
       "path": "codeforces/1900/2275G_CopperSquander.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1900/2283E_PartitionofaBinaryString.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2662,7 +2672,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-18T22:16:49.336691+00:00",
+  "generated_at": "2026-12-19T21:34:23.545359+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

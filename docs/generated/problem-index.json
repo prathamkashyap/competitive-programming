@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T22:16:49.353065+00:00",
-  "total_problems": 507,
+  "generated_at": "2026-12-19T21:34:23.568675+00:00",
+  "total_problems": 509,
   "problems": [
     {
       "platform": "codeforces",
@@ -2383,6 +2383,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1500/2283D_Black,GrayandWhite.cpp",
+      "filename": "2283D_Black,GrayandWhite.cpp",
+      "language": "cpp",
+      "rating": 1500,
+      "code": "2283D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1500/230C_Shifts.cpp",
       "filename": "230C_Shifts.cpp",
       "language": "cpp",
@@ -2933,6 +2942,15 @@
       "language": "cpp",
       "rating": 1900,
       "code": "2275G",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1900/2283E_PartitionofaBinaryString.cpp",
+      "filename": "2283E_PartitionofaBinaryString.cpp",
+      "language": "cpp",
+      "rating": 1900,
+      "code": "2283E",
       "tags": []
     },
     {

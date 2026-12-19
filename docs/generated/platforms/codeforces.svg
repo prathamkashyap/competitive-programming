@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d" font-family="Verdana,'DejaVu Sans','Segoe UI',Tahoma,sans-serif">
 <title id="t">Codeforces profile figure</title>
-<desc id="d">Codeforces: rating 815 (max 815), rank Newbie, 488 problems solved.</desc>
+<desc id="d">Codeforces: rating 815 (max 815), rank Newbie, 490 problems solved.</desc>
 <defs>
 <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F4F7"/><stop offset=".45" stop-color="#B9BEC5"/><stop offset=".55" stop-color="#9CA2AA"/><stop offset="1" stop-color="#D7DBE0"/></linearGradient>
 <linearGradient id="metalD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6E747C"/><stop offset="1" stop-color="#3E434A"/></linearGradient>
@@ -26,7 +26,7 @@
 <text x="54" y="198" font-size="9.5" fill="#8FA1B3">Contest rating</text>
 <text x="54" y="216" font-size="9.5" fill="#8FA1B3">max. <tspan fill="#A0A0A0" font-weight="700">newbie, 815</tspan></text>
 <line x1="52" y1="234" x2="220" y2="234" stroke="#26374A"/>
-<text x="52" y="276" font-size="34" font-weight="700" fill="#ECEFF3" letter-spacing="-1">488</text>
+<text x="52" y="276" font-size="34" font-weight="700" fill="#ECEFF3" letter-spacing="-1">490</text>
 <text x="54" y="294" font-size="9.5" fill="#8FA1B3">Problems solved</text>
 <rect x="52" y="310" width="168" height="20" rx="4" fill="#1A2B3B"/>
 <text x="136" y="323.5" font-size="8.5" fill="#8FA1B3" text-anchor="middle">current = max rating</text>

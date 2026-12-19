@@ -275,6 +275,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1500/1881E_BlockSequence.cpp` | 1881E_BlockSequence.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1915F_Greetings.cpp` | 1915F_Greetings.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2027C_Add Zeros.cpp` | 2027C_Add Zeros.cpp | cpp | 1500 |
+| Codeforces | `codeforces/1500/2283D_Black,GrayandWhite.cpp` | 2283D_Black,GrayandWhite.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/230C_Shifts.cpp` | 230C_Shifts.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/276C_LittleGirlandMaximumSum.cpp` | 276C_LittleGirlandMaximumSum.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2A_Winner.cpp` | 2A_Winner.cpp | cpp | 1500 |
@@ -337,6 +338,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1900/2264D_Dr.Agos'sDarkMode.cpp` | 2264D_Dr.Agos'sDarkMode.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2273B_RobotChampionship.cpp` | 2273B_RobotChampionship.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2275G_CopperSquander.cpp` | 2275G_CopperSquander.cpp | cpp | 1900 |
+| Codeforces | `codeforces/1900/2283E_PartitionofaBinaryString.cpp` | 2283E_PartitionofaBinaryString.cpp | cpp | 1900 |
 | Codeforces | `codeforces/2000/2284D_TheTheoremofTwoCans.cpp` | 2284D_TheTheoremofTwoCans.cpp | cpp | 2000 |
 | Codeforces | `codeforces/2000/382B_NumberBusters.cpp` | 382B_NumberBusters.cpp | cpp | 2000 |
 | Codeforces | `codeforces/800/1030A_InSearchofanEasyProblem.cpp` | 1030A_InSearchofanEasyProblem.cpp | cpp | 800 |
