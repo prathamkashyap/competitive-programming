@@ -325,6 +325,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1800/2262A2_FloorofMEX(HardVersion).cpp` | 2262A2_FloorofMEX(HardVersion).cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2275F_TeaBlend.cpp` | 2275F_TeaBlend.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2276E_GoodSubstrings.cpp` | 2276E_GoodSubstrings.cpp | cpp | 1800 |
+| Codeforces | `codeforces/1800/2279C_Anti-Productive.cpp` | 2279C_Anti-Productive.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2285D_ReversePartition.cpp` | 2285D_ReversePartition.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/434A_Ryouko'sMemoryNote.cpp` | 434A_Ryouko'sMemoryNote.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1900/2226D_ReservedReversals.cpp` | 2226D_ReservedReversals.cpp | cpp | 1900 |

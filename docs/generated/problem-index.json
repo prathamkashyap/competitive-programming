@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T21:34:23.568675+00:00",
-  "total_problems": 509,
+  "generated_at": "2026-12-20T21:50:41.518548+00:00",
+  "total_problems": 510,
   "problems": [
     {
       "platform": "codeforces",
@@ -2825,6 +2825,15 @@
       "language": "cpp",
       "rating": 1800,
       "code": "2276E",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1800/2279C_Anti-Productive.cpp",
+      "filename": "2279C_Anti-Productive.cpp",
+      "language": "cpp",
+      "rating": 1800,
+      "code": "2279C",
       "tags": []
     },
     {
