@@ -6611,6 +6611,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1800/2279C_Anti-Productive.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1800/2279C_Anti-Productive.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "0b37285a118313488730c7fc6498281bf1e55fbd1c9cdb403230c3f3f7a5fae2",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-20T15:34:00.114598+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1800/2285D_ReversePartition.cpp": {
       "language": "cpp",
       "path": "codeforces/1800/2285D_ReversePartition.cpp",
