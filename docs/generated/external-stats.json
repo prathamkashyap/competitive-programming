@@ -4,15 +4,15 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 148041,
+      "global_rank": 147532,
       "reputation": 0,
       "solution_count": 0,
-      "solved": 605,
-      "ac_submissions": 1089,
+      "solved": 606,
+      "ac_submissions": 1092,
       "easy": 188,
       "medium": 326,
-      "hard": 91,
-      "submissions": 1198,
+      "hard": 92,
+      "submissions": 1201,
       "acceptance_rate": 90.9,
       "badges_count": 13,
       "badges": [
@@ -31,17 +31,17 @@
         "Top Interview 150"
       ],
       "active_badge": "100 Days Badge 2026",
-      "streak_days": 175,
-      "total_active_days": 179,
+      "streak_days": 176,
+      "total_active_days": 180,
       "active_years": [
         2024,
         2025,
         2026
       ],
       "languages": {
-        "C++": 584,
-        "Java": 130,
-        "Python3": 130,
+        "C++": 585,
+        "Java": 131,
+        "Python3": 131,
         "Pandas": 15
       },
       "topic_problem_counts": {
@@ -49,7 +49,7 @@
           {
             "tagName": "Dynamic Programming",
             "tagSlug": "dynamic-programming",
-            "problemsSolved": 102
+            "problemsSolved": 103
           },
           {
             "tagName": "Backtracking",
@@ -228,7 +228,7 @@
           {
             "tagName": "String",
             "tagSlug": "string",
-            "problemsSolved": 146
+            "problemsSolved": 147
           },
           {
             "tagName": "Sorting",
@@ -273,17 +273,17 @@
         ]
       },
       "recent_ac": [
+        "Check if an Original String Exists Given Two Encoded Strings",
         "Sum of Subarray Ranges",
         "Check If String Is a Prefix of Array",
         "Minimum Cost to Divide Array Into Subarrays",
-        "Longest Arithmetic Sequence After Changing At Most One Element",
-        "Longest Non-Decreasing Subarray After Replacing at Most One Element"
+        "Longest Arithmetic Sequence After Changing At Most One Element"
       ]
     },
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-20T21:50:42.569340+00:00",
+    "retrieved_at": "2026-12-22T00:56:02.042203+00:00",
     "status": "success",
     "error": null
   },
@@ -297,12 +297,12 @@
       "rank": "newbie",
       "max_rank": "newbie",
       "title_photo": "https://userpic.codeforces.org/no-title.jpg",
-      "solved": 491
+      "solved": 493
     },
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-20T21:50:45.317191+00:00",
+    "retrieved_at": "2026-12-22T00:56:04.652651+00:00",
     "status": "success",
     "error": null
   },
@@ -316,7 +316,7 @@
       "max_rating": 922,
       "dsa_rating": 1067,
       "dsa_global_rank": 2341,
-      "solved": 731,
+      "solved": 732,
       "stars": 1,
       "league": "Bronze League",
       "badges": [
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-20T21:50:46.237015+00:00",
+    "retrieved_at": "2026-12-22T00:56:05.111756+00:00",
     "status": "success",
     "error": null
   },
@@ -345,27 +345,27 @@
       "skill_badges": {
         "Problem Solving": {
           "stars": 6,
-          "solved": 361,
-          "points": 20179.0,
-          "rank": 784
+          "solved": 364,
+          "points": 20299.0,
+          "rank": 777
         },
         "C++": {
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66346
+          "rank": 66356
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 234810
+          "rank": 234838
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357451
+          "rank": 357537
         },
         "Sql": {
           "stars": 5,
@@ -383,9 +383,9 @@
           "points": 1.0
         }
       },
-      "total_challenges_solved": 486,
+      "total_challenges_solved": 489,
       "sql_rank": 1,
-      "problem_solving_rank": 784,
+      "problem_solving_rank": 777,
       "verified_skills": [
         "Algorithm",
         "Javascript(Intermediate)",
@@ -399,19 +399,19 @@
       "verified_skills_count": 8,
       "track_ranks": {
         "Algorithms": {
-          "rank": 1129,
-          "score": 15494.000000000002
+          "rank": 1123,
+          "score": 15614.000000000002
         },
         "Python": {
-          "rank": 357451,
+          "rank": 357537,
           "score": 405.0
         },
         "C++": {
-          "rank": 66346,
+          "rank": 66356,
           "score": 425.0
         },
         "Java": {
-          "rank": 234810,
+          "rank": 234838,
           "score": 258.0
         },
         "Data Structures": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211328,
+          "rank": 1211338,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-20T21:50:46.874299+00:00",
+    "retrieved_at": "2026-12-22T00:56:05.724211+00:00",
     "status": "success",
     "error": null
   },
@@ -443,29 +443,29 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.hackerearth.com/@prathamkashyap/",
     "metrics": {
-      "points": 8170,
-      "solved": 331,
-      "submissions": 402,
+      "points": 8190,
+      "solved": 332,
+      "submissions": 406,
       "contest_rating": 0,
       "badges": [
-        "C++ language",
-        "Algorithms - 1 Star",
-        "Algorithms - 2 Stars",
-        "Algorithms - 3 Stars",
-        "Algorithms - 4 Stars",
         "Novice",
         "Amateur",
         "Explorer",
         "Elite",
         "Master",
+        "Math - 1 Star",
+        "Math - 2 Stars",
         "Basic Programming - 1 Star",
         "Basic Programming - 2 Stars",
         "Basic Programming - 3 Stars",
         "Basic Programming - 4 Stars",
         "Basic Programming - 5 Stars",
         "Basic Programming - 6 Stars",
-        "Math - 1 Star",
-        "Math - 2 Stars",
+        "Algorithms - 1 Star",
+        "Algorithms - 2 Stars",
+        "Algorithms - 3 Stars",
+        "Algorithms - 4 Stars",
+        "C++ language",
         "Data Structures - 1 Star",
         "Data Structures - 2 Stars",
         "Data Structures - 3 Stars"
@@ -475,7 +475,7 @@
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-20T21:50:48.783445+00:00",
+    "retrieved_at": "2026-12-22T00:56:07.552935+00:00",
     "status": "success",
     "error": null
   },
@@ -484,23 +484,23 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.geeksforgeeks.org/profile/prathamkashyap",
     "metrics": {
-      "easy_solved": 59,
+      "easy_solved": 62,
       "basic_solved": 15,
-      "medium_solved": 153,
+      "medium_solved": 154,
       "hard_solved": 35,
-      "solved": 262,
-      "submissions_2026": 260,
-      "active_days_2026": 102,
-      "coding_score": 1029,
-      "longest_streak_days": 102,
-      "current_streak_days": 102,
-      "potd_solved": 102,
-      "monthly_score": 149
+      "solved": 266,
+      "submissions_2026": 263,
+      "active_days_2026": 103,
+      "coding_score": 1039,
+      "longest_streak_days": 103,
+      "current_streak_days": 103,
+      "potd_solved": 103,
+      "monthly_score": 159
     },
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-20T21:50:50.263530+00:00",
+    "retrieved_at": "2026-12-22T00:56:09.032486+00:00",
     "status": "success",
     "error": null
   }

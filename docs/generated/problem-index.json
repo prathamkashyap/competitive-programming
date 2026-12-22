@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T21:50:41.518548+00:00",
-  "total_problems": 510,
+  "generated_at": "2026-12-22T00:56:00.864504+00:00",
+  "total_problems": 512,
   "problems": [
     {
       "platform": "codeforces",
@@ -2142,6 +2142,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1400/2279A_ReverseandDouble.cpp",
+      "filename": "2279A_ReverseandDouble.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "2279A",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1400/2285C_MaxSubstitution.cpp",
       "filename": "2285C_MaxSubstitution.cpp",
       "language": "cpp",
@@ -2710,6 +2719,15 @@
       "language": "cpp",
       "rating": 1700,
       "code": "2244F",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1700/2279B_BalancedSubsets.cpp",
+      "filename": "2279B_BalancedSubsets.cpp",
+      "language": "cpp",
+      "rating": 1700,
+      "code": "2279B",
       "tags": []
     },
     {
