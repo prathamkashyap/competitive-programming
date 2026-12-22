@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:56:00.864504+00:00",
-  "total_problems": 512,
+  "generated_at": "2026-12-22T23:26:23.942074+00:00",
+  "total_problems": 514,
   "problems": [
     {
       "platform": "codeforces",
@@ -2874,6 +2874,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1900/20C_Dijkstra?.cpp",
+      "filename": "20C_Dijkstra?.cpp",
+      "language": "cpp",
+      "rating": 1900,
+      "code": "20C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1900/2226D_ReservedReversals.cpp",
       "filename": "2226D_ReservedReversals.cpp",
       "language": "cpp",
@@ -2969,6 +2978,15 @@
       "language": "cpp",
       "rating": 1900,
       "code": "2275G",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1900/2278F_ModuloandCounting.cpp",
+      "filename": "2278F_ModuloandCounting.cpp",
+      "language": "cpp",
+      "rating": 1900,
+      "code": "2278F",
       "tags": []
     },
     {

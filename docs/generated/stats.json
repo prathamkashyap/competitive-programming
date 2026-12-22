@@ -1,20 +1,20 @@
 {
-  "total_files": 531,
+  "total_files": 533,
   "by_language": {
-    "C++": 527,
+    "C++": 529,
     "Python": 2,
     "Java": 2
   },
   "by_platform": {
     "hackerrank": 2,
-    "codeforces": 510
+    "codeforces": 512
   },
   "by_category": {
-    "solution": 512,
+    "solution": 514,
     "template": 19
   },
   "by_extension": {
-    ".cpp": 527,
+    ".cpp": 529,
     ".py": 2,
     ".java": 2
   },
@@ -25,7 +25,7 @@
     "1200-1399": 120,
     "2000+": 2,
     "800-999": 176,
-    "1800-1999": 22
+    "1800-1999": 24
   },
   "solutions": [
     {
@@ -1629,6 +1629,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1900/20C_Dijkstra?.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1900/2226D_ReservedReversals.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -1680,6 +1685,11 @@
     },
     {
       "path": "codeforces/1900/2275G_CopperSquander.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1900/2278F_ModuloandCounting.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2687,7 +2697,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-22T00:56:00.848273+00:00",
+  "generated_at": "2026-12-22T23:26:23.868700+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

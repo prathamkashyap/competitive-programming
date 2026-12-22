@@ -330,6 +330,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1800/2279C_Anti-Productive.cpp` | 2279C_Anti-Productive.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/2285D_ReversePartition.cpp` | 2285D_ReversePartition.cpp | cpp | 1800 |
 | Codeforces | `codeforces/1800/434A_Ryouko'sMemoryNote.cpp` | 434A_Ryouko'sMemoryNote.cpp | cpp | 1800 |
+| Codeforces | `codeforces/1900/20C_Dijkstra?.cpp` | 20C_Dijkstra?.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2226D_ReservedReversals.cpp` | 2226D_ReservedReversals.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2228D_Sanae,CrossandColor.cpp` | 2228D_Sanae,CrossandColor.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2231D_MaximumPrefixSums.cpp` | 2231D_MaximumPrefixSums.cpp | cpp | 1900 |
@@ -341,6 +342,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1900/2264D_Dr.Agos'sDarkMode.cpp` | 2264D_Dr.Agos'sDarkMode.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2273B_RobotChampionship.cpp` | 2273B_RobotChampionship.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2275G_CopperSquander.cpp` | 2275G_CopperSquander.cpp | cpp | 1900 |
+| Codeforces | `codeforces/1900/2278F_ModuloandCounting.cpp` | 2278F_ModuloandCounting.cpp | cpp | 1900 |
 | Codeforces | `codeforces/1900/2283E_PartitionofaBinaryString.cpp` | 2283E_PartitionofaBinaryString.cpp | cpp | 1900 |
 | Codeforces | `codeforces/2000/2284D_TheTheoremofTwoCans.cpp` | 2284D_TheTheoremofTwoCans.cpp | cpp | 2000 |
 | Codeforces | `codeforces/2000/382B_NumberBusters.cpp` | 382B_NumberBusters.cpp | cpp | 2000 |
