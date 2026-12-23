@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
 <title id="t">HackerRank profile figure</title>
-<desc id="d">HackerRank: 491 challenges solved, 26 total stars, 5 gold badges.</desc>
+<desc id="d">HackerRank: 493 challenges solved, 26 total stars, 5 gold badges.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08170F"/><stop offset="1" stop-color="#040C08"/></linearGradient>
   <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#00EA64" stop-opacity="0.13"/><stop offset="1" stop-color="#00EA64" stop-opacity="0"/></radialGradient>
@@ -21,7 +21,7 @@
 <a href="https://www.hackerrank.com/profile/prathamkashyap"><text x="76" y="62" font-size="9.5" fill="#8A8A90" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace">@prathamkashyap</text></a>
 <g transform="translate(560 30)"><rect width="124" height="24" rx="12" fill="#0D2618" stroke="#00EA64" stroke-opacity="0.5"/><polygon points="15.00,6.60 16.23,9.90 19.76,10.05 17.00,12.25 17.94,15.65 15.00,13.70 12.06,15.65 13.00,12.25 10.24,10.05 13.77,9.90" fill="#F2CF5B"/><text x="26" y="15.6" font-size="9" fill="#00EA64" font-weight="700" letter-spacing="1.4">5 GOLD BADGES</text></g>
 <line x1="36" y1="84" x2="684" y2="84" stroke="#15321F"/>
-<text x="34" y="160" font-size="66" fill="#F5F2EC" font-weight="700" letter-spacing="-1.5">491</text>
+<text x="34" y="160" font-size="66" fill="#F5F2EC" font-weight="700" letter-spacing="-1.5">493</text>
 <text x="38" y="180" font-size="8.5" fill="#00EA64" font-weight="700" letter-spacing="2.4">CHALLENGES SOLVED</text>
 <rect x="330" y="106" width="110" height="76" rx="11" fill="#0B1D13" stroke="#15321F"/>
 <text x="344" y="126" font-size="6.8" fill="#7C9A88" letter-spacing="1.3">TOTAL STARS</text>
@@ -50,8 +50,8 @@
 <polygon points="13.80,22.00 14.74,24.51 17.41,24.63 15.32,26.29 16.03,28.87 13.80,27.40 11.57,28.87 12.28,26.29 10.19,24.63 12.86,24.51" fill="#39424E"/>
 <polygon points="23.00,22.00 23.94,24.51 26.61,24.63 24.52,26.29 25.23,28.87 23.00,27.40 20.77,28.87 21.48,26.29 19.39,24.63 22.06,24.51" fill="#39424E"/>
 </g>
-<text x="100.8" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">366 solved</text>
-<text x="100.8" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #768</text>
+<text x="100.8" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">368 solved</text>
+<text x="100.8" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #761</text>
 <g transform="translate(230.4 288)"><title>C++: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
@@ -65,7 +65,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="230.4" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">18 solved</text>
-<text x="230.4" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #66,361</text>
+<text x="230.4" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #66,363</text>
 <g transform="translate(360.0 288)"><title>Java: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
@@ -79,7 +79,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="360.0" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">22 solved</text>
-<text x="360.0" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #234,871</text>
+<text x="360.0" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #234,912</text>
 <g transform="translate(489.6 288)"><title>Python: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>
@@ -93,7 +93,7 @@
 <polygon points="18.40,22.00 19.34,24.51 22.01,24.63 19.92,26.29 20.63,28.87 18.40,27.40 16.17,28.87 16.88,26.29 14.79,24.63 17.46,24.51" fill="#39424E"/>
 </g>
 <text x="489.6" y="372" font-size="9" fill="#F5F2EC" font-weight="600" text-anchor="middle">26 solved</text>
-<text x="489.6" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #357,612</text>
+<text x="489.6" y="386" font-size="8" fill="#7C9A88" font-weight="400" text-anchor="middle">rank #357,698</text>
 <g transform="translate(619.2 288)"><title>SQL: 5 stars</title>
 <circle r="70" fill="url(#bglow)"/>
 <path d="M-8.67,-56.01 Q0.00,-61.00 8.67,-56.01 L44.33,-35.49 Q53.00,-30.50 53.00,-20.50 L53.00,20.50 Q53.00,30.50 44.33,35.49 L8.67,56.01 Q0.00,61.00 -8.67,56.01 L-44.33,35.49 Q-53.00,30.50 -53.00,20.50 L-53.00,-20.50 Q-53.00,-30.50 -44.33,-35.49 Z" fill="url(#gold)" stroke="#C9A33A" stroke-width="1.6" filter="url(#sh)"/>

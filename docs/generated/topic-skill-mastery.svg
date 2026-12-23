@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 560" width="100%" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
 <title id="t">Topic and skill mastery</title>
-<desc id="d">LeetCode topic mastery for @prathamkashyap: 1,699 topic-tagged solves across 44 topics. Fundamental 788 (10 topics), Intermediate 680 (17 topics), Advanced 231 (17 topics). Hover a ring segment for exact counts.</desc>
+<desc id="d">LeetCode topic mastery for @prathamkashyap: 1,702 topic-tagged solves across 44 topics. Fundamental 789 (10 topics), Intermediate 681 (17 topics), Advanced 232 (17 topics). Hover a ring segment for exact counts.</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif}
 .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
@@ -40,53 +40,53 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <text x="77" y="74" font-size="11" fill="#8D9AB8" class="mono">LeetCode · @prathamkashyap</text>
 <rect x="1416.0" y="32" width="144.0" height="34" rx="17" fill="#10172C" stroke="#1F2A47"/><text x="1432.0" y="54" font-size="15" font-weight="700" fill="#E8EEF9">3<tspan dx="7" font-size="11" font-weight="500" fill="#8D9AB8">difficulty tiers</tspan></text>
 <rect x="1253.0" y="32" width="153.0" height="34" rx="17" fill="#10172C" stroke="#1F2A47"/><text x="1269.0" y="54" font-size="15" font-weight="700" fill="#E8EEF9">44<tspan dx="7" font-size="11" font-weight="500" fill="#8D9AB8">topics practised</tspan></text>
-<rect x="1087.0" y="32" width="156.0" height="34" rx="17" fill="#10172C" stroke="#1F2A47"/><text x="1103.0" y="54" font-size="15" font-weight="700" fill="#E8EEF9">1,699<tspan dx="7" font-size="11" font-weight="500" fill="#8D9AB8">skill points</tspan></text>
+<rect x="1087.0" y="32" width="156.0" height="34" rx="17" fill="#10172C" stroke="#1F2A47"/><text x="1103.0" y="54" font-size="15" font-weight="700" fill="#E8EEF9">1,702<tspan dx="7" font-size="11" font-weight="500" fill="#8D9AB8">skill points</tspan></text>
 <line x1="40" y1="96" x2="1560" y2="96" stroke="#1F2A47"/>
 <g class="card card-adv"><rect class="bgc" x="40" y="116" width="400" height="128" rx="14" fill="#10172C" stroke="#1F2A47"/>
 <rect x="40" y="134" width="3" height="92" rx="1.5" fill="#F472B6"/>
 <text x="62" y="144" font-size="10.5" font-weight="700" fill="#F472B6" letter-spacing="2">ADVANCED</text>
 <text x="420" y="144" font-size="11" fill="#8D9AB8" text-anchor="end">13.6% of total</text>
-<text x="62" y="182" font-size="34" font-weight="800" fill="#E8EEF9">231<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 17 topics · avg 13.6</tspan></text>
-<text x="62" y="205" font-size="11" fill="#8D9AB8">Top skill<tspan dx="6" fill="#E8EEF9" font-weight="600">Dynamic Programming</tspan><tspan dx="6" fill="#F472B6" font-weight="700">103</tspan><tspan dx="4" fill="#5B6786">(45% of tier)</tspan></text>
-<rect x="62.00" y="218" width="148.93" height="9" rx="2" fill="#F472B6"><title>Dynamic Programming: 103</title></rect>
-<rect x="212.43" y="218" width="34.70" height="9" rx="2" fill="#F478B9"><title>Backtracking: 24</title></rect>
-<rect x="248.63" y="218" width="27.47" height="9" rx="2" fill="#F57DBC"><title>Divide and Conquer: 19</title></rect>
-<rect x="277.60" y="218" width="27.47" height="9" rx="2" fill="#F583BF"><title>Union-Find: 19</title></rect>
-<rect x="306.57" y="218" width="17.35" height="9" rx="2" fill="#F689C2"><title>Segment Tree: 12</title></rect>
-<rect x="325.42" y="218" width="14.46" height="9" rx="2" fill="#F68EC5"><title>Game Theory: 10</title></rect>
-<rect x="341.38" y="218" width="14.46" height="9" rx="2" fill="#F794C8"><title>Monotonic Stack: 10</title></rect>
-<rect x="357.34" y="218" width="13.01" height="9" rx="2" fill="#F79ACB"><title>Trie: 9</title></rect>
-<rect x="371.85" y="218" width="7.23" height="9" rx="2" fill="#F79FCE"><title>Binary Indexed Tree: 5</title></rect>
-<rect x="380.58" y="218" width="5.78" height="9" rx="2" fill="#F8A5D1"><title>Data Stream: 4</title></rect>
-<rect x="387.87" y="218" width="5.78" height="9" rx="2" fill="#F8ABD4"><title>Shortest Path: 4</title></rect>
-<rect x="395.15" y="218" width="5.78" height="9" rx="2" fill="#F9B0D7"><title>Topological Sort: 4</title></rect>
-<rect x="402.43" y="218" width="4.34" height="9" rx="2" fill="#F9B6DA"><title>Monotonic Queue: 3</title></rect>
-<rect x="408.27" y="218" width="2.89" height="9" rx="2" fill="#FABCDD"><title>Quickselect: 2</title></rect>
-<rect x="412.66" y="218" width="1.45" height="9" rx="2" fill="#FAC1E0"><title>Bitmask: 1</title></rect>
-<rect x="415.61" y="218" width="1.45" height="9" rx="2" fill="#FAC1E0"><title>Rolling Hash: 1</title></rect>
-<rect x="418.55" y="218" width="1.45" height="9" rx="2" fill="#FAC1E0"><title>Suffix Array: 1</title></rect>
+<text x="62" y="182" font-size="34" font-weight="800" fill="#E8EEF9">232<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 17 topics · avg 13.6</tspan></text>
+<text x="62" y="205" font-size="11" fill="#8D9AB8">Top skill<tspan dx="6" fill="#E8EEF9" font-weight="600">Dynamic Programming</tspan><tspan dx="6" fill="#F472B6" font-weight="700">104</tspan><tspan dx="4" fill="#5B6786">(45% of tier)</tspan></text>
+<rect x="62.00" y="218" width="149.72" height="9" rx="2" fill="#F472B6"><title>Dynamic Programming: 104</title></rect>
+<rect x="213.22" y="218" width="34.55" height="9" rx="2" fill="#F478B9"><title>Backtracking: 24</title></rect>
+<rect x="249.28" y="218" width="27.35" height="9" rx="2" fill="#F57DBC"><title>Divide and Conquer: 19</title></rect>
+<rect x="278.13" y="218" width="27.35" height="9" rx="2" fill="#F583BF"><title>Union-Find: 19</title></rect>
+<rect x="306.98" y="218" width="17.28" height="9" rx="2" fill="#F689C2"><title>Segment Tree: 12</title></rect>
+<rect x="325.76" y="218" width="14.40" height="9" rx="2" fill="#F68EC5"><title>Game Theory: 10</title></rect>
+<rect x="341.66" y="218" width="14.40" height="9" rx="2" fill="#F794C8"><title>Monotonic Stack: 10</title></rect>
+<rect x="357.55" y="218" width="12.96" height="9" rx="2" fill="#F79ACB"><title>Trie: 9</title></rect>
+<rect x="372.01" y="218" width="7.20" height="9" rx="2" fill="#F79FCE"><title>Binary Indexed Tree: 5</title></rect>
+<rect x="380.71" y="218" width="5.76" height="9" rx="2" fill="#F8A5D1"><title>Data Stream: 4</title></rect>
+<rect x="387.97" y="218" width="5.76" height="9" rx="2" fill="#F8ABD4"><title>Shortest Path: 4</title></rect>
+<rect x="395.22" y="218" width="5.76" height="9" rx="2" fill="#F9B0D7"><title>Topological Sort: 4</title></rect>
+<rect x="402.48" y="218" width="4.32" height="9" rx="2" fill="#F9B6DA"><title>Monotonic Queue: 3</title></rect>
+<rect x="408.30" y="218" width="2.88" height="9" rx="2" fill="#FABCDD"><title>Quickselect: 2</title></rect>
+<rect x="412.68" y="218" width="1.44" height="9" rx="2" fill="#FAC1E0"><title>Bitmask: 1</title></rect>
+<rect x="415.62" y="218" width="1.44" height="9" rx="2" fill="#FAC1E0"><title>Rolling Hash: 1</title></rect>
+<rect x="418.56" y="218" width="1.44" height="9" rx="2" fill="#FAC1E0"><title>Suffix Array: 1</title></rect>
 </g>
 <g class="card card-int"><rect class="bgc" x="40" y="256" width="400" height="128" rx="14" fill="#10172C" stroke="#1F2A47"/>
 <rect x="40" y="274" width="3" height="92" rx="1.5" fill="#A78BFA"/>
 <text x="62" y="284" font-size="10.5" font-weight="700" fill="#A78BFA" letter-spacing="2">INTERMEDIATE</text>
 <text x="420" y="284" font-size="11" fill="#8D9AB8" text-anchor="end">40.0% of total</text>
-<text x="62" y="322" font-size="34" font-weight="800" fill="#E8EEF9">680<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 17 topics · avg 40.0</tspan></text>
-<text x="62" y="345" font-size="11" fill="#8D9AB8">Top skill<tspan dx="6" fill="#E8EEF9" font-weight="600">Math</tspan><tspan dx="6" fill="#A78BFA" font-weight="700">123</tspan><tspan dx="4" fill="#5B6786">(18% of tier)</tspan></text>
-<rect x="62.00" y="358" width="60.41" height="9" rx="2" fill="#A78BFA"><title>Math: 123</title></rect>
-<rect x="123.91" y="358" width="59.92" height="9" rx="2" fill="#AA90FA"><title>Hash Table: 122</title></rect>
-<rect x="185.34" y="358" width="29.47" height="9" rx="2" fill="#AE94FA"><title>Greedy: 60</title></rect>
-<rect x="216.31" y="358" width="27.51" height="9" rx="2" fill="#B199FB"><title>Depth-First Search: 56</title></rect>
-<rect x="245.31" y="358" width="25.05" height="9" rx="2" fill="#B49DFB"><title>Binary Search: 51</title></rect>
-<rect x="271.86" y="358" width="23.58" height="9" rx="2" fill="#B8A2FB"><title>Breadth-First Search: 48</title></rect>
-<rect x="296.94" y="358" width="20.14" height="9" rx="2" fill="#BBA7FB"><title>Bit Manipulation: 41</title></rect>
-<rect x="318.58" y="358" width="20.14" height="9" rx="2" fill="#BEABFC"><title>Tree: 41</title></rect>
-<rect x="340.22" y="358" width="17.68" height="9" rx="2" fill="#C1B0FC"><title>Binary Tree: 36</title></rect>
-<rect x="359.40" y="358" width="13.26" height="9" rx="2" fill="#C5B4FC"><title>Sliding Window: 27</title></rect>
-<rect x="374.16" y="358" width="9.82" height="9" rx="2" fill="#C8B9FC"><title>Recursion: 20</title></rect>
-<rect x="385.49" y="358" width="9.33" height="9" rx="2" fill="#CBBEFC"><title>Graph Theory: 19</title></rect>
-<rect x="396.32" y="358" width="8.84" height="9" rx="2" fill="#CFC2FD"><title>Design: 18</title></rect>
-<rect x="406.66" y="358" width="5.89" height="9" rx="2" fill="#D2C7FD"><title>Ordered Set: 12</title></rect>
-<rect x="414.05" y="358" width="1.96" height="9" rx="2" fill="#D5CBFD"><title>Brainteaser: 4</title></rect>
+<text x="62" y="322" font-size="34" font-weight="800" fill="#E8EEF9">681<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 17 topics · avg 40.1</tspan></text>
+<text x="62" y="345" font-size="11" fill="#8D9AB8">Top skill<tspan dx="6" fill="#E8EEF9" font-weight="600">Hash Table</tspan><tspan dx="6" fill="#A78BFA" font-weight="700">123</tspan><tspan dx="4" fill="#5B6786">(18% of tier)</tspan></text>
+<rect x="62.00" y="358" width="60.33" height="9" rx="2" fill="#A78BFA"><title>Hash Table: 123</title></rect>
+<rect x="123.83" y="358" width="60.33" height="9" rx="2" fill="#AA90FA"><title>Math: 123</title></rect>
+<rect x="185.65" y="358" width="29.43" height="9" rx="2" fill="#AE94FA"><title>Greedy: 60</title></rect>
+<rect x="216.58" y="358" width="27.47" height="9" rx="2" fill="#B199FB"><title>Depth-First Search: 56</title></rect>
+<rect x="245.54" y="358" width="25.01" height="9" rx="2" fill="#B49DFB"><title>Binary Search: 51</title></rect>
+<rect x="272.06" y="358" width="23.54" height="9" rx="2" fill="#B8A2FB"><title>Breadth-First Search: 48</title></rect>
+<rect x="297.10" y="358" width="20.11" height="9" rx="2" fill="#BBA7FB"><title>Bit Manipulation: 41</title></rect>
+<rect x="318.71" y="358" width="20.11" height="9" rx="2" fill="#BEABFC"><title>Tree: 41</title></rect>
+<rect x="340.32" y="358" width="17.66" height="9" rx="2" fill="#C1B0FC"><title>Binary Tree: 36</title></rect>
+<rect x="359.47" y="358" width="13.24" height="9" rx="2" fill="#C5B4FC"><title>Sliding Window: 27</title></rect>
+<rect x="374.22" y="358" width="9.81" height="9" rx="2" fill="#C8B9FC"><title>Recursion: 20</title></rect>
+<rect x="385.52" y="358" width="9.32" height="9" rx="2" fill="#CBBEFC"><title>Graph Theory: 19</title></rect>
+<rect x="396.34" y="358" width="8.83" height="9" rx="2" fill="#CFC2FD"><title>Design: 18</title></rect>
+<rect x="406.67" y="358" width="5.89" height="9" rx="2" fill="#D2C7FD"><title>Ordered Set: 12</title></rect>
+<rect x="414.06" y="358" width="1.96" height="9" rx="2" fill="#D5CBFD"><title>Brainteaser: 4</title></rect>
 <rect x="417.52" y="358" width="1.20" height="9" rx="2" fill="#D5CBFD"><title>Iterator: 1</title></rect>
 <rect x="420.22" y="358" width="1.20" height="9" rx="2" fill="#D5CBFD"><title>Randomized: 1</title></rect>
 </g>
@@ -94,38 +94,38 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <rect x="40" y="414" width="3" height="92" rx="1.5" fill="#22D3EE"/>
 <text x="62" y="424" font-size="10.5" font-weight="700" fill="#22D3EE" letter-spacing="2">FUNDAMENTAL</text>
 <text x="420" y="424" font-size="11" fill="#8D9AB8" text-anchor="end">46.4% of total</text>
-<text x="62" y="462" font-size="34" font-weight="800" fill="#E8EEF9">788<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 10 topics · avg 78.8</tspan></text>
+<text x="62" y="462" font-size="34" font-weight="800" fill="#E8EEF9">789<tspan dx="10" font-size="11.5" font-weight="500" fill="#8D9AB8">points · 10 topics · avg 78.9</tspan></text>
 <text x="62" y="485" font-size="11" fill="#8D9AB8">Top skill<tspan dx="6" fill="#E8EEF9" font-weight="600">Array</tspan><tspan dx="6" fill="#22D3EE" font-weight="700">333</tspan><tspan dx="4" fill="#5B6786">(42% of tier)</tspan></text>
-<rect x="62.00" y="498" width="145.58" height="9" rx="2" fill="#22D3EE"><title>Array: 333</title></rect>
-<rect x="209.08" y="498" width="64.70" height="9" rx="2" fill="#30D6F0"><title>String: 148</title></rect>
-<rect x="275.28" y="498" width="31.48" height="9" rx="2" fill="#3EDAF1"><title>Sorting: 72</title></rect>
-<rect x="308.26" y="498" width="25.79" height="9" rx="2" fill="#4DDDF3"><title>Two Pointers: 59</title></rect>
-<rect x="335.56" y="498" width="18.36" height="9" rx="2" fill="#5BE1F4"><title>Matrix: 42</title></rect>
-<rect x="355.42" y="498" width="17.49" height="9" rx="2" fill="#69E4F6"><title>Stack: 40</title></rect>
-<rect x="374.40" y="498" width="16.18" height="9" rx="2" fill="#77E8F7"><title>Simulation: 37</title></rect>
-<rect x="392.08" y="498" width="12.24" height="9" rx="2" fill="#85EBF9"><title>Linked List: 28</title></rect>
-<rect x="405.82" y="498" width="9.62" height="9" rx="2" fill="#91EEFA"><title>Enumeration: 22</title></rect>
+<rect x="62.00" y="498" width="145.40" height="9" rx="2" fill="#22D3EE"><title>Array: 333</title></rect>
+<rect x="208.90" y="498" width="65.06" height="9" rx="2" fill="#30D6F0"><title>String: 149</title></rect>
+<rect x="275.46" y="498" width="31.44" height="9" rx="2" fill="#3EDAF1"><title>Sorting: 72</title></rect>
+<rect x="308.39" y="498" width="25.76" height="9" rx="2" fill="#4DDDF3"><title>Two Pointers: 59</title></rect>
+<rect x="335.65" y="498" width="18.34" height="9" rx="2" fill="#5BE1F4"><title>Matrix: 42</title></rect>
+<rect x="355.49" y="498" width="17.47" height="9" rx="2" fill="#69E4F6"><title>Stack: 40</title></rect>
+<rect x="374.46" y="498" width="16.16" height="9" rx="2" fill="#77E8F7"><title>Simulation: 37</title></rect>
+<rect x="392.11" y="498" width="12.23" height="9" rx="2" fill="#85EBF9"><title>Linked List: 28</title></rect>
+<rect x="405.84" y="498" width="9.61" height="9" rx="2" fill="#91EEFA"><title>Enumeration: 22</title></rect>
 <rect x="416.94" y="498" width="3.06" height="9" rx="2" fill="#91EEFA"><title>Queue: 7</title></rect>
 </g>
 <g class="rings">
 <circle cx="740" cy="322" r="204" fill="none" stroke="#1F2A47" stroke-dasharray="2 6"/>
 <circle cx="740" cy="322" r="80" fill="url(#core)" stroke="#1F2A47" pointer-events="none"/>
-<g class="seg adv"><path d="M741.52 128.01A194 194 0 0 1 824.60 496.58L811.51 469.59A164 164 0 0 0 741.29 158.01Z" fill="#F472B6"><title>Advanced · Dynamic Programming: 103 points</title></path>
+<g class="seg adv"><path d="M741.52 128.01A194 194 0 0 1 822.08 497.78L809.39 470.60A164 164 0 0 0 741.29 158.01Z" fill="#F472B6"><title>Advanced · Dynamic Programming: 104 points</title></path>
 <g class="lbl">
 <text x="740" y="282" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #1</text>
 <text x="740" y="304" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Dynamic</text>
 <text x="740" y="320" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Programming</text>
-<text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">103</text>
-<text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 44.6% of tier</text>
+<text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">104</text>
+<text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 44.8% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M821.84 497.89A194 194 0 0 1 703.45 512.53L709.10 483.06A164 164 0 0 0 809.19 470.69Z" fill="#F68DC5"><title>Advanced · Backtracking: 24 points</title></path>
+<g class="seg adv"><path d="M819.31 499.05A194 194 0 0 1 701.23 512.09L707.22 482.69A164 164 0 0 0 807.04 471.67Z" fill="#F68DC5"><title>Advanced · Backtracking: 24 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #2</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Backtracking</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">24</text>
-<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 10.4% of tier</text>
+<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 10.3% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M700.46 511.93A194 194 0 0 1 615.01 470.37L634.34 447.42A164 164 0 0 0 706.57 482.56Z" fill="#F472B6"><title>Advanced · Divide and Conquer: 19 points</title></path>
+<g class="seg adv"><path d="M698.24 511.45A194 194 0 0 1 613.60 469.17L633.14 446.41A164 164 0 0 0 704.70 482.16Z" fill="#F472B6"><title>Advanced · Divide and Conquer: 19 points</title></path>
 <g class="lbl">
 <text x="740" y="282" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #3</text>
 <text x="740" y="304" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Divide and</text>
@@ -133,42 +133,42 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">19</text>
 <text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 8.2% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M612.69 468.39A194 194 0 0 1 558.45 390.37L586.52 379.80A164 164 0 0 0 632.38 445.75Z" fill="#F68DC5"><title>Advanced · Union-Find: 19 points</title></path>
+<g class="seg adv"><path d="M611.30 467.16A194 194 0 0 1 557.95 389.02L586.10 378.66A164 164 0 0 0 631.20 444.72Z" fill="#F68DC5"><title>Advanced · Union-Find: 19 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #4</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Union-Find</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">19</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 8.2% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M557.40 387.51A194 194 0 0 1 546.10 328.19L576.08 327.23A164 164 0 0 0 585.63 377.38Z" fill="#F472B6"><title>Advanced · Segment Tree: 12 points</title></path>
+<g class="seg adv"><path d="M556.92 386.16A194 194 0 0 1 546.06 327.02L576.05 326.24A164 164 0 0 0 585.23 376.23Z" fill="#F472B6"><title>Advanced · Segment Tree: 12 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #5</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Segment Tree</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">12</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 5.2% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M546.03 325.15A194 194 0 0 1 551.76 275.09L580.87 282.34A164 164 0 0 0 576.02 324.66Z" fill="#F68DC5"><title>Advanced · Game Theory: 10 points</title></path>
+<g class="seg adv"><path d="M546.01 323.97A194 194 0 0 1 551.99 274.16L581.06 281.56A164 164 0 0 0 576.01 323.67Z" fill="#F68DC5"><title>Advanced · Game Theory: 10 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #6</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Game Theory</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">10</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 4.3% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M552.52 272.14A194 194 0 0 1 571.68 225.54L597.71 240.46A164 164 0 0 0 581.51 279.85Z" fill="#F472B6"><title>Advanced · Monotonic Stack: 10 points</title></path>
+<g class="seg adv"><path d="M552.77 271.21A194 194 0 0 1 572.05 224.90L598.02 239.92A164 164 0 0 0 581.72 279.07Z" fill="#F472B6"><title>Advanced · Monotonic Stack: 10 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #7</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Monotonic Stack</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">10</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 4.3% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M573.21 222.91A194 194 0 0 1 600.79 186.88L622.32 207.78A164 164 0 0 0 599.01 238.23Z" fill="#F68DC5"><title>Advanced · Trie: 9 points</title></path>
+<g class="seg adv"><path d="M573.59 222.28A194 194 0 0 1 601.17 186.49L622.64 207.45A164 164 0 0 0 599.33 237.70Z" fill="#F68DC5"><title>Advanced · Trie: 9 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #8</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Trie</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">9</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 3.9% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M602.93 184.71A194 194 0 0 1 621.92 168.08L640.18 191.88A164 164 0 0 0 624.13 205.94Z" fill="#F472B6"><title>Advanced · Binary Indexed Tree: 5 points</title></path>
+<g class="seg adv"><path d="M603.31 184.33A194 194 0 0 1 622.26 167.81L640.47 191.66A164 164 0 0 0 624.45 205.62Z" fill="#F472B6"><title>Advanced · Binary Indexed Tree: 5 points</title></path>
 <g class="lbl">
 <text x="740" y="282" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #9</text>
 <text x="740" y="304" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Binary</text>
@@ -176,84 +176,84 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">5</text>
 <text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 2.2% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M624.35 166.24A194 194 0 0 1 641.17 155.06L656.45 180.88A164 164 0 0 0 642.23 190.33Z" fill="#F68DC5"><title>Advanced · Data Stream: 4 points</title></path>
+<g class="seg adv"><path d="M624.70 165.98A194 194 0 0 1 641.47 154.88L656.71 180.73A164 164 0 0 0 642.53 190.11Z" fill="#F68DC5"><title>Advanced · Data Stream: 4 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #10</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Data Stream</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">4</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 1.7% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M643.81 153.53A194 194 0 0 1 661.85 144.44L673.93 171.90A164 164 0 0 0 658.68 179.58Z" fill="#F472B6"><title>Advanced · Shortest Path: 4 points</title></path>
+<g class="seg adv"><path d="M644.11 153.36A194 194 0 0 1 662.09 144.33L674.13 171.81A164 164 0 0 0 658.94 179.43Z" fill="#F472B6"><title>Advanced · Shortest Path: 4 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #11</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Shortest Path</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">4</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 1.7% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M664.65 143.23A194 194 0 0 1 683.64 136.37L692.36 165.07A164 164 0 0 0 676.30 170.88Z" fill="#F68DC5"><title>Advanced · Topological Sort: 4 points</title></path>
+<g class="seg adv"><path d="M664.89 143.13A194 194 0 0 1 683.81 136.32L692.50 165.03A164 164 0 0 0 676.50 170.79Z" fill="#F68DC5"><title>Advanced · Topological Sort: 4 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #12</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Topological Sort</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">4</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 1.7% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M686.57 135.50A194 194 0 0 1 701.29 131.90L707.27 161.30A164 164 0 0 0 694.83 164.34Z" fill="#F472B6"><title>Advanced · Monotonic Queue: 3 points</title></path>
+<g class="seg adv"><path d="M686.73 135.46A194 194 0 0 1 701.39 131.88L707.36 161.28A164 164 0 0 0 694.97 164.30Z" fill="#F472B6"><title>Advanced · Monotonic Queue: 3 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #13</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Monotonic Queue</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">3</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 1.3% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M704.28 131.32A194 194 0 0 1 714.25 129.72L718.23 159.45A164 164 0 0 0 709.80 160.80Z" fill="#F68DC5"><title>Advanced · Quickselect: 2 points</title></path>
+<g class="seg adv"><path d="M704.38 131.30A194 194 0 0 1 714.32 129.71L718.29 159.44A164 164 0 0 0 709.89 160.79Z" fill="#F68DC5"><title>Advanced · Quickselect: 2 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #14</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Quickselect</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">2</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.9% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M717.28 129.34A194 194 0 0 1 722.30 128.81L725.04 158.68A164 164 0 0 0 720.79 159.13Z" fill="#F472B6"><title>Advanced · Bitmask: 1 points</title></path>
+<g class="seg adv"><path d="M717.34 129.33A194 194 0 0 1 722.34 128.81L725.07 158.68A164 164 0 0 0 720.85 159.12Z" fill="#F472B6"><title>Advanced · Bitmask: 1 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #15</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Bitmask</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">1</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.4% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M725.34 128.55A194 194 0 0 1 730.38 128.24L731.87 158.20A164 164 0 0 0 727.61 158.47Z" fill="#F68DC5"><title>Advanced · Rolling Hash: 1 points</title></path>
+<g class="seg adv"><path d="M725.38 128.55A194 194 0 0 1 730.40 128.24L731.89 158.20A164 164 0 0 0 727.64 158.47Z" fill="#F68DC5"><title>Advanced · Rolling Hash: 1 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #16</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Rolling Hash</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">1</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.4% of tier</text>
 </g></g>
-<g class="seg adv"><path d="M733.43 128.11A194 194 0 0 1 738.48 128.01L738.71 158.01A164 164 0 0 0 734.44 158.09Z" fill="#F472B6"><title>Advanced · Suffix Array: 1 points</title></path>
+<g class="seg adv"><path d="M733.45 128.11A194 194 0 0 1 738.48 128.01L738.71 158.01A164 164 0 0 0 734.46 158.09Z" fill="#F472B6"><title>Advanced · Suffix Array: 1 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED · #17</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Suffix Array</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">1</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.4% of tier</text>
 </g></g>
-<g class="seg int"><path d="M741.23 166.00A156 156 0 0 1 878.75 250.69L852.07 264.41A126 126 0 0 0 740.99 196.00Z" fill="#A78BFA"><title>Intermediate · Math: 123 points</title></path>
+<g class="seg int"><path d="M741.23 166.00A156 156 0 0 1 878.64 250.47L851.97 264.23A126 126 0 0 0 740.99 196.00Z" fill="#A78BFA"><title>Intermediate · Hash Table: 123 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #1</text>
+<text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Hash Table</text>
+<text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">123</text>
+<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 18.1% of tier</text>
+</g></g>
+<g class="seg int"><path d="M879.74 252.66A156 156 0 0 1 866.42 413.40L842.11 395.82A126 126 0 0 0 852.87 265.99Z" fill="#B79DFB"><title>Intermediate · Math: 123 points</title></path>
+<g class="lbl">
+<text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #2</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Math</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">123</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 18.1% of tier</text>
 </g></g>
-<g class="seg int"><path d="M879.85 252.88A156 156 0 0 1 866.93 412.69L842.52 395.25A126 126 0 0 0 852.96 266.17Z" fill="#B79DFB"><title>Intermediate · Hash Table: 122 points</title></path>
-<g class="lbl">
-<text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #2</text>
-<text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Hash Table</text>
-<text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">122</text>
-<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 17.9% of tier</text>
-</g></g>
-<g class="seg int"><path d="M865.49 414.67A156 156 0 0 1 801.31 465.45L789.52 437.86A126 126 0 0 0 841.36 396.85Z" fill="#A78BFA"><title>Intermediate · Greedy: 60 points</title></path>
+<g class="seg int"><path d="M864.97 415.38A156 156 0 0 1 800.61 465.74L788.95 438.10A126 126 0 0 0 840.94 397.42Z" fill="#A78BFA"><title>Intermediate · Greedy: 60 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #3</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Greedy</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">60</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 8.8% of tier</text>
 </g></g>
-<g class="seg int"><path d="M799.05 466.39A156 156 0 0 1 723.30 477.10L726.51 447.28A126 126 0 0 0 787.69 438.62Z" fill="#B79DFB"><title>Intermediate · Depth-First Search: 56 points</title></path>
+<g class="seg int"><path d="M798.34 466.68A156 156 0 0 1 722.66 477.03L725.99 447.22A126 126 0 0 0 787.12 438.86Z" fill="#B79DFB"><title>Intermediate · Depth-First Search: 56 points</title></path>
 <g class="lbl">
 <text x="740" y="282" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #4</text>
 <text x="740" y="304" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Depth-First</text>
@@ -261,172 +261,172 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">56</text>
 <text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 8.2% of tier</text>
 </g></g>
-<g class="seg int"><path d="M720.87 476.82A156 156 0 0 1 655.27 452.98L671.56 427.79A126 126 0 0 0 724.55 447.05Z" fill="#A78BFA"><title>Intermediate · Binary Search: 51 points</title></path>
+<g class="seg int"><path d="M720.22 476.74A156 156 0 0 1 654.81 452.69L671.20 427.56A126 126 0 0 0 724.03 446.98Z" fill="#A78BFA"><title>Intermediate · Binary Search: 51 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #5</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Binary Search</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">51</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 7.5% of tier</text>
 </g></g>
-<g class="seg int"><path d="M653.22 451.64A156 156 0 0 1 607.52 404.37L633.00 388.53A126 126 0 0 0 669.91 426.71Z" fill="#B79DFB"><title>Intermediate · Breadth-First Search: 48 points</title></path>
+<g class="seg int"><path d="M652.77 451.33A156 156 0 0 1 607.28 403.99L632.81 388.22A126 126 0 0 0 669.55 426.46Z" fill="#B79DFB"><title>Intermediate · Breadth-First Search: 48 points</title></path>
 <g class="lbl">
 <text x="740" y="282" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #6</text>
 <text x="740" y="304" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Breadth-First</text>
 <text x="740" y="320" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Search</text>
 <text x="740" y="354" font-size="32" font-weight="800" fill="#E8EEF9" text-anchor="middle">48</text>
-<text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 7.1% of tier</text>
+<text x="740" y="374" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 7.0% of tier</text>
 </g></g>
-<g class="seg int"><path d="M606.24 402.28A156 156 0 0 1 586.46 349.59L615.99 344.28A126 126 0 0 0 631.96 386.84Z" fill="#A78BFA"><title>Intermediate · Bit Manipulation: 41 points</title></path>
+<g class="seg int"><path d="M606.01 401.89A156 156 0 0 1 586.40 349.23L615.93 344.00A126 126 0 0 0 631.78 386.53Z" fill="#A78BFA"><title>Intermediate · Bit Manipulation: 41 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #7</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Bit Manipulation</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">41</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 6.0% of tier</text>
 </g></g>
-<g class="seg int"><path d="M586.04 347.18A156 156 0 0 1 587.13 290.91L616.53 296.89A126 126 0 0 0 615.65 342.33Z" fill="#B79DFB"><title>Intermediate · Tree: 41 points</title></path>
+<g class="seg int"><path d="M585.99 346.82A156 156 0 0 1 587.19 290.63L616.57 296.67A126 126 0 0 0 615.60 342.05Z" fill="#B79DFB"><title>Intermediate · Tree: 41 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #8</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Tree</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">41</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 6.0% of tier</text>
 </g></g>
-<g class="seg int"><path d="M587.64 288.51A156 156 0 0 1 605.79 242.48L631.60 257.78A126 126 0 0 0 616.94 294.95Z" fill="#A78BFA"><title>Intermediate · Binary Tree: 36 points</title></path>
+<g class="seg int"><path d="M587.70 288.24A156 156 0 0 1 605.89 242.31L631.68 257.63A126 126 0 0 0 616.99 294.73Z" fill="#A78BFA"><title>Intermediate · Binary Tree: 36 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #9</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Binary Tree</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">36</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 5.3% of tier</text>
 </g></g>
-<g class="seg int"><path d="M607.05 240.39A156 156 0 0 1 630.14 211.25L651.27 232.55A126 126 0 0 0 632.62 256.08Z" fill="#B79DFB"><title>Intermediate · Sliding Window: 27 points</title></path>
+<g class="seg int"><path d="M607.16 240.21A156 156 0 0 1 630.25 211.14L651.35 232.46A126 126 0 0 0 632.71 255.94Z" fill="#B79DFB"><title>Intermediate · Sliding Window: 27 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #10</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Sliding Window</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">27</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 4.0% of tier</text>
 </g></g>
-<g class="seg int"><path d="M631.89 209.53A156 156 0 0 1 653.38 192.26L670.03 217.21A126 126 0 0 0 652.68 231.16Z" fill="#A78BFA"><title>Intermediate · Recursion: 20 points</title></path>
+<g class="seg int"><path d="M632.00 209.43A156 156 0 0 1 653.47 192.20L670.11 217.16A126 126 0 0 0 652.77 231.08Z" fill="#A78BFA"><title>Intermediate · Recursion: 20 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #11</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Recursion</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">20</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 2.9% of tier</text>
 </g></g>
-<g class="seg int"><path d="M655.42 190.92A156 156 0 0 1 678.55 178.61L690.37 206.19A126 126 0 0 0 671.69 216.12Z" fill="#B79DFB"><title>Intermediate · Graph Theory: 19 points</title></path>
+<g class="seg int"><path d="M655.52 190.86A156 156 0 0 1 678.62 178.58L690.42 206.16A126 126 0 0 0 671.76 216.08Z" fill="#B79DFB"><title>Intermediate · Graph Theory: 19 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #12</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Graph Theory</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">19</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 2.8% of tier</text>
 </g></g>
-<g class="seg int"><path d="M680.81 177.67A156 156 0 0 1 704.45 170.11L711.28 199.32A126 126 0 0 0 692.19 205.42Z" fill="#A78BFA"><title>Intermediate · Design: 18 points</title></path>
+<g class="seg int"><path d="M680.88 177.64A156 156 0 0 1 704.48 170.10L711.31 199.31A126 126 0 0 0 692.25 205.40Z" fill="#A78BFA"><title>Intermediate · Design: 18 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #13</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Design</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">18</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 2.6% of tier</text>
 </g></g>
-<g class="seg int"><path d="M706.84 169.57A156 156 0 0 1 723.18 166.91L726.41 196.73A126 126 0 0 0 713.21 198.88Z" fill="#B79DFB"><title>Intermediate · Ordered Set: 12 points</title></path>
+<g class="seg int"><path d="M706.87 169.56A156 156 0 0 1 723.19 166.91L726.42 196.73A126 126 0 0 0 713.24 198.87Z" fill="#B79DFB"><title>Intermediate · Ordered Set: 12 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #14</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Ordered Set</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">12</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 1.8% of tier</text>
 </g></g>
-<g class="seg int"><path d="M725.61 166.66A156 156 0 0 1 731.12 166.25L732.83 196.20A126 126 0 0 0 728.38 196.54Z" fill="#A78BFA"><title>Intermediate · Brainteaser: 4 points</title></path>
+<g class="seg int"><path d="M725.63 166.66A156 156 0 0 1 731.12 166.25L732.83 196.20A126 126 0 0 0 728.39 196.54Z" fill="#A78BFA"><title>Intermediate · Brainteaser: 4 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #15</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Brainteaser</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">4</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.6% of tier</text>
 </g></g>
-<g class="seg int"><path d="M733.57 166.13A156 156 0 0 1 734.95 166.08L735.92 196.07A126 126 0 0 0 734.80 196.11Z" fill="#B79DFB"><title>Intermediate · Iterator: 1 points</title></path>
+<g class="seg int"><path d="M733.57 166.13A156 156 0 0 1 734.95 166.08L735.92 196.07A126 126 0 0 0 734.81 196.11Z" fill="#B79DFB"><title>Intermediate · Iterator: 1 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #16</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Iterator</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">1</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.1% of tier</text>
 </g></g>
-<g class="seg int"><path d="M737.39 166.02A156 156 0 0 1 738.77 166.00L739.01 196.00A126 126 0 0 0 737.90 196.02Z" fill="#A78BFA"><title>Intermediate · Randomized: 1 points</title></path>
+<g class="seg int"><path d="M737.40 166.02A156 156 0 0 1 738.77 166.00L739.01 196.00A126 126 0 0 0 737.90 196.02Z" fill="#A78BFA"><title>Intermediate · Randomized: 1 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE · #17</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Randomized</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">1</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.1% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M740.93 204.00A118 118 0 0 1 801.16 422.91L785.61 397.26A88 88 0 0 0 740.69 234.00Z" fill="#22D3EE"><title>Fundamental · Array: 333 points</title></path>
+<g class="seg fun"><path d="M740.93 204.00A118 118 0 0 1 801.50 422.71L785.86 397.11A88 88 0 0 0 740.69 234.00Z" fill="#22D3EE"><title>Fundamental · Array: 333 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #1</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Array</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">333</text>
-<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 42.3% of tier</text>
+<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 42.2% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M799.57 423.86A118 118 0 0 1 671.31 417.94L688.77 393.55A88 88 0 0 0 784.43 397.96Z" fill="#4CE0F5"><title>Fundamental · String: 148 points</title></path>
+<g class="seg fun"><path d="M799.91 423.66A118 118 0 0 1 671.02 417.73L688.55 393.40A88 88 0 0 0 784.68 397.82Z" fill="#4CE0F5"><title>Fundamental · String: 149 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #2</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">String</text>
-<text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">148</text>
-<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 18.8% of tier</text>
+<text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">149</text>
+<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 18.9% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M669.81 416.85A118 118 0 0 1 630.16 365.11L658.08 354.15A88 88 0 0 0 687.65 392.74Z" fill="#22D3EE"><title>Fundamental · Sorting: 72 points</title></path>
+<g class="seg fun"><path d="M669.52 416.64A118 118 0 0 1 630.06 364.85L658.01 353.96A88 88 0 0 0 687.44 392.58Z" fill="#22D3EE"><title>Fundamental · Sorting: 72 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #3</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Sorting</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">72</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 9.1% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M629.49 363.38A118 118 0 0 1 622.59 310.17L652.44 313.18A88 88 0 0 0 657.59 352.86Z" fill="#4CE0F5"><title>Fundamental · Two Pointers: 59 points</title></path>
+<g class="seg fun"><path d="M629.40 363.12A118 118 0 0 1 622.62 309.97L652.46 313.03A88 88 0 0 0 657.52 352.67Z" fill="#4CE0F5"><title>Fundamental · Two Pointers: 59 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #4</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Two Pointers</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">59</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 7.5% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M622.79 308.33A118 118 0 0 1 633.37 271.46L660.48 284.31A88 88 0 0 0 652.59 311.80Z" fill="#22D3EE"><title>Fundamental · Matrix: 42 points</title></path>
+<g class="seg fun"><path d="M622.82 308.12A118 118 0 0 1 633.44 271.32L660.53 284.20A88 88 0 0 0 652.61 311.65Z" fill="#22D3EE"><title>Fundamental · Matrix: 42 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #5</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Matrix</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">42</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 5.3% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M634.18 269.79A118 118 0 0 1 655.23 239.91L676.78 260.78A88 88 0 0 0 661.08 283.06Z" fill="#4CE0F5"><title>Fundamental · Stack: 40 points</title></path>
+<g class="seg fun"><path d="M634.25 269.65A118 118 0 0 1 655.31 239.83L676.84 260.72A88 88 0 0 0 661.13 282.96Z" fill="#4CE0F5"><title>Fundamental · Stack: 40 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #6</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Stack</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">40</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 5.1% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M656.53 238.59A118 118 0 0 1 683.62 218.34L697.96 244.69A88 88 0 0 0 677.75 259.80Z" fill="#22D3EE"><title>Fundamental · Simulation: 37 points</title></path>
+<g class="seg fun"><path d="M656.61 238.51A118 118 0 0 1 683.68 218.31L698.00 244.67A88 88 0 0 0 677.81 259.74Z" fill="#22D3EE"><title>Fundamental · Simulation: 37 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #7</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Simulation</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">37</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 4.7% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M685.26 217.47A118 118 0 0 1 709.13 208.11L716.98 237.07A88 88 0 0 0 699.18 244.04Z" fill="#4CE0F5"><title>Fundamental · Linked List: 28 points</title></path>
+<g class="seg fun"><path d="M685.32 217.44A118 118 0 0 1 709.16 208.10L717.00 237.06A88 88 0 0 0 699.22 244.02Z" fill="#4CE0F5"><title>Fundamental · Linked List: 28 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #8</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Linked List</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">28</text>
-<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 3.6% of tier</text>
+<text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 3.5% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M710.92 207.64A118 118 0 0 1 730.81 204.36L733.14 234.27A88 88 0 0 0 718.31 236.71Z" fill="#22D3EE"><title>Fundamental · Enumeration: 22 points</title></path>
+<g class="seg fun"><path d="M710.95 207.63A118 118 0 0 1 730.82 204.36L733.15 234.27A88 88 0 0 0 718.34 236.71Z" fill="#22D3EE"><title>Fundamental · Enumeration: 22 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #9</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Enumeration</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">22</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 2.8% of tier</text>
 </g></g>
-<g class="seg fun"><path d="M732.66 204.23A118 118 0 0 1 739.07 204.00L739.31 234.00A88 88 0 0 0 734.52 234.17Z" fill="#4CE0F5"><title>Fundamental · Queue: 7 points</title></path>
+<g class="seg fun"><path d="M732.66 204.23A118 118 0 0 1 739.07 204.00L739.31 234.00A88 88 0 0 0 734.53 234.17Z" fill="#4CE0F5"><title>Fundamental · Queue: 7 points</title></path>
 <g class="lbl">
 <text x="740" y="288" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL · #10</text>
 <text x="740" y="312" font-size="13" font-weight="700" fill="#E8EEF9" text-anchor="middle">Queue</text>
 <text x="740" y="350" font-size="34" font-weight="800" fill="#E8EEF9" text-anchor="middle">7</text>
 <text x="740" y="370" font-size="10.5" fill="#8D9AB8" text-anchor="middle">points · 0.9% of tier</text>
 </g></g>
-<g class="def"><text x="740" y="328" font-size="38" font-weight="800" fill="#E8EEF9" text-anchor="middle">1,699</text><text x="740" y="350" font-size="10" fill="#8D9AB8" text-anchor="middle" letter-spacing="2">SKILL POINTS</text><text x="740" y="290" font-size="10" fill="#5B6786" text-anchor="middle" letter-spacing="1.5">44 TOPICS</text></g>
-<g class="lbl tl-adv"><text x="740" y="296" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">231</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">17 topics · 13.6%</text></g>
-<g class="lbl tl-int"><text x="740" y="296" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">680</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">17 topics · 40.0%</text></g>
-<g class="lbl tl-fun"><text x="740" y="296" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">788</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">10 topics · 46.4%</text></g>
+<g class="def"><text x="740" y="328" font-size="38" font-weight="800" fill="#E8EEF9" text-anchor="middle">1,702</text><text x="740" y="350" font-size="10" fill="#8D9AB8" text-anchor="middle" letter-spacing="2">SKILL POINTS</text><text x="740" y="290" font-size="10" fill="#5B6786" text-anchor="middle" letter-spacing="1.5">44 TOPICS</text></g>
+<g class="lbl tl-adv"><text x="740" y="296" font-size="10" font-weight="700" fill="#F472B6" text-anchor="middle" letter-spacing="2">ADVANCED</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">232</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">17 topics · 13.6%</text></g>
+<g class="lbl tl-int"><text x="740" y="296" font-size="10" font-weight="700" fill="#A78BFA" text-anchor="middle" letter-spacing="2">INTERMEDIATE</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">681</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">17 topics · 40.0%</text></g>
+<g class="lbl tl-fun"><text x="740" y="296" font-size="10" font-weight="700" fill="#22D3EE" text-anchor="middle" letter-spacing="2">FUNDAMENTAL</text><text x="740" y="334" font-size="36" font-weight="800" fill="#E8EEF9" text-anchor="middle">789</text><text x="740" y="356" font-size="10.5" fill="#8D9AB8" text-anchor="middle">10 topics · 46.4%</text></g>
 </g>
 <circle cx="600" cy="538" r="4.5" fill="#22D3EE"/><text x="610" y="542" font-size="11" fill="#8D9AB8">Fundamental</text>
 <circle cx="705" cy="538" r="4.5" fill="#A78BFA"/><text x="715" y="542" font-size="11" fill="#8D9AB8">Intermediate</text>
@@ -435,10 +435,10 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <text x="1000" y="128" font-size="10.5" font-weight="700" fill="#8D9AB8" letter-spacing="2">TOP 10 TOPICS</text>
 <text x="1280" y="128" font-size="10.5" fill="#5B6786" text-anchor="end">66% of all points</text>
 <g class="row lb-fun"><rect class="hl" x="990" y="144.0" width="300" height="36" rx="8"/><text x="1000" y="161.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">01</text><text x="1028" y="161.0" font-size="13" font-weight="600" fill="#E8EEF9">Array</text><text x="1280" y="161.0" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="end">333</text><rect x="1028" y="169.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="169.0" width="252.0" height="4" rx="2" fill="#22D3EE"/><title>Array · Fundamental · 333 points (19.6% of all)</title></g>
-<g class="row lb-fun"><rect class="hl" x="990" y="182.5" width="300" height="36" rx="8"/><text x="1000" y="199.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">02</text><text x="1028" y="199.5" font-size="13" font-weight="600" fill="#E8EEF9">String</text><text x="1280" y="199.5" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="end">148</text><rect x="1028" y="207.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="207.5" width="112.0" height="4" rx="2" fill="#22D3EE"/><title>String · Fundamental · 148 points (8.7% of all)</title></g>
-<g class="row lb-int"><rect class="hl" x="990" y="221.0" width="300" height="36" rx="8"/><text x="1000" y="238.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">03</text><text x="1028" y="238.0" font-size="13" font-weight="600" fill="#E8EEF9">Math</text><text x="1280" y="238.0" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">123</text><rect x="1028" y="246.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="246.0" width="93.1" height="4" rx="2" fill="#A78BFA"/><title>Math · Intermediate · 123 points (7.2% of all)</title></g>
-<g class="row lb-int"><rect class="hl" x="990" y="259.5" width="300" height="36" rx="8"/><text x="1000" y="276.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">04</text><text x="1028" y="276.5" font-size="13" font-weight="600" fill="#E8EEF9">Hash Table</text><text x="1280" y="276.5" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">122</text><rect x="1028" y="284.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="284.5" width="92.3" height="4" rx="2" fill="#A78BFA"/><title>Hash Table · Intermediate · 122 points (7.2% of all)</title></g>
-<g class="row lb-adv"><rect class="hl" x="990" y="298.0" width="300" height="36" rx="8"/><text x="1000" y="315.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">05</text><text x="1028" y="315.0" font-size="13" font-weight="600" fill="#E8EEF9">Dynamic Programming</text><text x="1280" y="315.0" font-size="13" font-weight="700" fill="#F472B6" text-anchor="end">103</text><rect x="1028" y="323.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="323.0" width="77.9" height="4" rx="2" fill="#F472B6"/><title>Dynamic Programming · Advanced · 103 points (6.1% of all)</title></g>
+<g class="row lb-fun"><rect class="hl" x="990" y="182.5" width="300" height="36" rx="8"/><text x="1000" y="199.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">02</text><text x="1028" y="199.5" font-size="13" font-weight="600" fill="#E8EEF9">String</text><text x="1280" y="199.5" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="end">149</text><rect x="1028" y="207.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="207.5" width="112.8" height="4" rx="2" fill="#22D3EE"/><title>String · Fundamental · 149 points (8.8% of all)</title></g>
+<g class="row lb-int"><rect class="hl" x="990" y="221.0" width="300" height="36" rx="8"/><text x="1000" y="238.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">03</text><text x="1028" y="238.0" font-size="13" font-weight="600" fill="#E8EEF9">Hash Table</text><text x="1280" y="238.0" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">123</text><rect x="1028" y="246.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="246.0" width="93.1" height="4" rx="2" fill="#A78BFA"/><title>Hash Table · Intermediate · 123 points (7.2% of all)</title></g>
+<g class="row lb-int"><rect class="hl" x="990" y="259.5" width="300" height="36" rx="8"/><text x="1000" y="276.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">04</text><text x="1028" y="276.5" font-size="13" font-weight="600" fill="#E8EEF9">Math</text><text x="1280" y="276.5" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">123</text><rect x="1028" y="284.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="284.5" width="93.1" height="4" rx="2" fill="#A78BFA"/><title>Math · Intermediate · 123 points (7.2% of all)</title></g>
+<g class="row lb-adv"><rect class="hl" x="990" y="298.0" width="300" height="36" rx="8"/><text x="1000" y="315.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">05</text><text x="1028" y="315.0" font-size="13" font-weight="600" fill="#E8EEF9">Dynamic Programming</text><text x="1280" y="315.0" font-size="13" font-weight="700" fill="#F472B6" text-anchor="end">104</text><rect x="1028" y="323.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="323.0" width="78.7" height="4" rx="2" fill="#F472B6"/><title>Dynamic Programming · Advanced · 104 points (6.1% of all)</title></g>
 <g class="row lb-fun"><rect class="hl" x="990" y="336.5" width="300" height="36" rx="8"/><text x="1000" y="353.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">06</text><text x="1028" y="353.5" font-size="13" font-weight="600" fill="#E8EEF9">Sorting</text><text x="1280" y="353.5" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="end">72</text><rect x="1028" y="361.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="361.5" width="54.5" height="4" rx="2" fill="#22D3EE"/><title>Sorting · Fundamental · 72 points (4.2% of all)</title></g>
 <g class="row lb-int"><rect class="hl" x="990" y="375.0" width="300" height="36" rx="8"/><text x="1000" y="392.0" font-size="11" font-weight="700" fill="#5B6786" class="mono">07</text><text x="1028" y="392.0" font-size="13" font-weight="600" fill="#E8EEF9">Greedy</text><text x="1280" y="392.0" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">60</text><rect x="1028" y="400.0" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="400.0" width="45.4" height="4" rx="2" fill="#A78BFA"/><title>Greedy · Intermediate · 60 points (3.5% of all)</title></g>
 <g class="row lb-fun"><rect class="hl" x="990" y="413.5" width="300" height="36" rx="8"/><text x="1000" y="430.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">08</text><text x="1028" y="430.5" font-size="13" font-weight="600" fill="#E8EEF9">Two Pointers</text><text x="1280" y="430.5" font-size="13" font-weight="700" fill="#22D3EE" text-anchor="end">59</text><rect x="1028" y="438.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="438.5" width="44.6" height="4" rx="2" fill="#22D3EE"/><title>Two Pointers · Fundamental · 59 points (3.5% of all)</title></g>
@@ -446,9 +446,9 @@ svg:has(.lb-adv:hover) .seg:not(.adv) path,svg:has(.lb-int:hover) .seg:not(.int)
 <g class="row lb-int"><rect class="hl" x="990" y="490.5" width="300" height="36" rx="8"/><text x="1000" y="507.5" font-size="11" font-weight="700" fill="#5B6786" class="mono">10</text><text x="1028" y="507.5" font-size="13" font-weight="600" fill="#E8EEF9">Binary Search</text><text x="1280" y="507.5" font-size="13" font-weight="700" fill="#A78BFA" text-anchor="end">51</text><rect x="1028" y="515.5" width="252" height="4" rx="2" fill="#1A2342"/><rect x="1028" y="515.5" width="38.6" height="4" rx="2" fill="#A78BFA"/><title>Binary Search · Intermediate · 51 points (3.0% of all)</title></g>
 <rect x="1320" y="116" width="240" height="408" rx="14" fill="#10172C" stroke="#1F2A47"/>
 <text x="1340" y="144" font-size="10.5" font-weight="700" fill="#8D9AB8" letter-spacing="2">INSIGHTS</text>
-<rect x="1340.0" y="158" width="90.0" height="10" rx="3" fill="#22D3EE"><title>Fundamental: 788 (46.4%)</title></rect>
-<rect x="1432.0" y="158" width="77.6" height="10" rx="3" fill="#A78BFA"><title>Intermediate: 680 (40.0%)</title></rect>
-<rect x="1511.6" y="158" width="26.4" height="10" rx="3" fill="#F472B6"><title>Advanced: 231 (13.6%)</title></rect>
+<rect x="1340.0" y="158" width="89.9" height="10" rx="3" fill="#22D3EE"><title>Fundamental: 789 (46.4%)</title></rect>
+<rect x="1431.9" y="158" width="77.6" height="10" rx="3" fill="#A78BFA"><title>Intermediate: 681 (40.0%)</title></rect>
+<rect x="1511.5" y="158" width="26.5" height="10" rx="3" fill="#F472B6"><title>Advanced: 232 (13.6%)</title></rect>
 <text x="1340" y="186" font-size="10.5" fill="#8D9AB8"><tspan fill="#22D3EE">46%</tspan> · <tspan fill="#A78BFA">40%</tspan> · <tspan fill="#F472B6">14%</tspan> tier split</text>
 <text x="1340" y="222" font-size="20" font-weight="800" fill="#E8EEF9">22</text><text x="1540" y="222" font-size="11" fill="#8D9AB8" text-anchor="end">topics with 20+ points</text>
 <line x1="1340" y1="236" x2="1540" y2="236" stroke="#1F2A47"/>

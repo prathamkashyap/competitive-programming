@@ -248,6 +248,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1931E_AnnaandtheValentine'sDayGift.cpp` | 1931E_AnnaandtheValentine'sDayGift.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2238C_VillageGuilds.cpp` | 2238C_VillageGuilds.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2244E_MashaandtheGarland.cpp` | 2244E_MashaandtheGarland.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/2278E_SwapandNegate.cpp` | 2278E_SwapandNegate.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2279A_ReverseandDouble.cpp` | 2279A_ReverseandDouble.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2285C_MaxSubstitution.cpp` | 2285C_MaxSubstitution.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/26B_RegularBracketSequence.cpp` | 26B_RegularBracketSequence.cpp | cpp | 1400 |
@@ -313,6 +314,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1700/126B_Password.cpp` | 126B_Password.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/1365D_SolveTheMaze.cpp` | 1365D_SolveTheMaze.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2244F_AnyaLovesTrees!.cpp` | 2244F_AnyaLovesTrees!.cpp | cpp | 1700 |
+| Codeforces | `codeforces/1700/2277D1_NumberOperating(EasyVersion).cpp` | 2277D1_NumberOperating(EasyVersion).cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2279B_BalancedSubsets.cpp` | 2279B_BalancedSubsets.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2284C2_Disgusting+GCD(CheckerVersion).cpp` | 2284C2_Disgusting+GCD(CheckerVersion).cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/339D_XeniaandBitOperations.cpp` | 339D_XeniaandBitOperations.cpp | cpp | 1700 |
