@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T23:22:40.737968+00:00",
-  "total_problems": 516,
+  "generated_at": "2026-12-24T23:10:15.432757+00:00",
+  "total_problems": 517,
   "problems": [
     {
       "platform": "codeforces",
@@ -2138,6 +2138,15 @@
       "language": "cpp",
       "rating": 1400,
       "code": "2244E",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1400/2276D_Caveman.cpp",
+      "filename": "2276D_Caveman.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "2276D",
       "tags": []
     },
     {

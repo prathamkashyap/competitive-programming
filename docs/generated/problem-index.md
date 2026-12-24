@@ -248,6 +248,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1931E_AnnaandtheValentine'sDayGift.cpp` | 1931E_AnnaandtheValentine'sDayGift.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2238C_VillageGuilds.cpp` | 2238C_VillageGuilds.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2244E_MashaandtheGarland.cpp` | 2244E_MashaandtheGarland.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/2276D_Caveman.cpp` | 2276D_Caveman.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2278E_SwapandNegate.cpp` | 2278E_SwapandNegate.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2279A_ReverseandDouble.cpp` | 2279A_ReverseandDouble.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2285C_MaxSubstitution.cpp` | 2285C_MaxSubstitution.cpp | cpp | 1400 |
