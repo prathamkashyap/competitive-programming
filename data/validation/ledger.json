@@ -4994,6 +4994,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1400/2276D_Caveman.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1400/2276D_Caveman.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "8317e4b09fcb3e003c47de2de259f4dec45e7aa967b65ed01b7718a08a33c606",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-24T13:38:02.744303+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1400/2278E_SwapandNegate.cpp": {
       "language": "cpp",
       "path": "codeforces/1400/2278E_SwapandNegate.cpp",
