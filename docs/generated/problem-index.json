@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T23:10:15.432757+00:00",
-  "total_problems": 517,
+  "generated_at": "2026-12-25T23:07:43.863426+00:00",
+  "total_problems": 518,
   "problems": [
     {
       "platform": "codeforces",
@@ -2406,6 +2406,15 @@
       "language": "cpp",
       "rating": 1500,
       "code": "2027C",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1500/2275E_RepentanceIsAlreadyontheWay.cpp",
+      "filename": "2275E_RepentanceIsAlreadyontheWay.cpp",
+      "language": "cpp",
+      "rating": 1500,
+      "code": "2275E",
       "tags": []
     },
     {

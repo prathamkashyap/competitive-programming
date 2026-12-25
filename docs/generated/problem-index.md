@@ -278,6 +278,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1500/1881E_BlockSequence.cpp` | 1881E_BlockSequence.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1915F_Greetings.cpp` | 1915F_Greetings.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2027C_Add Zeros.cpp` | 2027C_Add Zeros.cpp | cpp | 1500 |
+| Codeforces | `codeforces/1500/2275E_RepentanceIsAlreadyontheWay.cpp` | 2275E_RepentanceIsAlreadyontheWay.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2283D_Black,GrayandWhite.cpp` | 2283D_Black,GrayandWhite.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/230C_Shifts.cpp` | 230C_Shifts.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/276C_LittleGirlandMaximumSum.cpp` | 276C_LittleGirlandMaximumSum.cpp | cpp | 1500 |
