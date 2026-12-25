@@ -5624,6 +5624,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1500/2275E_RepentanceIsAlreadyontheWay.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1500/2275E_RepentanceIsAlreadyontheWay.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "02f3b4a610d869eaf52955e3fd0e1a9d0a0f4355af820b1dc2bb00a2b5d74e14",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-25T16:15:39.159322+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1500/2283D_Black,GrayandWhite.cpp": {
       "language": "cpp",
       "path": "codeforces/1500/2283D_Black,GrayandWhite.cpp",
