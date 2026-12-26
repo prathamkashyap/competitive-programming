@@ -6422,6 +6422,48 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1700/2271D_TargetInfection.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1700/2271D_TargetInfection.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "6b46b177f228f98bb156751141870efc9d3e2c885ab1340e8910e46740dbb4b5",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-26T11:48:57.477405+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1700/2272D_ConnectingtheConflicts.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1700/2272D_ConnectingtheConflicts.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "669536ad715742316700ed1f2f399e29a2b0436c0903c1438a6237c533bc90a2",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-26T11:48:57.477405+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1700/2277D1_NumberOperating(EasyVersion).cpp": {
       "language": "cpp",
       "path": "codeforces/1700/2277D1_NumberOperating(EasyVersion).cpp",
