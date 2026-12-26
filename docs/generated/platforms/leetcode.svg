@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-labelledby="t d" font-family="'Inter','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif">
 <title id="t">LeetCode profile figure</title>
-<desc id="d">LeetCode: 609 problems solved (189 easy, 327 medium, 93 hard), 91.0% acceptance, rank 146,236, 13 badges.</desc>
+<desc id="d">LeetCode: 610 problems solved (190 easy, 327 medium, 93 hard), 91.0% acceptance, rank 145,746, 13 badges.</desc>
 
 <rect width="720" height="420" rx="16" fill="#1A1A1A"/>
 <rect x=".5" y=".5" width="719" height="419" rx="16" fill="none" stroke="#2E2E2E"/>
@@ -10,19 +10,19 @@
 <text x="72" y="64" font-size="9.5" fill="#9E9E9E" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace">@prathamkashyap</text>
 <rect x="579.2" y="36" width="104.8" height="22" rx="11" fill="#282828" stroke="#3E3E3E"/>
 <circle cx="592.2" cy="47" r="3" fill="#FFA116"/>
-<text x="601.2" y="50.5" font-size="9.5" font-weight="600" fill="#EFF1F6">Rank 146,236</text>
+<text x="601.2" y="50.5" font-size="9.5" font-weight="600" fill="#EFF1F6">Rank 145,746</text>
 <rect x="36" y="88" width="300" height="262" rx="12" fill="#282828"/>
 <text x="56" y="114" font-size="10" font-weight="600" fill="#9E9E9E">Solved Problems</text>
 <path d="M80.99 245.01A58 58 0 1 1 163.01 245.01" fill="none" stroke="#333333" stroke-width="6" stroke-linecap="round" opacity="1"/>
-<path d="M79.58 241.56A58 58 0 0 1 75.91 166.79" fill="none" stroke="#3AADA5" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-<path d="M78.15 164.04A58 58 0 0 1 180.00 201.95" fill="none" stroke="#E3A833" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-<path d="M179.89 205.49A58 58 0 0 1 164.42 241.56" fill="none" stroke="#DB5A5F" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-<text x="122" y="208" font-size="30" font-weight="700" fill="#EFF1F6" text-anchor="middle">609</text>
+<path d="M79.58 241.56A58 58 0 0 1 76.09 166.55" fill="none" stroke="#3AADA5" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+<path d="M78.34 163.82A58 58 0 0 1 180.00 202.01" fill="none" stroke="#E3A833" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+<path d="M179.89 205.55A58 58 0 0 1 164.42 241.56" fill="none" stroke="#DB5A5F" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+<text x="122" y="208" font-size="30" font-weight="700" fill="#EFF1F6" text-anchor="middle">610</text>
 <text x="122" y="224" font-size="9" fill="#9E9E9E" text-anchor="middle">Solved</text>
 <rect x="206" y="136" width="110" height="40" rx="8" fill="#333333"/>
 <text x="216" y="152" font-size="9" font-weight="600" fill="#3AADA5">Easy</text>
-<text x="306" y="152" font-size="11" font-weight="700" fill="#EFF1F6" text-anchor="end">189</text>
-<rect x="216" y="161" width="90" height="4" rx="2" fill="#262626"/><rect x="216" y="161" width="52.0" height="4" rx="2" fill="#3AADA5" opacity=".8"/>
+<text x="306" y="152" font-size="11" font-weight="700" fill="#EFF1F6" text-anchor="end">190</text>
+<rect x="216" y="161" width="90" height="4" rx="2" fill="#262626"/><rect x="216" y="161" width="52.3" height="4" rx="2" fill="#3AADA5" opacity=".8"/>
 <rect x="206" y="184" width="110" height="40" rx="8" fill="#333333"/>
 <text x="216" y="200" font-size="9" font-weight="600" fill="#E3A833">Medium</text>
 <text x="306" y="200" font-size="11" font-weight="700" fill="#EFF1F6" text-anchor="end">327</text>
@@ -34,11 +34,11 @@
 <line x1="56" y1="288" x2="316" y2="288" stroke="#3E3E3E"/>
 <text x="56" y="306" font-size="9" font-weight="600" fill="#9E9E9E">Languages</text>
 <rect x="56.0" y="314" width="53.2" height="20" rx="10" fill="#333333"/>
-<text x="66.0" y="327.5" font-size="8.8" fill="#EFF1F6">C++ <tspan fill="#9E9E9E">×588</tspan></text>
+<text x="66.0" y="327.5" font-size="8.8" fill="#EFF1F6">C++ <tspan fill="#9E9E9E">×589</tspan></text>
 <rect x="115.2" y="314" width="74.0" height="20" rx="10" fill="#333333"/>
-<text x="125.2" y="327.5" font-size="8.8" fill="#EFF1F6">Python3 <tspan fill="#9E9E9E">×135</tspan></text>
+<text x="125.2" y="327.5" font-size="8.8" fill="#EFF1F6">Python3 <tspan fill="#9E9E9E">×136</tspan></text>
 <rect x="195.2" y="314" width="58.4" height="20" rx="10" fill="#333333"/>
-<text x="205.2" y="327.5" font-size="8.8" fill="#EFF1F6">Java <tspan fill="#9E9E9E">×134</tspan></text>
+<text x="205.2" y="327.5" font-size="8.8" fill="#EFF1F6">Java <tspan fill="#9E9E9E">×135</tspan></text>
 <rect x="259.6" y="314" width="63.6" height="20" rx="10" fill="#333333"/>
 <text x="269.6" y="327.5" font-size="8.8" fill="#EFF1F6">Pandas <tspan fill="#9E9E9E">×15</tspan></text>
 <rect x="348" y="88" width="336" height="262" rx="12" fill="#282828"/>
@@ -74,10 +74,10 @@
 <text x="50.0" y="391" font-size="12.5" font-weight="700" fill="#FFA116">91.0%</text>
 <rect x="200.5" y="360" width="154.5" height="40" rx="10" fill="#282828"/>
 <text x="214.5" y="376" font-size="8" fill="#9E9E9E">Streak</text>
-<text x="214.5" y="391" font-size="12.5" font-weight="700" fill="#EFF1F6">180 days</text>
+<text x="214.5" y="391" font-size="12.5" font-weight="700" fill="#EFF1F6">181 days</text>
 <rect x="365.0" y="360" width="154.5" height="40" rx="10" fill="#282828"/>
 <text x="379.0" y="376" font-size="8" fill="#9E9E9E">Active Days</text>
-<text x="379.0" y="391" font-size="12.5" font-weight="700" fill="#EFF1F6">184</text>
+<text x="379.0" y="391" font-size="12.5" font-weight="700" fill="#EFF1F6">185</text>
 <rect x="529.5" y="360" width="154.5" height="40" rx="10" fill="#282828"/>
 <text x="543.5" y="376" font-size="8" fill="#9E9E9E">Badges</text>
 <text x="543.5" y="391" font-size="12.5" font-weight="700" fill="#EFF1F6">13</text>

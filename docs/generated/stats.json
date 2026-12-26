@@ -1,25 +1,25 @@
 {
-  "total_files": 537,
+  "total_files": 539,
   "by_language": {
-    "C++": 533,
+    "C++": 535,
     "Python": 2,
     "Java": 2
   },
   "by_platform": {
     "hackerrank": 2,
-    "codeforces": 516
+    "codeforces": 518
   },
   "by_category": {
-    "solution": 518,
+    "solution": 520,
     "template": 19
   },
   "by_extension": {
-    ".cpp": 533,
+    ".cpp": 535,
     ".py": 2,
     ".java": 2
   },
   "codeforces_by_rating": {
-    "1600-1799": 31,
+    "1600-1799": 33,
     "1000-1199": 93,
     "1400-1599": 70,
     "1200-1399": 120,
@@ -1559,6 +1559,16 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1700/2271D_TargetInfection.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1700/2272D_ConnectingtheConflicts.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1700/2277D1_NumberOperating(EasyVersion).cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2717,7 +2727,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-25T23:07:43.832019+00:00",
+  "generated_at": "2026-12-26T22:14:25.450808+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

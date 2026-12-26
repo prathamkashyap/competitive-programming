@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T23:07:43.863426+00:00",
-  "total_problems": 518,
+  "generated_at": "2026-12-26T22:14:25.483560+00:00",
+  "total_problems": 520,
   "problems": [
     {
       "platform": "codeforces",
@@ -2746,6 +2746,24 @@
       "language": "cpp",
       "rating": 1700,
       "code": "2244F",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1700/2271D_TargetInfection.cpp",
+      "filename": "2271D_TargetInfection.cpp",
+      "language": "cpp",
+      "rating": 1700,
+      "code": "2271D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1700/2272D_ConnectingtheConflicts.cpp",
+      "filename": "2272D_ConnectingtheConflicts.cpp",
+      "language": "cpp",
+      "rating": 1700,
+      "code": "2272D",
       "tags": []
     },
     {
