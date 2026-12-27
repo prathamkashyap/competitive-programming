@@ -248,6 +248,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1931E_AnnaandtheValentine'sDayGift.cpp` | 1931E_AnnaandtheValentine'sDayGift.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2238C_VillageGuilds.cpp` | 2238C_VillageGuilds.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2244E_MashaandtheGarland.cpp` | 2244E_MashaandtheGarland.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/2271C_XORProblem.cpp` | 2271C_XORProblem.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2276D_Caveman.cpp` | 2276D_Caveman.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2278E_SwapandNegate.cpp` | 2278E_SwapandNegate.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/2279A_ReverseandDouble.cpp` | 2279A_ReverseandDouble.cpp | cpp | 1400 |
@@ -278,6 +279,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1500/1881E_BlockSequence.cpp` | 1881E_BlockSequence.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1915F_Greetings.cpp` | 1915F_Greetings.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2027C_Add Zeros.cpp` | 2027C_Add Zeros.cpp | cpp | 1500 |
+| Codeforces | `codeforces/1500/2268B_WhataSauSaGe!It'sAllMeat.cpp` | 2268B_WhataSauSaGe!It'sAllMeat.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2275E_RepentanceIsAlreadyontheWay.cpp` | 2275E_RepentanceIsAlreadyontheWay.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/2283D_Black,GrayandWhite.cpp` | 2283D_Black,GrayandWhite.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/230C_Shifts.cpp` | 230C_Shifts.cpp | cpp | 1500 |
