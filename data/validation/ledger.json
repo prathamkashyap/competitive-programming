@@ -4994,6 +4994,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1400/2271C_XORProblem.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1400/2271C_XORProblem.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "c978cdbfd1e4e699d3c11df104f35e9574705b0f8415083920aed7b936e0426f",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-27T13:52:34.358236+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1400/2276D_Caveman.cpp": {
       "language": "cpp",
       "path": "codeforces/1400/2276D_Caveman.cpp",
@@ -5621,6 +5642,27 @@
         "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
       },
       "validated_at": "2026-12-16T05:48:37.361053+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
+    "codeforces/1500/2268B_WhataSauSaGe!It'sAllMeat.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1500/2268B_WhataSauSaGe!It'sAllMeat.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "0dc39b0741afc6299942fd8f2215c292142245c85551966fd64c83be134b5efa",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-27T13:52:34.358236+00:00",
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
