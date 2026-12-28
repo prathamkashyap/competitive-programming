@@ -6464,6 +6464,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1700/2267F1_XORTransformations(EasyVersion).cpp": {
+      "language": "cpp",
+      "path": "codeforces/1700/2267F1_XORTransformations(EasyVersion).cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "0ed87b25452185bcc09ce50ded043345c8cdac100a97e4719d82bca069f189e6",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-28T11:51:25.641752+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1700/2271D_TargetInfection.cpp": {
       "language": "cpp",
       "path": "codeforces/1700/2271D_TargetInfection.cpp",
