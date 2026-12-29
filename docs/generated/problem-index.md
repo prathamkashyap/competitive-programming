@@ -242,6 +242,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1692G_2^Sort.cpp` | 1692G_2^Sort.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1701C_ScheduleManagement.cpp` | 1701C_ScheduleManagement.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1714E_AddModulo10.cpp` | 1714E_AddModulo10.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/1837D_BracketColoring.cpp` | 1837D_BracketColoring.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1904C_ArrayGame.cpp` | 1904C_ArrayGame.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1907D_JumpingThroughSegments.cpp` | 1907D_JumpingThroughSegments.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1919C_GroupingIncreases.cpp` | 1919C_GroupingIncreases.cpp | cpp | 1400 |
@@ -275,6 +276,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1500/1516B_AGAGAXOOORRR.cpp` | 1516B_AGAGAXOOORRR.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1526C1_Potions(EasyVersion).cpp` | 1526C1_Potions(EasyVersion).cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1542B_PlusandMultiply.cpp` | 1542B_PlusandMultiply.cpp | cpp | 1500 |
+| Codeforces | `codeforces/1500/165B_BurningMidnightOil.cpp` | 165B_BurningMidnightOil.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/166E_Tetrahedron.cpp` | 166E_Tetrahedron.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1881E_BlockSequence.cpp` | 1881E_BlockSequence.cpp | cpp | 1500 |
 | Codeforces | `codeforces/1500/1915F_Greetings.cpp` | 1915F_Greetings.cpp | cpp | 1500 |

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T02:02:01.652766+00:00",
-  "total_problems": 523,
+  "generated_at": "2026-12-29T23:50:39.458719+00:00",
+  "total_problems": 525,
   "problems": [
     {
       "platform": "codeforces",
@@ -2088,6 +2088,15 @@
     },
     {
       "platform": "codeforces",
+      "path": "codeforces/1400/1837D_BracketColoring.cpp",
+      "filename": "1837D_BracketColoring.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "1837D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
       "path": "codeforces/1400/1904C_ArrayGame.cpp",
       "filename": "1904C_ArrayGame.cpp",
       "language": "cpp",
@@ -2379,6 +2388,15 @@
       "language": "cpp",
       "rating": 1500,
       "code": "1542B",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1500/165B_BurningMidnightOil.cpp",
+      "filename": "165B_BurningMidnightOil.cpp",
+      "language": "cpp",
+      "rating": 1500,
+      "code": "165B",
       "tags": []
     },
     {

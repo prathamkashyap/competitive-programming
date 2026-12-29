@@ -4,15 +4,15 @@
     "username": "prathamkashyap",
     "profile_url": "https://leetcode.com/u/prathamkashyap",
     "metrics": {
-      "global_rank": 144799,
+      "global_rank": 144317,
       "reputation": 0,
       "solution_count": 0,
-      "solved": 612,
-      "ac_submissions": 1113,
+      "solved": 613,
+      "ac_submissions": 1116,
       "easy": 191,
       "medium": 328,
-      "hard": 93,
-      "submissions": 1222,
+      "hard": 94,
+      "submissions": 1225,
       "acceptance_rate": 91.1,
       "badges_count": 13,
       "badges": [
@@ -31,17 +31,17 @@
         "Top Interview 150"
       ],
       "active_badge": "100 Days Badge 2026",
-      "streak_days": 183,
-      "total_active_days": 187,
+      "streak_days": 184,
+      "total_active_days": 188,
       "active_years": [
         2024,
         2025,
         2026
       ],
       "languages": {
-        "C++": 591,
-        "Java": 137,
-        "Python3": 138,
+        "C++": 592,
+        "Java": 138,
+        "Python3": 139,
         "Pandas": 15
       },
       "topic_problem_counts": {
@@ -49,7 +49,7 @@
           {
             "tagName": "Dynamic Programming",
             "tagSlug": "dynamic-programming",
-            "problemsSolved": 104
+            "problemsSolved": 105
           },
           {
             "tagName": "Backtracking",
@@ -92,6 +92,11 @@
             "problemsSolved": 5
           },
           {
+            "tagName": "Topological Sort",
+            "tagSlug": "topological-sort",
+            "problemsSolved": 5
+          },
+          {
             "tagName": "Data Stream",
             "tagSlug": "data-stream",
             "problemsSolved": 4
@@ -102,24 +107,19 @@
             "problemsSolved": 4
           },
           {
-            "tagName": "Topological Sort",
-            "tagSlug": "topological-sort",
-            "problemsSolved": 4
-          },
-          {
             "tagName": "Monotonic Queue",
             "tagSlug": "monotonic-queue",
             "problemsSolved": 3
           },
           {
-            "tagName": "Quickselect",
-            "tagSlug": "quickselect",
+            "tagName": "Bitmask",
+            "tagSlug": "bitmask",
             "problemsSolved": 2
           },
           {
-            "tagName": "Bitmask",
-            "tagSlug": "bitmask",
-            "problemsSolved": 1
+            "tagName": "Quickselect",
+            "tagSlug": "quickselect",
+            "problemsSolved": 2
           },
           {
             "tagName": "Rolling Hash",
@@ -166,7 +166,7 @@
           {
             "tagName": "Bit Manipulation",
             "tagSlug": "bit-manipulation",
-            "problemsSolved": 42
+            "problemsSolved": 43
           },
           {
             "tagName": "Tree",
@@ -184,14 +184,14 @@
             "problemsSolved": 27
           },
           {
-            "tagName": "Recursion",
-            "tagSlug": "recursion",
+            "tagName": "Graph Theory",
+            "tagSlug": "graph",
             "problemsSolved": 20
           },
           {
-            "tagName": "Graph Theory",
-            "tagSlug": "graph",
-            "problemsSolved": 19
+            "tagName": "Recursion",
+            "tagSlug": "recursion",
+            "problemsSolved": 20
           },
           {
             "tagName": "Design",
@@ -223,7 +223,7 @@
           {
             "tagName": "Array",
             "tagSlug": "array",
-            "problemsSolved": 335
+            "problemsSolved": 336
           },
           {
             "tagName": "String",
@@ -273,17 +273,17 @@
         ]
       },
       "recent_ac": [
+        "Maximum Profit from Valid Topological Order in DAG",
         "Minimum Lights to Illuminate a Road",
         "Traffic Signal Color",
         "Toggle Light Bulbs",
-        "Bulb Switcher II",
-        "Bulb Switcher"
+        "Bulb Switcher II"
       ]
     },
     "source": "public_graphql",
     "source_type": "live",
     "retrieval_method": "graphql_api",
-    "retrieved_at": "2026-12-29T02:02:02.894386+00:00",
+    "retrieved_at": "2026-12-29T23:50:40.489386+00:00",
     "status": "success",
     "error": null
   },
@@ -297,12 +297,12 @@
       "rank": "newbie",
       "max_rank": "newbie",
       "title_photo": "https://userpic.codeforces.org/no-title.jpg",
-      "solved": 504
+      "solved": 506
     },
     "source": "official_api",
     "source_type": "live",
     "retrieval_method": "api",
-    "retrieved_at": "2026-12-29T02:02:05.414205+00:00",
+    "retrieved_at": "2026-12-29T23:50:43.092095+00:00",
     "status": "success",
     "error": null
   },
@@ -328,7 +328,7 @@
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state",
-    "retrieved_at": "2026-12-29T02:02:06.245385+00:00",
+    "retrieved_at": "2026-12-29T23:50:43.979651+00:00",
     "status": "success",
     "error": null
   },
@@ -345,27 +345,27 @@
       "skill_badges": {
         "Problem Solving": {
           "stars": 6,
-          "solved": 373,
-          "points": 20826.56,
-          "rank": 746
+          "solved": 374,
+          "points": 20906.56,
+          "rank": 741
         },
         "C++": {
           "stars": 5,
           "solved": 18,
           "points": 425.0,
-          "rank": 66391
+          "rank": 66393
         },
         "Java": {
           "stars": 5,
           "solved": 22,
           "points": 258.0,
-          "rank": 235002
+          "rank": 235022
         },
         "Python": {
           "stars": 5,
           "solved": 26,
           "points": 405.0,
-          "rank": 357983
+          "rank": 358076
         },
         "Sql": {
           "stars": 5,
@@ -383,9 +383,9 @@
           "points": 1.0
         }
       },
-      "total_challenges_solved": 498,
+      "total_challenges_solved": 499,
       "sql_rank": 1,
-      "problem_solving_rank": 746,
+      "problem_solving_rank": 741,
       "verified_skills": [
         "Algorithm",
         "Javascript(Intermediate)",
@@ -399,19 +399,19 @@
       "verified_skills_count": 8,
       "track_ranks": {
         "Algorithms": {
-          "rank": 1066,
-          "score": 16141.560000000001
+          "rank": 1063,
+          "score": 16221.560000000001
         },
         "Python": {
-          "rank": 357983,
+          "rank": 358076,
           "score": 405.0
         },
         "C++": {
-          "rank": 66391,
+          "rank": 66393,
           "score": 425.0
         },
         "Java": {
-          "rank": 235002,
+          "rank": 235022,
           "score": 258.0
         },
         "Data Structures": {
@@ -423,7 +423,7 @@
           "score": 1130.0
         },
         "Tutorials": {
-          "rank": 1211406,
+          "rank": 1211416,
           "score": 60.0
         }
       },
@@ -434,7 +434,7 @@
     "source": "public_rest_api",
     "source_type": "live",
     "retrieval_method": "public_rest_api",
-    "retrieved_at": "2026-12-29T02:02:06.897366+00:00",
+    "retrieved_at": "2026-12-29T23:50:44.691157+00:00",
     "status": "success",
     "error": null
   },
@@ -443,39 +443,39 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.hackerearth.com/@prathamkashyap/",
     "metrics": {
-      "points": 8440,
-      "solved": 344,
-      "submissions": 421,
+      "points": 8490,
+      "solved": 346,
+      "submissions": 423,
       "contest_rating": 0,
       "badges": [
-        "Basic Programming - 1 Star",
-        "Basic Programming - 2 Stars",
-        "Basic Programming - 3 Stars",
-        "Basic Programming - 4 Stars",
-        "Basic Programming - 5 Stars",
-        "Basic Programming - 6 Stars",
-        "Data Structures - 1 Star",
-        "Data Structures - 2 Stars",
-        "Data Structures - 3 Stars",
-        "C++ language",
-        "Algorithms - 1 Star",
-        "Algorithms - 2 Stars",
-        "Algorithms - 3 Stars",
-        "Algorithms - 4 Stars",
         "Novice",
         "Amateur",
         "Explorer",
         "Elite",
         "Master",
         "Math - 1 Star",
-        "Math - 2 Stars"
+        "Math - 2 Stars",
+        "Algorithms - 1 Star",
+        "Algorithms - 2 Stars",
+        "Algorithms - 3 Stars",
+        "Algorithms - 4 Stars",
+        "Data Structures - 1 Star",
+        "Data Structures - 2 Stars",
+        "Data Structures - 3 Stars",
+        "C++ language",
+        "Basic Programming - 1 Star",
+        "Basic Programming - 2 Stars",
+        "Basic Programming - 3 Stars",
+        "Basic Programming - 4 Stars",
+        "Basic Programming - 5 Stars",
+        "Basic Programming - 6 Stars"
       ],
       "badges_count": 21
     },
     "source": "public_api",
     "source_type": "live",
     "retrieval_method": "public_api",
-    "retrieved_at": "2026-12-29T02:02:08.399701+00:00",
+    "retrieved_at": "2026-12-29T23:50:46.625812+00:00",
     "status": "success",
     "error": null
   },
@@ -484,23 +484,23 @@
     "username": "prathamkashyap",
     "profile_url": "https://www.geeksforgeeks.org/profile/prathamkashyap",
     "metrics": {
-      "easy_solved": 65,
+      "easy_solved": 66,
       "basic_solved": 15,
       "medium_solved": 158,
       "hard_solved": 35,
-      "solved": 273,
-      "submissions_2026": 271,
-      "active_days_2026": 110,
-      "coding_score": 1061,
-      "longest_streak_days": 110,
-      "current_streak_days": 110,
-      "potd_solved": 110,
-      "monthly_score": 181
+      "solved": 274,
+      "submissions_2026": 272,
+      "active_days_2026": 111,
+      "coding_score": 1063,
+      "longest_streak_days": 111,
+      "current_streak_days": 111,
+      "potd_solved": 111,
+      "monthly_score": 183
     },
     "source": "public_profile",
     "source_type": "live",
     "retrieval_method": "embedded_state_and_api",
-    "retrieved_at": "2026-12-29T02:02:09.505470+00:00",
+    "retrieved_at": "2026-12-29T23:50:48.178257+00:00",
     "status": "success",
     "error": null
   }
