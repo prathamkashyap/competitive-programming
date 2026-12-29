@@ -1,31 +1,31 @@
 {
-  "total_files": 541,
+  "total_files": 542,
   "by_language": {
-    "C++": 537,
+    "C++": 538,
     "Python": 2,
     "Java": 2
   },
   "by_platform": {
-    "hackerrank": 2,
-    "codeforces": 520
+    "codeforces": 521,
+    "hackerrank": 2
   },
   "by_category": {
-    "solution": 522,
+    "solution": 523,
     "template": 19
   },
   "by_extension": {
-    ".cpp": 537,
+    ".cpp": 538,
     ".py": 2,
     ".java": 2
   },
   "codeforces_by_rating": {
-    "1600-1799": 33,
-    "1000-1199": 93,
+    "2000+": 2,
+    "1800-1999": 24,
     "1400-1599": 72,
     "1200-1399": 120,
-    "2000+": 2,
-    "800-999": 176,
-    "1800-1999": 24
+    "1000-1199": 93,
+    "1600-1799": 34,
+    "800-999": 176
   },
   "solutions": [
     {
@@ -1569,6 +1569,11 @@
       "extension": ".cpp"
     },
     {
+      "path": "codeforces/1700/2267F1_XORTransformations(EasyVersion).cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
       "path": "codeforces/1700/2271D_TargetInfection.cpp",
       "language": "C++",
       "extension": ".cpp"
@@ -2737,7 +2742,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-27T22:34:03.639060+00:00",
+  "generated_at": "2026-12-29T02:02:01.635423+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

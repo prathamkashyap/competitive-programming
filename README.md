@@ -55,12 +55,12 @@ Counts are generated, not hand-typed. See the
 
 | Platform | Profile | Status | Source | Last retrieved | Key metrics |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:04.353930+00:00` | **611** solved (191 E / 327 M / 93 H) |
-| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:06.948465+00:00` | Rating **815** (newbie), **503** solved |
-| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:07.899574+00:00` | Rating **922** (★ 1), **738** solved |
-| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:08.845737+00:00` | **26** stars, **497** solved |
-| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:10.652750+00:00` | **8390** pts, **342** solved |
-| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-27T22:34:11.388277+00:00` | Score **1057**, **272** solved |
+| **[LeetCode](https://leetcode.com/u/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:02.894386+00:00` | **612** solved (191 E / 328 M / 93 H) |
+| **[Codeforces](https://codeforces.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:05.414205+00:00` | Rating **815** (newbie), **504** solved |
+| **[CodeChef](https://www.codechef.com/users/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:06.245385+00:00` | Rating **922** (★ 1), **739** solved |
+| **[HackerRank](https://www.hackerrank.com/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:06.897366+00:00` | **26** stars, **498** solved |
+| **[HackerEarth](https://www.hackerearth.com/@prathamkashyap/)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:08.399701+00:00` | **8440** pts, **344** solved |
+| **[GeeksforGeeks](https://www.geeksforgeeks.org/profile/prathamkashyap)** | `@prathamkashyap` | `success` | `live` | `2026-12-29T02:02:09.505470+00:00` | Score **1061**, **273** solved |
 
 `live` and `snapshot` source types are shown with each platform's own last-retrieved time.
 

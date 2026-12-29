@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T22:34:03.665038+00:00",
-  "total_problems": 522,
+  "generated_at": "2026-12-29T02:02:01.652766+00:00",
+  "total_problems": 523,
   "problems": [
     {
       "platform": "codeforces",
@@ -2764,6 +2764,14 @@
       "language": "cpp",
       "rating": 1700,
       "code": "2244F",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1700/2267F1_XORTransformations(EasyVersion).cpp",
+      "filename": "2267F1_XORTransformations(EasyVersion).cpp",
+      "language": "cpp",
+      "rating": 1700,
       "tags": []
     },
     {

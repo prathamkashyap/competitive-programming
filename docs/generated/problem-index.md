@@ -318,6 +318,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1700/126B_Password.cpp` | 126B_Password.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/1365D_SolveTheMaze.cpp` | 1365D_SolveTheMaze.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2244F_AnyaLovesTrees!.cpp` | 2244F_AnyaLovesTrees!.cpp | cpp | 1700 |
+| Codeforces | `codeforces/1700/2267F1_XORTransformations(EasyVersion).cpp` | 2267F1_XORTransformations(EasyVersion).cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2271D_TargetInfection.cpp` | 2271D_TargetInfection.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2272D_ConnectingtheConflicts.cpp` | 2272D_ConnectingtheConflicts.cpp | cpp | 1700 |
 | Codeforces | `codeforces/1700/2277D1_NumberOperating(EasyVersion).cpp` | 2277D1_NumberOperating(EasyVersion).cpp | cpp | 1700 |
