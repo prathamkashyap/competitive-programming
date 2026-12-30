@@ -4763,6 +4763,27 @@
       "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
       "validator_version": "2.1.0"
     },
+    "codeforces/1400/1519C_BerlandRegional.cpp": {
+      "language": "cpp",
+      "path": "codeforces/1400/1519C_BerlandRegional.cpp",
+      "platform": "codeforces",
+      "result": "passed",
+      "sha256": "90c5d37a81160c36d6b23e830767f6222d2dff2eb39abe9785d2f3e32302ebd2",
+      "submission_id": null,
+      "toolchain": {
+        "compiler": "g++",
+        "flags": [
+          "-std=c++20",
+          "-Wall",
+          "-Wextra"
+        ],
+        "standard": "c++20",
+        "version": "g++ (Ubuntu 15.2.0-16ubuntu1) 15.2.0"
+      },
+      "validated_at": "2026-12-30T12:11:06.220046+00:00",
+      "validation_profile": "9d212e009ae9c498073b9f08344895040b306ed2cb76df7745cce194030a51b0",
+      "validator_version": "2.1.0"
+    },
     "codeforces/1400/1520E_ArrangingTheSheep.cpp": {
       "language": "cpp",
       "path": "codeforces/1400/1520E_ArrangingTheSheep.cpp",
