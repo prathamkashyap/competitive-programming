@@ -237,6 +237,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1374D_ZeroRemainderArray.cpp` | 1374D_ZeroRemainderArray.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1475C_BallinBerland.cpp` | 1475C_BallinBerland.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1506D_EpicTransformation.cpp` | 1506D_EpicTransformation.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/1519C_BerlandRegional.cpp` | 1519C_BerlandRegional.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1520E_ArrangingTheSheep.cpp` | 1520E_ArrangingTheSheep.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1526B_IHate1111.cpp` | 1526B_IHate1111.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1692G_2^Sort.cpp` | 1692G_2^Sort.cpp | cpp | 1400 |

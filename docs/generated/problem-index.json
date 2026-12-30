@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T23:50:39.458719+00:00",
-  "total_problems": 525,
+  "generated_at": "2026-12-30T23:53:17.044318+00:00",
+  "total_problems": 526,
   "problems": [
     {
       "platform": "codeforces",
@@ -2039,6 +2039,15 @@
       "language": "cpp",
       "rating": 1400,
       "code": "1506D",
+      "tags": []
+    },
+    {
+      "platform": "codeforces",
+      "path": "codeforces/1400/1519C_BerlandRegional.cpp",
+      "filename": "1519C_BerlandRegional.cpp",
+      "language": "cpp",
+      "rating": 1400,
+      "code": "1519C",
       "tags": []
     },
     {
