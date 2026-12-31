@@ -1,31 +1,31 @@
 {
-  "total_files": 545,
+  "total_files": 546,
   "by_language": {
-    "C++": 541,
+    "C++": 542,
     "Python": 2,
     "Java": 2
   },
   "by_platform": {
-    "codeforces": 524,
-    "hackerrank": 2
+    "hackerrank": 2,
+    "codeforces": 525
   },
   "by_category": {
-    "solution": 526,
+    "solution": 527,
     "template": 19
   },
   "by_extension": {
-    ".cpp": 541,
+    ".cpp": 542,
     ".py": 2,
     ".java": 2
   },
   "codeforces_by_rating": {
-    "2000+": 2,
-    "1800-1999": 24,
-    "1400-1599": 75,
-    "1200-1399": 120,
+    "1400-1599": 76,
+    "800-999": 176,
     "1000-1199": 93,
     "1600-1799": 34,
-    "800-999": 176
+    "2000+": 2,
+    "1800-1999": 24,
+    "1200-1399": 120
   },
   "solutions": [
     {
@@ -1175,6 +1175,11 @@
     },
     {
       "path": "codeforces/1400/1526B_IHate1111.cpp",
+      "language": "C++",
+      "extension": ".cpp"
+    },
+    {
+      "path": "codeforces/1400/1634B_FortuneTelling.cpp",
       "language": "C++",
       "extension": ".cpp"
     },
@@ -2757,7 +2762,7 @@
     }
   ],
   "notes": [],
-  "generated_at": "2026-12-30T23:53:17.026900+00:00",
+  "generated_at": "2026-12-31T23:48:36.932193+00:00",
   "documentation_counts": {
     "notes": 21,
     "pattern_guides": 11,

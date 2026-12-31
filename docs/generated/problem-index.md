@@ -240,6 +240,7 @@ This index lists all solution files in the repository.
 | Codeforces | `codeforces/1400/1519C_BerlandRegional.cpp` | 1519C_BerlandRegional.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1520E_ArrangingTheSheep.cpp` | 1520E_ArrangingTheSheep.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1526B_IHate1111.cpp` | 1526B_IHate1111.cpp | cpp | 1400 |
+| Codeforces | `codeforces/1400/1634B_FortuneTelling.cpp` | 1634B_FortuneTelling.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1692G_2^Sort.cpp` | 1692G_2^Sort.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1701C_ScheduleManagement.cpp` | 1701C_ScheduleManagement.cpp | cpp | 1400 |
 | Codeforces | `codeforces/1400/1714E_AddModulo10.cpp` | 1714E_AddModulo10.cpp | cpp | 1400 |
